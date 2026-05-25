@@ -362,12 +362,12 @@ Mesmas dimensões, foco em notícias:
 
 ## 📎 8. Evidências e anexos (vou completando)
 
-| Evidência            | Arquivo / comando                                                                                                                   | Status            |
-| -------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| GPU idle/sob carga   | `rocm-smi`                                                                                                                          |                   |
-| Lista modelos Ollama | `curl .../api/tags`                                                                                                                 | feito na 2.2      |
-| OpenClaw onboarding  | log / print                                                                                                                         |                   |
-| Benchmark por modelo | [resultados/](./resultados/README.md) (`teste1..5/logs` + `respostas`)                                                              | rodar via `sandbox/rodar-teste.sh` |
-| Tabela + conclusão   | [00-TABELA-CONSOLIDADA.md](./resultados/00-TABELA-CONSOLIDADA.md) · [CONSIDERACOES-FINAIS.md](./resultados/CONSIDERACOES-FINAIS.md) |                   |
-| Resumo semanal       | `weekly-summary.md`                                                                                                                 |                   |
-| Hot news             | `HOT_NEWS.md` ou log                                                                                                                |                   |
+| Evidência            | Arquivo / comando                                                                                                                   | Status                             |
+| -------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
+| GPU idle/sob carga   | `rocm-smi`                                                                                                                          |                                    |
+| Lista modelos Ollama | `curl .../api/tags`                                                                                                                 | feito na 2.2                       |
+| OpenClaw onboarding  | log / print                                                                                                                         |                                    |
+| Benchmark por modelo | [resultados/](./resultados/README.md) (`teste1..5/logs` + `respostas`)                                                              | rodar via `scripts/rodar-teste.sh` |
+| Tabela + conclusão   | [00-TABELA-CONSOLIDADA.md](./resultados/00-TABELA-CONSOLIDADA.md) · [CONSIDERACOES-FINAIS.md](./resultados/CONSIDERACOES-FINAIS.md) |                                    |
+| Resumo semanal       | `weekly-summary.md`                                                                                                                 |                                    |
+| Hot news             | `HOT_NEWS.md` ou log                                                                                                                |                                    |

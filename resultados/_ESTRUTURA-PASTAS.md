@@ -21,4 +21,4 @@ resultados/<modelo>/
 └── teste5/
 ```
 
-Gerado por: `./sandbox/rodar-teste.sh <modelo> <1-5>`
+Gerado por: `./scripts/rodar-teste.sh <modelo> <1-5>`

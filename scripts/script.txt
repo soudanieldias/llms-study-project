@@ -1,0 +1,36 @@
+================================================================================
+  BENCHMARK — estrutura nova (única)
+================================================================================
+
+  cd ~/Desktop/projeto-llms
+
+  UM teste:
+    ./scripts/rodar-teste.sh <modelo> <1-5>
+
+  UM modelo (5 testes):
+    ./scripts/rodar-modelo.sh <modelo>
+
+================================================================================
+  MODELOS
+================================================================================
+
+  ./scripts/rodar-modelo.sh qwen2.5-coder-7b
+  ./scripts/rodar-modelo.sh mistral-7b
+  ./scripts/rodar-modelo.sh llama3.1-8b
+  ./scripts/rodar-modelo.sh deepseek-r1-8b
+  ./scripts/rodar-modelo.sh hermes3-8b
+  ./scripts/rodar-modelo.sh nous-hermes2-mistral-7b
+  ./scripts/rodar-modelo.sh nous-hermes2-10.7b
+
+================================================================================
+  SAÍDA (sempre nestes caminhos)
+================================================================================
+
+  resultados/<modelo>/teste<N>/respostas/resposta-latest.txt
+  resultados/<modelo>/teste<N>/logs/unificado-latest.log
+  resultados/<modelo>/teste<N>/logs/rocm-latest.log
+
+  Resumo manual: resultados/<modelo>/testes.md
+  Tabela final: resultados/00-TABELA-CONSOLIDADA.md
+
+================================================================================

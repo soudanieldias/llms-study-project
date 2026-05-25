@@ -14,8 +14,8 @@
 #   resultados/<modelo>/teste<N>/logs/rocm-latest.log
 set -euo pipefail
 
-SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-RESULTADOS_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+RESULTADOS_DIR="$ROOT/resultados"
 
 # Pasta em resultados/ | tag Ollama (referência)
 # Aliases aceitos no 1º argumento (minúsculas, sem espaços)
@@ -81,8 +81,8 @@ EOF
   cat <<EOF
 
   Exemplo:
-    cd $(dirname "$RESULTADOS_DIR")
-    ./resultados/scripts/log-rocm.sh deepseek-r1-8b 2
+    cd "$ROOT"
+    ./scripts/log-rocm.sh deepseek-r1-8b 2
 
   Arquivo gerado:
     resultados/<pasta>/teste<N>/logs/rocm-<timestamp>.log

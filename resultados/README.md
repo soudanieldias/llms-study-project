@@ -17,11 +17,11 @@ Detalhes: [\_ESTRUTURA-PASTAS.md](./_ESTRUTURA-PASTAS.md)
 
 ```bash
 cd ~/Desktop/projeto-llms
-./sandbox/rodar-teste.sh hermes3-8b 1      # um teste
-./sandbox/rodar-modelo.sh qwen2.5-coder-7b # cinco testes
+./scripts/rodar-teste.sh hermes3-8b 1      # um teste
+./scripts/rodar-modelo.sh qwen2.5-coder-7b # cinco testes
 ```
 
-Atalho: [../sandbox/script.txt](../sandbox/script.txt)
+Atalho: [../scripts/script.txt](../scripts/script.txt)
 
 ## Modelos
 
@@ -42,4 +42,4 @@ Atalho: [../sandbox/script.txt](../sandbox/script.txt)
 
 Guia: [02-IMPLEMENTACAO.md](../02-IMPLEMENTACAO.md) §4
 
-Regenerar `testes.md`: `python3 sandbox/_gerar-testes.py`
+Regenerar `testes.md`: `python3 scripts/_gerar-testes.py`

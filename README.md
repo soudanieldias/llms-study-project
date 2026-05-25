@@ -10,10 +10,10 @@
 
 ```bash
 cd ~/Desktop/projeto-llms
-./sandbox/rodar-teste.sh hermes3-8b 1
-./sandbox/rodar-modelo.sh hermes3-8b
+./scripts/rodar-teste.sh hermes3-8b 1
+./scripts/rodar-modelo.sh hermes3-8b
 ```
 
-Roteiro curto: [sandbox/script.txt](./sandbox/script.txt)
+Roteiro curto: [scripts/script.txt](./scripts/script.txt)
 
-Scripts: `sandbox/rodar-teste.sh`, `sandbox/rodar-modelo.sh`, `resultados/scripts/log-rocm.sh`
+Scripts: `scripts/rodar-teste.sh`, `scripts/rodar-modelo.sh`, `scripts/log-rocm.sh`, `scripts/rodar-todos.sh`
