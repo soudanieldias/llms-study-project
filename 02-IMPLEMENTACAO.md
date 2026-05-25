@@ -277,19 +277,19 @@ Insiro um bloco grande de documentação no prompt e observo degradação, RAM, 
 
 Preencher em detalhe em [resultados/00-TABELA-CONSOLIDADA.md](./resultados/00-TABELA-CONSOLIDADA.md); resumo abaixo pode espelhar essa tabela.
 
-| Modelo                                                                    | VRAM (pico) | RAM (pico) | Velocidade | Coding | Tool Calling | Agentes | Qualidade geral | Observações |
-| ------------------------------------------------------------------------- | ----------- | ---------- | ---------- | ------ | ------------ | ------- | --------------- | ----------- |
-| [qwen2.5-coder:7b](./resultados/qwen2.5-coder-7b/testes.md)               |             |            |            |        |              |         |                 |             |
-| [mistral:7b](./resultados/mistral-7b/testes.md)                           |             |            |            |        |              |         |                 |             |
-| [llama3.1:8b](./resultados/llama3.1-8b/testes.md)                         |             |            |            |        |              |         |                 |             |
-| [deepseek-r1:8b](./resultados/deepseek-r1-8b/testes.md)                   |             |            |            |        |              |         |                 |             |
-| [nous-hermes2:10.7b](./resultados/nous-hermes2-10.7b/testes.md)           |             |            |            |        |              |         |                 |             |
-| [hermes3:8b](./resultados/hermes3-8b/testes.md)                           |             |            |            |        |              |         |                 |             |
-| [nous-hermes2-mistral:7b](./resultados/nous-hermes2-mistral-7b/testes.md) |             |            |            |        |              |         |                 |             |
+| Modelo                                                                    | VRAM (pico) | Tempo (Σ5) | Coding | Tool Calling | Agentes | Qualidade geral | Observações |
+| ------------------------------------------------------------------------- | ----------- | ---------- | ------ | ------------ | ------- | --------------- | ----------- |
+| [qwen2.5-coder:7b](./resultados/qwen2.5-coder-7b/testes.md)               | 75%         | 75s        | muito bom | falhou (tool JSON) | muito bom | médio | Mais rápido; T3 OpenClaw inválido |
+| [mistral:7b](./resultados/mistral-7b/testes.md)                           | 75%         | 176s       | muito bom | falhou (fora do escopo) | muito bom | médio | T1 lento (95s) |
+| [llama3.1:8b](./resultados/llama3.1-8b/testes.md)                         | 80%         | 127s       | muito bom | parcial | muito bom | médio | Código JS no T2; swap em rodada |
+| [deepseek-r1:8b](./resultados/deepseek-r1-8b/testes.md)                   | 82%         | 312s       | muito bom | falhou (vazio) | muito bom | médio | CoT longo; T3 sem saída |
+| [nous-hermes2:10.7b](./resultados/nous-hermes2-10.7b/testes.md)           | 93%         | 140s       | muito bom | falhou (contexto) | muito bom | médio | VRAM no limite 8GB |
+| [hermes3:8b](./resultados/hermes3-8b/testes.md)                           | 82%         | 89s        | muito bom | parcial | muito bom | médio | Melhor candidato agentic nesta rodada |
+| [nous-hermes2-mistral:7b](./resultados/nous-hermes2-mistral-7b/testes.md) | 77%         | 10s        | falhou | falhou | falhou | fraco | Revalidar — respostas vazias |
 
 **Hipótese que quero validar:** Hermes ganha em comportamento agentic, tool calling e workflows complexos em relação a Qwen, DeepSeek e Llama — sem perder demais em coding no hardware 8GB.
 
-**Recomendação final (8GB VRAM):** _(preencher em [CONSIDERACOES-FINAIS.md](./resultados/CONSIDERACOES-FINAIS.md) após benchmark)_
+**Recomendação final (8GB VRAM):** ver tabela completa em [00-TABELA-CONSOLIDADA.md](./resultados/00-TABELA-CONSOLIDADA.md) — nesta rodada, **`hermes3:8b`** equilibra agentic e tempo; **`qwen2.5-coder:7b`** para coding rápido; evitar **`nous-hermes2:10.7b`** contínuo (VRAM ~93%). Detalhes narrativos: [CONSIDERACOES-FINAIS.md](./resultados/CONSIDERACOES-FINAIS.md).
 
 ---
 

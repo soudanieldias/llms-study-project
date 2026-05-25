@@ -37,7 +37,7 @@ Atalho: [../scripts/script.txt](../scripts/script.txt)
 
 ## Consolidar
 
-- [00-TABELA-CONSOLIDADA.md](./00-TABELA-CONSOLIDADA.md)
+- [00-TABELA-CONSOLIDADA.md](./00-TABELA-CONSOLIDADA.md) — atualizar com `python3 scripts/atualizar-tabela-consolidada.py`
 - [CONSIDERACOES-FINAIS.md](./CONSIDERACOES-FINAIS.md)
 
 Guia: [02-IMPLEMENTACAO.md](../../02-IMPLEMENTACAO.md) §4
