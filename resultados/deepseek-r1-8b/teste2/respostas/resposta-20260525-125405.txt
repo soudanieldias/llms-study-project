@@ -1,0 +1,97 @@
+Thinking...
+Vamos criar uma API REST simples com Express, incluindo a rota /health.
+ A rota /health deve responder com um status 200 (OK) e um JSON indicando que o serviço está funcionando.
+
+ Passos:
+ 1. Importar o Express.
+ 2. Criar um aplicativo Express.
+ 3. Definir uma rota GET para /health.
+ 4. Iniciar o servidor.
+
+ Vamos também considerar a possibilidade de usar um arquivo .env para ambiente, mas como não foi especificado, vamos manter simples.
+...done thinking.
+
+Vou criar uma API REST simples com Express incluindo a rota `/health` que verifica o status do servidor. Abaixo está o código completo:
+
+```javascript
+// Importa o Express
+const express = require('express');
+const app = express();
+const PORT = process.env.PORT || 3000;
+
+// Rota GET /health
+app.get('/health', (req, res) => {
+    // Verifica se o servidor está funcionando
+    const isHealthy = true; // Pode ser modificado para verificar recursos externos
+    const timestamp = new Date().toISOString();
+
+    res.status(200).json({
+        status: 'operational',
+        timestamp,
+        details: {
+            uptime: process.uptime(),
+            environment: process.env.NODE_ENV || 'development'
+        }
+    });
+});
+
+// Middleware para gerenciar erros 404
+app.use((req, res) => {
+    res.status(404).json({ error: 'Rota não encontrada' });
+});
+
+// Inicia o servidor
+app.listen(PORT, () => {
+    console.log(`Servidor rodando em http://localhost:${PORT}`);
+    console.log('Rota de health check disponível em /health');
+});
+```
+
+### Funcionalidades:
+1. **Rota `/health`**:
+   - Responde com status HTTP 200
+   - Fornece timestamp atual
+   - Mostra informações de ambiente e tempo de atividade
+   - Status fixo (`operational`) por padrão (pode ser modificado)
+
+2. **Características**:
+   - Suporte a variáveis de ambiente via `.env`
+   - Middleware para tratar rotas não encontradas
+   - Mensagem de inicialização no console
+
+### Para usar:
+1. Salve o código em um arquivo (ex: `server.js`)
+2. Instale as dependências:
+```bash
+npm install express
+```
+3. Crie um arquivo `.env` (opcional) com:
+```env
+PORT=3000
+NODE_ENV=development
+```
+4. Execute:
+```bash
+node server.js
+```
+
+### Resposta da rota `/health`:
+```json
+{
+  "status": "operational",
+  "timestamp": "2023-08-01T12:00:00.000Z",
+  "details": {
+    "uptime": 120.5,
+    "environment": "development"
+  }
+}
+```
+
+Você pode personalizar a verificação de saúde adicionando:
+- Conexões com banco de dados
+- Verificação de endpoints externos
+- Status de cache
+- Monitoramento de processos
+
+Basta modificar a variável `isHealthy` e adicionar os campos necessários no objeto de resposta.
+

@@ -1,72 +1,52 @@
-[2026-05-25T10:58:42-03:00] INÍCIO benchmark | pasta=qwen2.5-coder-7b | ollama=qwen2.5-coder:7b | teste=3 | canal=openclaw
+[2026-05-25T12:43:11-03:00] INÍCIO benchmark | pasta=qwen2.5-coder-7b | ollama=qwen2.5-coder:7b | teste=3 | canal=openclaw
 
-======== 2026-05-25T10:58:42-03:00 — PROMPT ENVIADO ========
+======== 2026-05-25T12:43:11-03:00 — PROMPT ENVIADO ========
 Leia os arquivos do workspace e identifique possíveis melhorias arquiteturais.
 
-======== 2026-05-25T10:58:43-03:00 — MODELO (openclaw models set) ========
+======== 2026-05-25T12:43:12-03:00 — MODELO (openclaw models set) ========
 Updated config: ~/.openclaw/openclaw.json
   Backup: ~/.openclaw/openclaw.json.bak
 Default model: ollama/qwen2.5-coder:7b
 
-======== 2026-05-25T10:59:05-03:00 — EXECUÇÃO (openclaw) ========
-[2026-05-25T10:59:05-03:00] Comando: openclaw agent --agent main --message "<prompt>" --json
-[2026-05-25T10:59:05-03:00] Aviso: OpenClaw pode responder com tool-call em JSON; para texto direto use canal ollama.
-[2026-05-25T10:59:17-03:00] Duração: 12 segundos
+======== 2026-05-25T12:43:35-03:00 — EXECUÇÃO (openclaw) ========
+[2026-05-25T12:43:35-03:00] Comando: openclaw agent --agent main --message "<prompt>" --json
+[2026-05-25T12:43:35-03:00] Aviso: OpenClaw pode responder com tool-call em JSON; para texto direto use canal ollama.
+[2026-05-25T12:43:58-03:00] Duração: 23 segundos
 
-======== 2026-05-25T10:59:17-03:00 — RESPOSTA DO MODELO (texto legível) ========
-{
-  "name": "read",
-  "arguments": {
-    "path": "/workspace"
-  }
-}
-{
-  "name": "read",
-  "arguments": {
-    "path": "/workspace"
-  }
-}
-[2026-05-25T10:59:17-03:00] AVISO: resposta parece tool-call JSON, não texto. Re-rode com: ./sandbox/rodar-teste.sh qwen2.5-coder-7b 3 ollama
+======== 2026-05-25T12:43:58-03:00 — RESPOSTA DO MODELO (texto legível) ========
+Context overflow: prompt too large for the model. Try /reset (or /new) to start a fresh session, or use a larger-context model.
 
-======== 2026-05-25T10:59:17-03:00 — RESPOSTA BRUTA JSON (se houver) ========
+======== 2026-05-25T12:43:58-03:00 — RESPOSTA BRUTA JSON (se houver) ========
 {
-  "runId": "01f4f72f-198b-4bad-a48b-607b0880b6af",
+  "runId": "6b917419-32f2-4fda-a800-583489514afa",
   "status": "ok",
   "summary": "completed",
   "result": {
     "payloads": [
       {
-        "text": "{\n  \"name\": \"read\",\n  \"arguments\": {\n    \"path\": \"/workspace\"\n  }\n}",
+        "text": "Context overflow: prompt too large for the model. Try /reset (or /new) to start a fresh session, or use a larger-context model.",
         "mediaUrl": null
       }
     ],
     "meta": {
-      "durationMs": 6593,
+      "durationMs": 17890,
       "agentMeta": {
         "sessionId": "3ee19096-ae12-4b1d-a0a2-a1d19bc76d97",
         "sessionFile": "/home/user/.openclaw/agents/main/sessions/3ee19096-ae12-4b1d-a0a2-a1d19bc76d97.jsonl",
         "provider": "ollama",
         "model": "qwen2.5-coder:7b",
         "contextTokens": 32768,
-        "agentHarnessId": "pi",
-        "usage": {
-          "input": 4096,
-          "output": 24,
-          "total": 4120
-        },
         "lastCallUsage": {
-          "input": 4096,
-          "output": 24,
+          "input": 0,
+          "output": 0,
           "cacheRead": 0,
           "cacheWrite": 0,
-          "total": 4120
-        },
-        "promptTokens": 4096
+          "total": 0
+        }
       },
-      "aborted": false,
       "systemPromptReport": {
         "source": "run",
-        "generatedAt": 1779717551299,
+        "generatedAt": 1779723836429,
         "sessionId": "3ee19096-ae12-4b1d-a0a2-a1d19bc76d97",
         "sessionKey": "agent:main:main",
         "provider": "ollama",
@@ -86,9 +66,9 @@ Default model: ollama/qwen2.5-coder:7b
           "sandboxed": false
         },
         "systemPrompt": {
-          "chars": 28718,
+          "chars": 28700,
           "projectContextChars": 13519,
-          "nonProjectContextChars": 15199
+          "nonProjectContextChars": 15181
         },
         "injectedWorkspaceFiles": [
           {
@@ -342,87 +322,65 @@ Default model: ollama/qwen2.5-coder:7b
           "runtimeContextChars": 0
         }
       },
-      "finalPromptText": "[Mon 2026-05-25 10:59 GMT-3] Leia os arquivos do workspace e identifique possíveis melhorias arquiteturais.",
-      "finalAssistantVisibleText": "{\n  \"name\": \"read\",\n  \"arguments\": {\n    \"path\": \"/workspace\"\n  }\n}",
-      "finalAssistantRawText": "{\n  \"name\": \"read\",\n  \"arguments\": {\n    \"path\": \"/workspace\"\n  }\n}",
       "replayInvalid": false,
-      "livenessState": "working",
-      "stopReason": "stop",
-      "executionTrace": {
-        "winnerProvider": "ollama",
-        "winnerModel": "qwen2.5-coder:7b",
-        "attempts": [
-          {
-            "provider": "ollama",
-            "model": "qwen2.5-coder:7b",
-            "result": "success",
-            "stage": "assistant"
-          }
-        ],
-        "fallbackUsed": false,
-        "runner": "embedded"
-      },
-      "requestShaping": {
-        "authMode": "auth-profile",
-        "thinking": "off"
-      },
-      "completion": {
-        "stopReason": "stop",
-        "finishReason": "stop"
+      "livenessState": "blocked",
+      "error": {
+        "kind": "context_overflow",
+        "message": "Context overflow: prompt too large for the model (precheck)."
       }
     }
   }
 }
 
-======== 2026-05-25T10:59:17-03:00 — MEMÓRIA (free -h) ========
+======== 2026-05-25T12:43:58-03:00 — MEMÓRIA (free -h) ========
                total        used        free      shared  buff/cache   available
-Mem:            46Gi        13Gi       1,8Gi       440Mi        32Gi        33Gi
-Swap:          8,0Gi       876Ki       8,0Gi
+Mem:            46Gi        11Gi       1,6Gi       230Mi        34Gi        35Gi
+Swap:          8,0Gi       1,9Gi       6,1Gi
 
-======== 2026-05-25T10:59:17-03:00 — GPU (últimas 40 linhas de rocm-latest.log) ========
+======== 2026-05-25T12:43:58-03:00 — GPU (últimas 40 linhas de rocm-latest.log) ========
 
-===== 2026-05-25T10:59:13-03:00 =====
-
-
-========================= ROCm System Management Interface =========================
-=================================== Concise Info ===================================
-GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
-0    53.0c           118.0W  2479Mhz  1124Mhz  32.94%  auto  145.0W   75%   100%  
-====================================================================================
-=============================== End of ROCm SMI Log ================================
-
-===== 2026-05-25T10:59:14-03:00 =====
+===== 2026-05-25T12:43:55-03:00 =====
 
 
 ========================= ROCm System Management Interface =========================
 =================================== Concise Info ===================================
 GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
-0    55.0c           144.0W  2515Mhz  1124Mhz  32.94%  auto  145.0W   75%   100%  
+0    58.0c           144.0W  2515Mhz  1124Mhz  32.94%  auto  145.0W   81%   100%  
 ====================================================================================
 =============================== End of ROCm SMI Log ================================
 
-===== 2026-05-25T10:59:15-03:00 =====
+===== 2026-05-25T12:43:56-03:00 =====
 
 
 ========================= ROCm System Management Interface =========================
 =================================== Concise Info ===================================
 GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
-0    55.0c           144.0W  2525Mhz  1124Mhz  32.94%  auto  145.0W   75%   100%  
+0    57.0c           114.0W  1590Mhz  1124Mhz  32.94%  auto  145.0W   80%   8%    
 ====================================================================================
 =============================== End of ROCm SMI Log ================================
 
-===== 2026-05-25T10:59:17-03:00 =====
+===== 2026-05-25T12:43:57-03:00 =====
 
 
 ========================= ROCm System Management Interface =========================
 =================================== Concise Info ===================================
 GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
-0    56.0c           144.0W  2534Mhz  1124Mhz  32.94%  auto  145.0W   75%   100%  
+0    49.0c           33.0W   1622Mhz  1124Mhz  32.94%  auto  145.0W   80%   5%    
 ====================================================================================
 =============================== End of ROCm SMI Log ================================
 
-======== 2026-05-25T10:59:17-03:00 — FIM ========
-[2026-05-25T10:59:17-03:00] Arquivos:
-[2026-05-25T10:59:17-03:00]   LOG UNIFICADO: /home/user/Desktop/projeto-llms/resultados/qwen2.5-coder-7b/teste3/logs/unificado-20260525-105842.log
-[2026-05-25T10:59:17-03:00]   RESPOSTA:      /home/user/Desktop/projeto-llms/resultados/qwen2.5-coder-7b/teste3/respostas/resposta-20260525-105842.txt
-[2026-05-25T10:59:17-03:00]   JSON:          /home/user/Desktop/projeto-llms/resultados/qwen2.5-coder-7b/teste3/respostas/resposta-20260525-105842.json
+===== 2026-05-25T12:43:58-03:00 =====
+
+
+========================= ROCm System Management Interface =========================
+=================================== Concise Info ===================================
+GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
+0    49.0c           32.0W   1318Mhz  1124Mhz  32.94%  auto  145.0W   80%   6%    
+====================================================================================
+=============================== End of ROCm SMI Log ================================
+
+======== 2026-05-25T12:43:58-03:00 — FIM ========
+[2026-05-25T12:43:59-03:00] Arquivos:
+[2026-05-25T12:43:59-03:00]   LOG UNIFICADO: /home/user/Desktop/projeto-llms/resultados/qwen2.5-coder-7b/teste3/logs/unificado-20260525-124311.log
+[2026-05-25T12:43:59-03:00]   RESPOSTA:      /home/user/Desktop/projeto-llms/resultados/qwen2.5-coder-7b/teste3/respostas/resposta-20260525-124311.txt
+[2026-05-25T12:43:59-03:00]   JSON:          /home/user/Desktop/projeto-llms/resultados/qwen2.5-coder-7b/teste3/respostas/resposta-20260525-124311.json

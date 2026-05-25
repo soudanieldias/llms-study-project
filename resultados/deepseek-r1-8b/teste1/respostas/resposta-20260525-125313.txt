@@ -1,0 +1,16 @@
+Thinking...
+Hmm, o usuário quer uma explicação bem concisa sobre agentes de IA em até 5 linhas. Isso sugere que ele provavelmente precisa de uma definição rápida e objetiva, talvez para um contexto acadêmico ou profissional onde tempo é limitado.
+
+Vamos ver... Um agente de IA é um conceito central na área, então preciso equilibrar precisão com brevidade. O usuário pode estar começando a aprender sobre IA ou precisando contextualizar o termo para um trabalho.
+
+Primeiro, devo definir claramente o que é um agente de IA - um sistema que recebe informações e age para alcançar objetivos. Mas 5 linhas são muito pouco, então preciso incluir também que podem ser humanos ou artificiais, e mencionar suas principais características: sensores, processamento e ações.
+
+Ah, e não posso esquecer de destacar que isso vai além de chatbots, pois muitas pessoas confundem agentes de IA com aplicações mais simples. Melhor mencionar aplicações como automação e análise de dados para dar contexto prático.
+
+Preciso manter um tom didático mas direto, já que o usuário pediu uma explicação técnica enxuta. Vou evitar exemplos muito complexos para não ultrapassar o limite de linhas.
+...done thinking.
+
+Um **agente de IA** é um sistema ou programa que recebe informações (sensores), processa dados e executa ações (ações) para alcançar objetivos específicos, agindo de forma autônoma ou semi-autônoma.
+
+Pode ser um humano (com suas capacidades cognitivas) ou uma entidade artificial (como um chatbot ou robô). Os agentes de IA percebem seu ambiente, tomam decisões e realizam ações para se adaptar e resolver problemas, desde a automação de tarefas até a análise complexa de dados.
+

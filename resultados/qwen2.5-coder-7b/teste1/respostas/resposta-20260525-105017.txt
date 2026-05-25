@@ -1,2 +1,0 @@
-Um agente de IA é uma inteligência artificial projetada para realizar tarefas específicas ou interagir com ambientes humanos. Ele pode aprender, processar informações e tomar decisões autonomamente, ajudando a automatizar processos repetitivos ou complexos. Agentes de IA podem ser encontrados em diversos setores, como saúde, finanças, assistência virtual e automação industrial.
-

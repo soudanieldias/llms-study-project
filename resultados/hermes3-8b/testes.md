@@ -409,10 +409,10 @@ _(Arquivos brutos em `teste5/` — não versionados; ver `.gitignore`.)_
 
 | Teste | GPU pico | VRAM pico | Temp pico | Tempo | Canal    |
 | ----- | -------- | --------- | --------- | ----- | -------- |
-| 1     | 100      | 82        | 57.0      | 8s    | ollama   |
-| 2     | 98       | 77        | 56.0      | 7s    | ollama   |
-| 3     | 100      | 77        | 58.0      | 43s   | openclaw |
-| 4     | 100      | 77        | 57.0      | 19s   | ollama   |
-| 5     | 100      | 77        | 56.0      | 12s   | ollama   |
+| 1     | 100      | 78        | 60.0      | 11s   | ollama   |
+| 2     | 100      | 72        | 60.0      | 8s    | ollama   |
+| 3     | 100      | 72        | 63.0      | 22s   | openclaw |
+| 4     | 100      | 76        | 64.0      | 23s   | ollama   |
+| 5     | 100      | 77        | 63.0      | 15s   | ollama   |
 
 **Veredito (RX 7600 XT 8GB):** \_

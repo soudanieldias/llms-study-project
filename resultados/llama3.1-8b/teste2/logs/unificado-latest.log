@@ -1,109 +1,112 @@
-[2026-05-25T11:07:29-03:00] INÍCIO benchmark | pasta=llama3.1-8b | ollama=llama3.1:8b | teste=2 | canal=ollama
+[2026-05-25T12:50:02-03:00] INÍCIO benchmark | pasta=llama3.1-8b | ollama=llama3.1:8b | teste=2 | canal=ollama
 
-======== 2026-05-25T11:07:29-03:00 — PROMPT ENVIADO ========
+======== 2026-05-25T12:50:02-03:00 — PROMPT ENVIADO ========
 Crie uma API REST em Node.js com rota /health usando Express.
 
-======== 2026-05-25T11:07:30-03:00 — MODELO (openclaw models set) ========
+======== 2026-05-25T12:50:03-03:00 — MODELO (openclaw models set) ========
 Updated config: ~/.openclaw/openclaw.json
   Backup: ~/.openclaw/openclaw.json.bak
 Default model: ollama/llama3.1:8b
 
-======== 2026-05-25T11:07:52-03:00 — EXECUÇÃO (ollama) ========
-[2026-05-25T11:07:52-03:00] Comando: ollama run llama3.1:8b "<prompt>"
-[?2026h[?25l[1G⠙ [K[?25h[?2026l[?25l[?2026h[?25l[1G[K[?25h[?2026l[2K[1G[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[2026-05-25T11:07:59-03:00] Duração: 7 segundos
+======== 2026-05-25T12:50:26-03:00 — EXECUÇÃO (ollama) ========
+[2026-05-25T12:50:26-03:00] Comando: ollama run llama3.1:8b "<prompt>"
+[?2026h[?25l[1G⠋ [K[?25h[?2026l[?25l[?2026h[?25l[1G[K[?25h[?2026l[2K[1G[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[2026-05-25T12:50:36-03:00] Duração: 10 segundos
 
-======== 2026-05-25T11:07:59-03:00 — RESPOSTA DO MODELO (texto legível) ========
-Aqui está um exemplo de como criar uma API REST em Node.js utilizando Express e a rota `/health` para verificar o estado da aplicação.
+======== 2026-05-25T12:50:36-03:00 — RESPOSTA DO MODELO (texto legível) ========
+Aqui está um exemplo de como criar uma API REST em Node.js com a rota `/health` utilizando o framework Express:
 
 ```javascript
 const express = require('express');
 const app = express();
+
+// Configuração da API para lidar com JSON
+app.use(express.json());
+
+// Rota /health
+app.get('/health', (req, res) => {
+    // Resposta que indica a saúde da aplicação
+    const response = {
+        status: 'UP',
+        message: 'Servidor está funcionando normalmente'
+    };
+
+    // Envio da resposta
+    res.status(200).json(response);
+});
+
+// Definição da porta de escuta da API
 const port = 3000;
 
-app.use(express.json()); // Utilizar corpo da requisição json
-
-// Rota de verificação do status da aplicação
-app.get('/health', (req, res) => {
-    res.status(200).json({
-        status: 'online',
-        message: 'A aplicação está funcionando'
-    });
-});
-
+// Execução da API
 app.listen(port, () => {
-    console.log(`API escutando na porta ${port}`);
+    console.log(`API está funcionando em http://localhost:${port}`);
 });
 ```
 
-Neste exemplo, o arquivo `server.js` cria um novo servidor com Express no endereço `localhost:3000`. A rota `/health` é utilizada para enviar uma requisição GET e verificar se a aplicação está funcionando.
+Nesse exemplo:
 
-Para testar essa API, você pode utilizar ferramentas como Postman ou cURL. Por exemplo:
+1. Primeiramente, importamos o módulo `express` e criamos um objeto `app`, que é a nossa aplicação Express.
+2. Configuramos o nosso servidor para lidar com requisições de corpo JSON, utilizando o método `use()` do express com a função `express.json()`.
+3. Definimos uma rota GET `/health`, cujo handler simplesmente envia um objeto JSON indicando que a aplicação está funcionando corretamente (`UP`).
+4. Finalmente, definimos qual porta nossa API estará escutando, e iniciamos nosso servidor utilizando o método `listen()` do objeto `app`.
 
-```bash
-# Utilizando o comando cURL
-curl -X GET http://localhost:3000/health
+Para rodar essa aplicação, você precisará ter instalado o Node.js em seu sistema e, usando a linha de comando, navegar até a pasta onde está armazenada a sua aplicação e executá-la com o comando `node [nome-do-arquivo-da-aplicação].js`. Substitua `[nome-do-arquivo-da-aplicação]` pelo nome real do arquivo contendo sua aplicação.
 
-# Utilizando Postman
-GET http://localhost:3000/health
-```
-
-A resposta esperada é um JSON com status 200 e mensagem de que a aplicação está funcionando.
-
-Você pode adicionar mais rotas e recursos conforme necessário para sua API.
+Assim que ela estiver rodando, você pode acessar a rota `/health` através de seu navegador ou usando ferramentas como `curl` para verificar se o servidor está funcionando corretamente.
 
 
-======== 2026-05-25T11:07:59-03:00 — RESPOSTA BRUTA JSON (se houver) ========
+======== 2026-05-25T12:50:36-03:00 — RESPOSTA BRUTA JSON (se houver) ========
 {"source":"ollama-cli"}
 
-======== 2026-05-25T11:07:59-03:00 — MEMÓRIA (free -h) ========
+======== 2026-05-25T12:50:36-03:00 — MEMÓRIA (free -h) ========
                total        used        free      shared  buff/cache   available
-Mem:            46Gi        13Gi       4,0Gi       438Mi        30Gi        33Gi
-Swap:          8,0Gi       904Ki       8,0Gi
+Mem:            46Gi       9,5Gi       3,7Gi        79Mi        34Gi        37Gi
+Swap:          8,0Gi       1,6Gi       6,4Gi
 
-======== 2026-05-25T11:07:59-03:00 — GPU (últimas 40 linhas de rocm-latest.log) ========
+======== 2026-05-25T12:50:36-03:00 — GPU (últimas 40 linhas de rocm-latest.log) ========
 
-===== 2026-05-25T11:07:55-03:00 =====
-
-
-========================= ROCm System Management Interface =========================
-=================================== Concise Info ===================================
-GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
-0    53.0c           144.0W  2512Mhz  1124Mhz  32.94%  auto  145.0W   80%   96%   
-====================================================================================
-=============================== End of ROCm SMI Log ================================
-
-===== 2026-05-25T11:07:56-03:00 =====
+===== 2026-05-25T12:50:33-03:00 =====
 
 
 ========================= ROCm System Management Interface =========================
 =================================== Concise Info ===================================
 GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
-0    53.0c           144.0W  2517Mhz  1124Mhz  32.94%  auto  145.0W   80%   96%   
+0    59.0c           144.0W  2517Mhz  1124Mhz  32.94%  auto  145.0W   78%   96%   
 ====================================================================================
 =============================== End of ROCm SMI Log ================================
 
-===== 2026-05-25T11:07:57-03:00 =====
+===== 2026-05-25T12:50:34-03:00 =====
 
 
 ========================= ROCm System Management Interface =========================
 =================================== Concise Info ===================================
 GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
-0    54.0c           144.0W  2517Mhz  1124Mhz  32.94%  auto  145.0W   80%   100%  
+0    59.0c           144.0W  2522Mhz  1124Mhz  32.94%  auto  145.0W   78%   95%   
 ====================================================================================
 =============================== End of ROCm SMI Log ================================
 
-===== 2026-05-25T11:07:58-03:00 =====
+===== 2026-05-25T12:50:35-03:00 =====
 
 
 ========================= ROCm System Management Interface =========================
 =================================== Concise Info ===================================
 GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
-0    54.0c           144.0W  2517Mhz  1124Mhz  32.94%  auto  145.0W   80%   100%  
+0    60.0c           144.0W  2516Mhz  1124Mhz  32.94%  auto  145.0W   79%   100%  
 ====================================================================================
 =============================== End of ROCm SMI Log ================================
 
-======== 2026-05-25T11:07:59-03:00 — FIM ========
-[2026-05-25T11:07:59-03:00] Arquivos:
-[2026-05-25T11:07:59-03:00]   LOG UNIFICADO: /home/user/Desktop/projeto-llms/resultados/llama3.1-8b/teste2/logs/unificado-20260525-110729.log
-[2026-05-25T11:07:59-03:00]   RESPOSTA:      /home/user/Desktop/projeto-llms/resultados/llama3.1-8b/teste2/respostas/resposta-20260525-110729.txt
-[2026-05-25T11:07:59-03:00]   JSON:          /home/user/Desktop/projeto-llms/resultados/llama3.1-8b/teste2/respostas/resposta-20260525-110729.json
+===== 2026-05-25T12:50:36-03:00 =====
+
+
+========================= ROCm System Management Interface =========================
+=================================== Concise Info ===================================
+GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
+0    60.0c           144.0W  2513Mhz  1124Mhz  33.73%  auto  145.0W   79%   100%  
+====================================================================================
+=============================== End of ROCm SMI Log ================================
+
+======== 2026-05-25T12:50:36-03:00 — FIM ========
+[2026-05-25T12:50:36-03:00] Arquivos:
+[2026-05-25T12:50:36-03:00]   LOG UNIFICADO: /home/user/Desktop/projeto-llms/resultados/llama3.1-8b/teste2/logs/unificado-20260525-125002.log
+[2026-05-25T12:50:36-03:00]   RESPOSTA:      /home/user/Desktop/projeto-llms/resultados/llama3.1-8b/teste2/respostas/resposta-20260525-125002.txt
+[2026-05-25T12:50:36-03:00]   JSON:          /home/user/Desktop/projeto-llms/resultados/llama3.1-8b/teste2/respostas/resposta-20260525-125002.json

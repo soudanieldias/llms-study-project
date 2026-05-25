@@ -1,0 +1,58 @@
+Com base na sua solicitação, aqui está o modelo que você solicitou:
+
+**Modelo de Agente de Notícias de Tecnologia**
+
+O agente de notícias é um sistema automatizado responsável por monitorar e coletar notícias sobre tecnologia. O objetivo do agente é fornecer informações precisas e atualizadas para os usuários.
+
+**Estrutura do Modelo**
+
+1. **Ingestão**: o agente coleta notícias de fontes RSS, APIs e scraping.
+2. **Normalização**: as notícias são normalizadas para eliminar redundâncias e garantir que todas as informações estejam no formato correto.
+3. **Classificação**: o modelo classifica as notícias com base em sua relevância e importância.
+4. **Sumarização**: o agente resumiu as notícias para fornecer uma visão geral rápida das principais informações.
+5. **Tool Calling**: o agente pode usar ferramentas de tool calling para coletar dados adicionais ou executar ações automatizadas.
+
+**Componentes do Modelo**
+
+1. **Modelo de Linguagem Natural (LLM)**: o modelo utiliza um LLM para classificar e resumir as notícias.
+2. **Scheduler**: o agente tem um scheduler que permite definir horários específicos para coletar notícias e atualizar os resultados.
+3. **Pipeline de Ingestão**: o agente tem uma pipeline de ingestão que permite coletar notícias de diferentes fontes.
+4. **Sistema de Hot News**: o agente detecta notícias "quentes" e envia alertas para os usuários.
+
+**Bibliotecas e Ferramentas Utilizadas**
+
+1. **Node.js**: a linguagem de programação utilizada para desenvolver o agente.
+2. **Python**: utilizado para alguns componentes do modelo, como scraping e classificação de notícias.
+3. **Ollama**: uma biblioteca de LLMs que fornece funcionalidades de processamento de linguagem natural.
+4. **RSS-parser**: uma biblioteca utilizada para coletar informações RSS.
+
+**Arquitetura do Agente**
+
+A arquitetura do agente é baseada em microserviços, onde cada componente tem sua própria API e pode ser escalado separadamente.
+
+**Comportamento Esperado do Agente**
+
+1. **Monitorar fontes de notícias**: o agente coleta notícias de fontes RSS, APIs e scraping.
+2. **Classificar e resumir notícias**: o modelo classifica e resume as notícias para fornecer informações precisas e atualizadas.
+3. **Detecção de Hot News**: o agente detecta notícias "quentes" e envia alertas para os usuários.
+
+**Parâmetros do Modelo**
+
+1. **Taxa de coleta de notícias**: a taxa em que as notícias são coletadas.
+2. **Taxa de atualização dos resultados**: a taxa em que os resultados são atualizados.
+3. **Configuração da classificação das notícias**: a configuração utilizada para classificar e resumir as notícias.
+
+**Testes Esperados**
+
+1. **Teste de coleta de notícias**: o agente deve coletar notícias de diferentes fontes.
+2. **Teste de classificação das notícias**: o modelo deve classificar corretamente as notícias.
+3. **Teste de detecção de Hot News**: o agente deve detectar corretamente notícias "quentes".
+
+**Critérios de Aceite**
+
+1. **O agente deve coletar e classificar notícias com precisão**.
+2. **O agente deve fornecer informações atualizadas e precisas para os usuários**.
+3. **O agente deve detectar corretamente notícias "quentes"**.
+
+Essa é uma visão geral do modelo que você solicitou. Se houver alguma alteração ou adição, por favor, não hesite em me informar.
+

@@ -54,8 +54,7 @@ RESP_DIR="$TESTE_DIR/respostas"
 mkdir -p "$LOG_DIR" "$RESP_DIR"
 
 STAMP="$(date +%Y%m%d-%H%M%S)"
-UNIFIED="$LOG_DIR/unificado-${STAMP}.log"
-UNIFIED_LATEST="$LOG_DIR/unificado-latest.log"
+UNIFIED="$LOG_DIR/unificado-latest.log"
 RESP_JSON="$RESP_DIR/resposta-${STAMP}.json"
 RESP_TXT="$RESP_DIR/resposta-${STAMP}.txt"
 RESP_LATEST="$RESP_DIR/resposta-latest.txt"
@@ -171,7 +170,6 @@ log "  LOG UNIFICADO: $UNIFIED"
 log "  RESPOSTA:      $RESP_TXT"
 log "  JSON:          $RESP_JSON"
 
-cp -f "$UNIFIED" "$UNIFIED_LATEST"
 cp -f "$RESP_TXT" "$RESP_LATEST" 2>/dev/null || true
 
 echo ""

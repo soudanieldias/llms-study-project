@@ -1,0 +1,65 @@
+================================================================================
+  RODADA COMPLETA DO ZERO — projeto-llms
+  Execute um bloco por vez no terminal (na ordem).
+================================================================================
+
+# --- 0) Ir para o repositório ---
+cd ~/Desktop/projeto-llms
+
+# --- 1) Garantir que nada do benchmark está rodando ---
+pkill -f 'scripts/rodar-todos' 2>/dev/null || true
+pkill -f 'scripts/rodar-modelo' 2>/dev/null || true
+pkill -f 'scripts/rodar-teste' 2>/dev/null || true
+pkill -f 'scripts/log-rocm' 2>/dev/null || true
+sleep 2
+
+# --- 2) Limpar APENAS logs (já feito pelo assistente; repita se precisar) ---
+find resultados -path '*/teste*/logs/*' -type f -delete
+rm -f scripts/benchmark-run.log
+
+# --- 3) OPCIONAL: apagar também respostas antigas (rodada 100% nova) ---
+# find resultados -path '*/teste*/respostas/*' -type f -delete
+
+# --- 4) Conferir Ollama (modelos locais) ---
+ollama list
+
+# --- 5) Rodar os 7 modelos × 5 testes (~30–60 min; deixe o terminal aberto) ---
+./scripts/rodar-todos.sh 2>&1 | tee scripts/benchmark-run.log
+
+# --- 6) Se rodou só parte, reimportar métricas nos testes.md ---
+python3 scripts/popular-testes-md.py
+
+# --- 7) Atualizar tabela consolidada ---
+python3 scripts/atualizar-tabela-consolidada.py
+
+# --- 8) OPCIONAL: versionar nova rodada ---
+# git add -A
+# git status
+# git commit -m "benchmark: nova rodada completa com logs e métricas"
+
+================================================================================
+  ALTERNATIVA: um modelo por vez (mais controle)
+================================================================================
+
+cd ~/Desktop/projeto-llms
+
+./scripts/rodar-modelo.sh qwen2.5-coder-7b
+./scripts/rodar-modelo.sh mistral-7b
+./scripts/rodar-modelo.sh llama3.1-8b
+./scripts/rodar-modelo.sh deepseek-r1-8b
+./scripts/rodar-modelo.sh hermes3-8b
+./scripts/rodar-modelo.sh nous-hermes2-mistral-7b
+./scripts/rodar-modelo.sh nous-hermes2-10.7b
+
+python3 scripts/popular-testes-md.py
+python3 scripts/atualizar-tabela-consolidada.py
+
+================================================================================
+  UM teste isolado (debug)
+================================================================================
+
+cd ~/Desktop/projeto-llms
+./scripts/rodar-teste.sh hermes3-8b 3
+python3 scripts/popular-testes-md.py
+
+================================================================================

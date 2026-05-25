@@ -1,42 +1,75 @@
-[2026-05-25T11:18:54-03:00] INÍCIO benchmark | pasta=hermes3-8b | ollama=hermes3:8b | teste=3 | canal=openclaw
+[2026-05-25T13:01:22-03:00] INÍCIO benchmark | pasta=hermes3-8b | ollama=hermes3:8b | teste=3 | canal=openclaw
 
-======== 2026-05-25T11:18:54-03:00 — PROMPT ENVIADO ========
+======== 2026-05-25T13:01:22-03:00 — PROMPT ENVIADO ========
 Leia os arquivos do workspace e identifique possíveis melhorias arquiteturais.
 
-======== 2026-05-25T11:18:55-03:00 — MODELO (openclaw models set) ========
+======== 2026-05-25T13:01:23-03:00 — MODELO (openclaw models set) ========
 Updated config: ~/.openclaw/openclaw.json
   Backup: ~/.openclaw/openclaw.json.bak
 Default model: ollama/hermes3:8b
 
-======== 2026-05-25T11:19:17-03:00 — EXECUÇÃO (openclaw) ========
-[2026-05-25T11:19:17-03:00] Comando: openclaw agent --agent main --message "<prompt>" --json
-[2026-05-25T11:19:17-03:00] Aviso: OpenClaw pode responder com tool-call em JSON; para texto direto use canal ollama.
-[2026-05-25T11:20:00-03:00] Duração: 43 segundos
+======== 2026-05-25T13:01:46-03:00 — EXECUÇÃO (openclaw) ========
+[2026-05-25T13:01:46-03:00] Comando: openclaw agent --agent main --message "<prompt>" --json
+[2026-05-25T13:01:46-03:00] Aviso: OpenClaw pode responder com tool-call em JSON; para texto direto use canal ollama.
+[2026-05-25T13:02:08-03:00] Duração: 22 segundos
 
-======== 2026-05-25T11:20:00-03:00 — RESPOSTA DO MODELO (texto legível) ========
-It seems there was an error when trying to read the file. The error message indicates that the specified file does not exist or cannot be accessed.
-To resolve this issue, please double-check the file path you provided and make sure it is correct. If the file has been moved or deleted, you will need to update the file path in your code accordingly.
-If you are still having trouble locating the correct file, consider checking if there are any permissions issues preventing access to the file. Ensure that your application has the necessary read permissions for the specified file.
-Once you have verified and corrected the file path, re-running your code should resolve this error. If the issue persists, please provide more details about your setup, including how you are running the code and the relevant surrounding context if there is any additional logic involved.
-It seems there was an error when trying to read the file. The error message indicates that the specified file does not exist or cannot be accessed.
-To resolve this issue, please double-check the file path you provided and make sure it is correct. If the file has been moved or deleted, you will need to update the file path in your code accordingly.
-If you are still having trouble locating the correct file, consider checking if there are any permissions issues preventing access to the file. Ensure that your application has the necessary read permissions for the specified file.
-Once you have verified and corrected the file path, re-running your code should resolve this error. If the issue persists, please provide more details about your setup, including how you are running the code and the relevant surrounding context if there is any additional logic involved.
-
-======== 2026-05-25T11:20:00-03:00 — RESPOSTA BRUTA JSON (se houver) ========
+======== 2026-05-25T13:02:08-03:00 — RESPOSTA DO MODELO (texto legível) ========
+To validate the provided JSON, you need to add a "path" property with an appropriate value. For example:
 {
-  "runId": "6dc1cda9-9fd9-4ec8-815b-e46d5da5c157",
+  "name": "read",
+  "arguments": {
+    "path": "<absolute-or-relative-path-to-read>",
+    "limit": null,
+    "offset": null
+  }
+}
+In this case, replace `<absolute-or-relative-path-to-read>` with the actual path you want to read from. The other two properties, "limit" and "offset", can be kept as null if not needed.
+Here's the corrected JSON:
+{
+  "name": "read",
+  "arguments": {
+    "path": "architecture/ecs.md",
+    "limit": null,
+    "offset": null
+  }
+}
+This JSON object has all the required properties specified in the schema, making it a valid function call.
+To validate the provided JSON, you need to add a "path" property with an appropriate value. For example:
+{
+  "name": "read",
+  "arguments": {
+    "path": "<absolute-or-relative-path-to-read>",
+    "limit": null,
+    "offset": null
+  }
+}
+In this case, replace `<absolute-or-relative-path-to-read>` with the actual path you want to read from. The other two properties, "limit" and "offset", can be kept as null if not needed.
+Here's the corrected JSON:
+{
+  "name": "read",
+  "arguments": {
+    "path": "architecture/ecs.md",
+    "limit": null,
+    "offset": null
+  }
+}
+This JSON object has all the required properties specified in the schema, making it a valid function call.
+[2026-05-25T13:02:08-03:00] AVISO: resposta parece tool-call JSON, não texto. Re-rode com: ./scripts/rodar-teste.sh hermes3-8b 3 ollama
+
+======== 2026-05-25T13:02:08-03:00 — RESPOSTA BRUTA JSON (se houver) ========
+{
+  "runId": "55fe4b92-e8a6-4eea-a525-a31da2c7447e",
   "status": "ok",
   "summary": "completed",
   "result": {
     "payloads": [
       {
-        "text": "It seems there was an error when trying to read the file. The error message indicates that the specified file does not exist or cannot be accessed.\n\nTo resolve this issue, please double-check the file path you provided and make sure it is correct. If the file has been moved or deleted, you will need to update the file path in your code accordingly.\n\nIf you are still having trouble locating the correct file, consider checking if there are any permissions issues preventing access to the file. Ensure that your application has the necessary read permissions for the specified file.\n\nOnce you have verified and corrected the file path, re-running your code should resolve this error. If the issue persists, please provide more details about your setup, including how you are running the code and the relevant surrounding context if there is any additional logic involved.",
+        "text": "To validate the provided JSON, you need to add a \"path\" property with an appropriate value. For example:\n\n{\n  \"name\": \"read\",\n  \"arguments\": {\n    \"path\": \"<absolute-or-relative-path-to-read>\",\n    \"limit\": null,\n    \"offset\": null\n  }\n}\n\nIn this case, replace `<absolute-or-relative-path-to-read>` with the actual path you want to read from. The other two properties, \"limit\" and \"offset\", can be kept as null if not needed.\n\nHere's the corrected JSON:\n\n{\n  \"name\": \"read\",\n  \"arguments\": {\n    \"path\": \"architecture/ecs.md\",\n    \"limit\": null,\n    \"offset\": null\n  }\n}\n\nThis JSON object has all the required properties specified in the schema, making it a valid function call.",
         "mediaUrl": null
       }
     ],
     "meta": {
-      "durationMs": 36264,
+      "durationMs": 16487,
       "agentMeta": {
         "sessionId": "3ee19096-ae12-4b1d-a0a2-a1d19bc76d97",
         "sessionFile": "/home/user/.openclaw/agents/main/sessions/3ee19096-ae12-4b1d-a0a2-a1d19bc76d97.jsonl",
@@ -45,23 +78,23 @@ Once you have verified and corrected the file path, re-running your code should 
         "contextTokens": 131072,
         "agentHarnessId": "pi",
         "usage": {
-          "input": 20480,
-          "output": 495,
-          "total": 4259
+          "input": 8192,
+          "output": 211,
+          "total": 4268
         },
         "lastCallUsage": {
           "input": 4096,
-          "output": 163,
+          "output": 172,
           "cacheRead": 0,
           "cacheWrite": 0,
-          "total": 4259
+          "total": 4268
         },
         "promptTokens": 4096
       },
       "aborted": false,
       "systemPromptReport": {
         "source": "run",
-        "generatedAt": 1779718765429,
+        "generatedAt": 1779724913608,
         "sessionId": "3ee19096-ae12-4b1d-a0a2-a1d19bc76d97",
         "sessionKey": "agent:main:main",
         "provider": "ollama",
@@ -81,9 +114,9 @@ Once you have verified and corrected the file path, re-running your code should 
           "sandboxed": false
         },
         "systemPrompt": {
-          "chars": 28700,
+          "chars": 28682,
           "projectContextChars": 13519,
-          "nonProjectContextChars": 15181
+          "nonProjectContextChars": 15163
         },
         "injectedWorkspaceFiles": [
           {
@@ -337,9 +370,9 @@ Once you have verified and corrected the file path, re-running your code should 
           "runtimeContextChars": 0
         }
       },
-      "finalPromptText": "[Mon 2026-05-25 11:19 GMT-3] Leia os arquivos do workspace e identifique possíveis melhorias arquiteturais.",
-      "finalAssistantVisibleText": "It seems there was an error when trying to read the file. The error message indicates that the specified file does not exist or cannot be accessed.\n\nTo resolve this issue, please double-check the file path you provided and make sure it is correct. If the file has been moved or deleted, you will need to update the file path in your code accordingly.\n\nIf you are still having trouble locating the correct file, consider checking if there are any permissions issues preventing access to the file. Ensure that your application has the necessary read permissions for the specified file.\n\nOnce you have verified and corrected the file path, re-running your code should resolve this error. If the issue persists, please provide more details about your setup, including how you are running the code and the relevant surrounding context if there is any additional logic involved.",
-      "finalAssistantRawText": "It seems there was an error when trying to read the file. The error message indicates that the specified file does not exist or cannot be accessed.\n\nTo resolve this issue, please double-check the file path you provided and make sure it is correct. If the file has been moved or deleted, you will need to update the file path in your code accordingly.\n\nIf you are still having trouble locating the correct file, consider checking if there are any permissions issues preventing access to the file. Ensure that your application has the necessary read permissions for the specified file.\n\nOnce you have verified and corrected the file path, re-running your code should resolve this error. If the issue persists, please provide more details about your setup, including how you are running the code and the relevant surrounding context if there is any additional logic involved.",
+      "finalPromptText": "[Mon 2026-05-25 13:01 GMT-3] Leia os arquivos do workspace e identifique possíveis melhorias arquiteturais.",
+      "finalAssistantVisibleText": "To validate the provided JSON, you need to add a \"path\" property with an appropriate value. For example:\n\n{\n  \"name\": \"read\",\n  \"arguments\": {\n    \"path\": \"<absolute-or-relative-path-to-read>\",\n    \"limit\": null,\n    \"offset\": null\n  }\n}\n\nIn this case, replace `<absolute-or-relative-path-to-read>` with the actual path you want to read from. The other two properties, \"limit\" and \"offset\", can be kept as null if not needed.\n\nHere's the corrected JSON:\n\n{\n  \"name\": \"read\",\n  \"arguments\": {\n    \"path\": \"architecture/ecs.md\",\n    \"limit\": null,\n    \"offset\": null\n  }\n}\n\nThis JSON object has all the required properties specified in the schema, making it a valid function call.",
+      "finalAssistantRawText": "To validate the provided JSON, you need to add a \"path\" property with an appropriate value. For example:\n\n{\n  \"name\": \"read\",\n  \"arguments\": {\n    \"path\": \"<absolute-or-relative-path-to-read>\",\n    \"limit\": null,\n    \"offset\": null\n  }\n}\n\nIn this case, replace `<absolute-or-relative-path-to-read>` with the actual path you want to read from. The other two properties, \"limit\" and \"offset\", can be kept as null if not needed.\n\nHere's the corrected JSON:\n\n{\n  \"name\": \"read\",\n  \"arguments\": {\n    \"path\": \"architecture/ecs.md\",\n    \"limit\": null,\n    \"offset\": null\n  }\n}\n\nThis JSON object has all the required properties specified in the schema, making it a valid function call.",
       "replayInvalid": false,
       "livenessState": "working",
       "stopReason": "stop",
@@ -362,7 +395,7 @@ Once you have verified and corrected the file path, re-running your code should 
         "thinking": "off"
       },
       "toolSummary": {
-        "calls": 4,
+        "calls": 1,
         "tools": [
           "read"
         ],
@@ -376,55 +409,55 @@ Once you have verified and corrected the file path, re-running your code should 
   }
 }
 
-======== 2026-05-25T11:20:00-03:00 — MEMÓRIA (free -h) ========
+======== 2026-05-25T13:02:08-03:00 — MEMÓRIA (free -h) ========
                total        used        free      shared  buff/cache   available
-Mem:            46Gi        12Gi       3,2Gi       449Mi        31Gi        33Gi
-Swap:          8,0Gi       289Mi       7,7Gi
+Mem:            46Gi       9,0Gi       3,2Gi        70Mi        35Gi        37Gi
+Swap:          8,0Gi       1,8Gi       6,2Gi
 
-======== 2026-05-25T11:20:00-03:00 — GPU (últimas 40 linhas de rocm-latest.log) ========
+======== 2026-05-25T13:02:08-03:00 — GPU (últimas 40 linhas de rocm-latest.log) ========
 
-===== 2026-05-25T11:19:56-03:00 =====
-
-
-========================= ROCm System Management Interface =========================
-=================================== Concise Info ===================================
-GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
-0    58.0c           144.0W  2644Mhz  1124Mhz  35.69%  auto  145.0W   76%   95%   
-====================================================================================
-=============================== End of ROCm SMI Log ================================
-
-===== 2026-05-25T11:19:57-03:00 =====
+===== 2026-05-25T13:02:04-03:00 =====
 
 
 ========================= ROCm System Management Interface =========================
 =================================== Concise Info ===================================
 GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
-0    57.0c           145.0W  2649Mhz  1124Mhz  36.86%  auto  145.0W   76%   100%  
+0    63.0c           145.0W  2481Mhz  1124Mhz  33.73%  auto  145.0W   72%   100%  
 ====================================================================================
 =============================== End of ROCm SMI Log ================================
 
-===== 2026-05-25T11:19:58-03:00 =====
+===== 2026-05-25T13:02:05-03:00 =====
 
 
 ========================= ROCm System Management Interface =========================
 =================================== Concise Info ===================================
 GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
-0    57.0c           145.0W  2643Mhz  1124Mhz  36.86%  auto  145.0W   76%   96%   
+0    61.0c           144.0W  2644Mhz  1124Mhz  33.73%  auto  145.0W   72%   100%  
 ====================================================================================
 =============================== End of ROCm SMI Log ================================
 
-===== 2026-05-25T11:19:59-03:00 =====
+===== 2026-05-25T13:02:06-03:00 =====
 
 
 ========================= ROCm System Management Interface =========================
 =================================== Concise Info ===================================
 GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
-0    57.0c           121.0W  1396Mhz  1124Mhz  36.86%  auto  145.0W   76%   7%    
+0    61.0c           144.0W  2639Mhz  1124Mhz  33.73%  auto  145.0W   72%   100%  
 ====================================================================================
 =============================== End of ROCm SMI Log ================================
 
-======== 2026-05-25T11:20:00-03:00 — FIM ========
-[2026-05-25T11:20:00-03:00] Arquivos:
-[2026-05-25T11:20:00-03:00]   LOG UNIFICADO: /home/user/Desktop/projeto-llms/resultados/hermes3-8b/teste3/logs/unificado-20260525-111854.log
-[2026-05-25T11:20:00-03:00]   RESPOSTA:      /home/user/Desktop/projeto-llms/resultados/hermes3-8b/teste3/respostas/resposta-20260525-111854.txt
-[2026-05-25T11:20:00-03:00]   JSON:          /home/user/Desktop/projeto-llms/resultados/hermes3-8b/teste3/respostas/resposta-20260525-111854.json
+===== 2026-05-25T13:02:07-03:00 =====
+
+
+========================= ROCm System Management Interface =========================
+=================================== Concise Info ===================================
+GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan    Perf  PwrCap  VRAM%  GPU%  
+0    61.0c           145.0W  2630Mhz  1124Mhz  34.9%  auto  145.0W   72%   96%   
+====================================================================================
+=============================== End of ROCm SMI Log ================================
+
+======== 2026-05-25T13:02:08-03:00 — FIM ========
+[2026-05-25T13:02:08-03:00] Arquivos:
+[2026-05-25T13:02:08-03:00]   LOG UNIFICADO: /home/user/Desktop/projeto-llms/resultados/hermes3-8b/teste3/logs/unificado-20260525-130122.log
+[2026-05-25T13:02:08-03:00]   RESPOSTA:      /home/user/Desktop/projeto-llms/resultados/hermes3-8b/teste3/respostas/resposta-20260525-130122.txt
+[2026-05-25T13:02:08-03:00]   JSON:          /home/user/Desktop/projeto-llms/resultados/hermes3-8b/teste3/respostas/resposta-20260525-130122.json

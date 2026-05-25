@@ -1,31 +1,10 @@
- Para a realização deste projeto, você precisará seguir os passos abaixo para instalação e configuração de cada componente:
+ Baseado nos requisitos, a seguir estão alguns passos que podem ser seguidos para completar os objetivos da tarefa:
 
-1. **Instalação do Ollama**: Primeiro, você precisa instalar o Ollama na sua máquina local. Você pode fazer isso através do comando `npm install -g ollama`. Depois disso, inicie a execução do Ollama utilizando `ollama onboard --install-daemon`.
-2. **Configuração do OpenClaw**: Em seguida, você precisa configurar o OpenClaw para trabalhar com o Ollama. Para isso, execute `npm install -g openclaw@latest` e depois `openclaw onboard --install-daemon`. Neste momento, configure as opções a seguir:
-   - Provider: Ollama
-   - Base URL: `http://127.0.0.1:11434`
-   - Modo: Local only
-
-3. **Criação do agente de notícias**: Para criar o agente, você precisa seguir a estratégia sugerida acima:
-   - Camada 1 — Ingestão: Consumindo RSS ou APIs, coletando artigos e salvar links. Utilize Node.js, Python, feedparser, rss-parser ou outras bibliotecas de sua preferência.
-   - Camada 2 — Classificação: Use um modelo linguístico para classificar a relevância dos artigos, identificar categorias e detectar tendências. Utilize o melhor candidato definido no arquivo (esperado ser o Hermes).
-   - Camada 3 — Sumarização: Utilize um modelo linguístico para resumir as notícias. Para isso, utilize novamente o melhor candidato definido anteriormente (esperado ser o Hermes).
-   - Estratégia de Hot News Detection: Implemente uma estratégia para identificar notícias "quentes" utilizando a frequência das mesmas em várias fontes.
-   - Estratégia de Notificação: Inicie com logs, terminal e dashboard locais e, opcionalmente, explore integrações com Telegram, Discord, WhatsApp, Slack e e-mail.
-
-4. **Benchmark**: Realize um benchmark entre os modelos linguísticos para avaliar sua performance nos tópicos de sumarização, classificação e tool calling.
-5. **Entregáveis obrigatórios**: Após o processo de desenvolvimento, você precisa entregar as seguintes partes:
-   - Infraestrutura: O OpenClaw e o Ollama deverão estar instalados e funcionais em sua máquina.
-   - Benchmark: Um relatório completo contendo a comparativa dos modelos linguísticos.
-   - Agente de Notícias: O código-fonte do agente, sua arquitetura, o scheduler e as pipelines de ingestão e sumarização.
-   - Evidências: Imagens de tela, logs, consumo GPU, resumos semanais gerados automaticamente, alertas gerados e qualquer outra informação relevante.
-6. **Critérios de aceite**: O projeto será considerado concluído após a verificação dos seguintes critérios:
-   - OpenClaw rodando localmente
-   - Hermes integrado
-   - Agente de notícias funcionando
-   - Resumo semanal gerado automaticamente
-   - Hot news detectadas
-   - GPU local utilizada
-   - Comparativo técnico entregue
-   - Melhor modelo definido para agentes de notícias
+1. Instalação de Ollama e OpenClaw conforme as instruções oficiais na documentação oficial de cada uma delas.
+2. Configurar o OpenClaw utilizando Ollama como provedor, com base URL definida para `http://127.0.0.1:11434` e modo definido como "Local only".
+3. Implementação do agente de notícias de tecnologia seguindo a arquitetura descrita anteriormente. A ideia é que o agente cole, classifique, resuma e alertar sobre as principais notícias de tecnologia em tempo real.
+4. Utilização dos melhores modelos disponíveis para o agente de notícias, sendo que o Hermes é considerado um candidato forte devido à sua boa conversação, tool calling e sumarização. Porém, também é recomendável testar outros modelos como Qwen, Llama e DeepSeek para comparar suas habilidades.
+5. Teste das habilidades do agente de notícias, comparando os resultados obtidos com diferentes modelos, utilizando métricas como velocidade, uso da GPU e consumo de memória.
+6. Compilação de um relatório completo com todos os resultados obtidos durante o processo, incluindo as melhores configurações encontradas para OpenClaw e Ollama, descrição do agente de notícias, códigos fonte, arquiteturas, logas, benchmarks entre modelos e outros.
+7. Apresentação dos resultados obtidos ao fim da tarefa, com destaque para as melhores configurações encontradas e sugestões para melhorias futuras.
 

@@ -1,2 +1,2 @@
-Um agente de Inteligência Artificial (IA) é uma entidade programada para executar tarefas específicas, interagir com seu ambiente e adaptar-se a novas informações ou situações. Isso inclui tomar decisões baseadas em algoritmos e aprendizado de máquina. Aguardamos por feedbacks!
+Um agente de IA (Inteligência Artificial) é um modelo computacional projetado para realizar tarefas específicas, como aprender, racionalizar e tomar decisões baseadas em dados ou informações disponíveis. Estes agentes podem ser simples, como uma calculadora, ou complexos, como sistemas que controlam voos de drones ou robôs autônomos.
 

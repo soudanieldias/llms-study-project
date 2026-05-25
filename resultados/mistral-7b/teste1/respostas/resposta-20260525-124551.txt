@@ -1,0 +1,2 @@
+ Um agente de inteligência artificial (IA) é uma entidade virtual capaz de tomar decisões e executar ações baseadas em seu ambiente, objetivos e restrições. Ela aprende e interage com o mundo através de mecanismos de aprendizagem automática para alcançar seus objetivos.
+

@@ -1,0 +1,24 @@
+ Para criar uma arquitetura de microsserviços escalável para um sistema financeiro, considere as seguintes práticas e conceitos:
+
+1. **Divide o sistema em microserviços autónomos**: Cada microserviço deve ser responsável por uma tarefa específica do sistema financeiro, como contas bancárias, transferências, extrato, etc. Isso permite que cada serviço seja desenvolvido e implantado independentemente, facilitando a escalabilidade e manutenção do sistema.
+
+2. **API Gateway**: Utilize um API Gateway para gerenciar todas as requisições de entrada e saída entre os microserviços e o cliente externo. O API Gateway funciona como uma camada adicional que roteia as solicitações corretamente para os respectivos microserviços, além de fornecer funcionalidades como autenticação e autorização, segurança e balançamento de carga.
+
+3. **Microserviços baseados em eventos**: Implemente um sistema baseado em eventos para que os microserviços comuniquem-se uns com os outros. Isso permite que cada serviço responda independentemente a eventos, como transações de banco ou alteração de dados, sem depender de chamadas de API diretas entre si. Os eventos podem ser publicados e assinados por vários microserviços usando uma plataforma de mensagens como Apache Kafka, RabbitMQ ou Amazon SQS.
+
+4. **Microsserviços sem estado**: Cada microserviço deve manter um mínimo de estado, evitando assim problemas de escalabilidade e falhas. Utilize bancos de dados em memória como Redis ou Memcached para armazenar dados que precisam ser acessados rápido e frequentemente, enquanto os bancos de dados relacionais como PostgreSQL ou MySQL podem ser usados para o armazenamento mais pesado.
+
+5. **Containers**: Utilize containers para implantar os microserviços. Isso facilita a virtualização do sistema, permitindo que cada serviço seja implantado em um container separado e escalado independentemente quando necessário. Containers como Docker podem ser usados junto com orquestradores de containers como Kubernetes ou AWS ECS para gerenciar os microserviços.
+
+6. **Cloud Native**: Utilize tecnologias cloud nativas para a implantação do sistema, como serviços da AWS (Amazon Web Services), Azure (Microsoft) ou GCP (Google Cloud Platform). Essas plataformas oferecem recursos específicos para microsserviços, como autoescaling, monitoramento e log, simplificando a gestão e manutenção do sistema.
+
+7. **Monitoramento contínuo**: Implemente um sistema de monitoramento contínuo (CMP) para rastrear o desempenho e saúde dos microserviços, além de detectar possíveis problemas antes que eles tenham impacto no sistema.
+
+8. **Segurança**: Implemente medidas de segurança adequadas ao sistema financeiro, como autenticação em dois fatores (2FA), criptografia e proteção contra ações fraudulentas.
+
+9. **Testes**: Teste exhaustivamente o sistema para garantir sua confiabilidade e estabilidade. Utilize técnicas de teste como unitário, funcional e performance para garantir que cada microserviço seja desenvolvido corretamente e que o sistema como um todo seja escalável, seguro e eficiente.
+
+10. **DevOps**: Utilize práticas DevOps para melhorar a produtividade e eficiência do desenvolvimento e implantação do sistema. Isso inclui técnicas como automatização de testes, integração contínua (CI), deploy contínuo (CD) e gerenciamento de configurações.
+
+Uma arquitetura de microsserviços escalável é complexa e exige uma boa compreensão da tecnologia e do negócio, além de um equipe capaz de implementar tais soluções.
+

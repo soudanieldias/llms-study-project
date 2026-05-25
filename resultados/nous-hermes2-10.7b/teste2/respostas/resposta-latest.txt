@@ -1,39 +1,32 @@
-Para criar uma API REST em Node.js com a rota `/health` usando o framework Express, você precisará seguir os passos abaixo:
-
-1. Instale as dependências necessárias (node, npm e express):
-	* Verifique se o Node.js está instalado no seu sistema. Se não estiver, visite o site oficial do [Node.js](https://nodejs.org/) para fazer a instalação.
-	* Abra um terminal ou prompt de comando e execute o seguinte comando:
+Para criar uma API REST com a rota /health em Node.js usando o framework Express, siga as etapas abaixo:
 ```bash
+1. Instale os pacotes necessários:
+
+```bash
+npm init -y
 npm install express
 ```
-1. Crie um arquivo chamado `app.js`:
+2. Crie um arquivo chamado `app.js` e adicione o seguinte código:
 ```javascript
 const express = require('express');
 const app = express();
 
-// Rota para verificar a saúde da API
+// Defina a rota /health
 app.get('/health', (req, res) => {
-  res.status(200).send({ message: 'API está em operação' });
+  res.status(200).send({ message: 'API está funcionando!' });
 });
 
-// Levanta o servidor na porta 3000
+// Defina a porta de execução da aplicação
 const PORT = process.env.PORT || 3000;
+
+// Inicie o servidor
 app.listen(PORT, () => {
-  console.log(`Aplicativo rodando na porta ${PORT}`);
+  console.log(`Servidor rodando na porta ${PORT}`);
 });
 ```
-1. Salve o arquivo `app.js`.
-2. Abra um terminal ou prompt de comando e navegue até a pasta onde está localizado o arquivo `app.js`.
-3. Execute o seguinte comando para iniciar o servidor:
+3. Inicie a aplicação executando o seguinte comando no terminal:
 ```bash
 node app.js
 ```
-1. A API REST em Node.js com a rota `/health` já está funcionando e pode ser verificada ao invés do endereço http://localhost:3000/health no navegador ou utilizando ferramentas como [Postman](https://www.postman.com/).
-2. Se tudo estiver correto, você deve receber um retorno JSON com o seguinte conteúdo:
-```json
-{
-  "message": "API está em operação"
-}
-```
-Agora você tem uma API REST simples construída com Node.js e Express que possui a rota `/health`. Você pode expandir esta API para incluir mais rotas e funções para atender diferentes requisições.
+Agora você pode acessar a rota /health da sua API REST criada em Node.js usando Express através do endereço `http://localhost:3000/health`. Quando você acessar essa rota, verá uma resposta HTTP com o status 200 e um objeto JSON contendo a mensagem "API está funcionando!".
 

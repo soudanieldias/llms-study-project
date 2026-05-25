@@ -1,68 +1,114 @@
-# Sumário e conclusões
+# Sumário da Tarefa de Desenvolvimento de um Agente de Notícias Autônomo Usando IA
 
-Durante o período de experimentação com a plataforma OpenClaw e modelos de linguagem como Hermes, Qwen, Llama e DeepSeek, conseguimos obter várias observações valiosas sobre a eficácia e funcionalidades dos sistemas. Aqui está um resumo dos principais pontos:
+## Objetivo
+O objetivo desta tarefa é desenvolver uma infraestrutura baseada em IA para monitorar e processar notícias relacionadas à tecnologia. Especificamente, o sistema será responsável por coletar feeds de notícias de diversas fontes, classificar as notícias, gerar resumos dos conteúdos e identificar tendências ou "hot news" para alertar sobre eventos significativos.
 
-## Infraestrutura
+## Ambiente
+O ambiente de referência para esta tarefa é um sistema com os seguintes componentes:
 
-### Sucesso na instalação
-- **OpenClaw**: Instalado com sucesso e configurado para funcionar localmente.
-- **Ollama**: Inicializado com os modelos necessários, incluindo Hermes, Qwen, Llama e DeepSeek.
+- **GPU:** Gigabyte RTX 4060 Gaming OC — 8GB
+- **CPU:** Intel Core i7-14700
+- **RAM:** 32GB DDR5
+- **SO:** Ubuntu 22/24 ou WSL2
 
-### Monitoramento
-- **Uso de Recursos**:
-  - **GPU (NVIDIA RTX 4060)**: Monitorado em tempo real usando `nvidia-smi`, indicando que a GPU está sendo utilizada eficientemente pelos sistemas.
-  - **RAM**: Usado para manter os modelos carregados na memória e processar solicitações.
-  - **CPU (Intel Core i7-14700)**: Monitorado com `htop` e `free -h`, mostrando que o sistema tem capacidade suficiente de processamento.
+## Arquitetura Esperada
+A arquitetura do sistema é dividida em camadas, cada uma responsável por uma função específica:
 
-### Logs
-- Atribuímos logs a cada operação, incluindo ingestão de notícias, classificação, sumarização e detecção de hype, para melhorar a observabilidade do sistema.
+1. **Agentes**: Utiliza a ferramenta OpenClaw para gerenciar e executar os agentes.
+2. **LLM local**: Utiliza o Ollama com vários modelos de IA (Hermes, Qwen, Llama, Mistral, DeepSeek) para processamento de linguagem natural.
+3. **Scheduler**: Usado para agendar tarefas de ingestão de notícias e resumo automático.
+4. **Coleta notícias**: Consume feeds RSS e APIs para coletar notícias de diversas fontes de tecnologia.
+5. **Banco opcional**: Utiliza SQLite como banco de dados local.
+6. **Interface**: Fornece uma interface aberta via OpenClaw Gateway.
+7. **Monitoramento**: Logs locais para monitoramento.
 
-## Benchmark de Modelos Locais
+## Instalação Base
+### Ollama
+O sistema será instalado usando o script fornecido pelo Ollama:
 
-### Sumarização
-- **Hermes**: Demonstrou uma boa eficácia na sumarização de textos, gerando resumos precisos e concisos.
-- **Qwen**: Também apresentou bons resultados, embora com um desempenho ligeiramente inferior a Hermes em algumas tarefas.
+```bash
+curl -fsSL https://ollama.com/install.sh | sh
+```
 
-### Classificação
-- **Hermes**: Teve excelentes habilidades em classificar notícias com base em categorias, identificando tendências e hype de forma eficaz.
-- **Qwen**: Ofereceu resultados satisfatórios, embora não fosse tão precisa quanto Hermes na detecção de hype.
+### Modelos Opcionais
+Aqui estão alguns dos modelos que serão testados para melhor desempenho e cobertura de tópicos relacionados à tecnologia:
 
-### Tool Calling
-- **Hermes**: Demonstrou uma excelente capacidade de realizar chamadas de ferramentas complexas, como chamadas API e interações com outros sistemas.
-- **Qwen**: Tinha boas habilidades em tool calling, mas não foi tão sofisticado quanto Hermes.
+```bash
+ollama pull qwen2.5-coder:7b
+ollama pull mistral:7b
+ollama pull llama3.1:8b
+ollama pull deepseek-r1:8b
+ollama pull nous-hermes2:10.7b
+```
 
-### Velocidade
-- A velocidade dos modelos variou dependendo da complexidade das tarefas. Hermes teve desempenho superior em tarefas de alta complexidade como sumarização e classificação.
-  
-### VRAM
-- Todos os modelos funcionaram bem dentro do limite de memória da GPU, indicando que a alocação de VRAM foi eficiente.
+### OpenClaw
+Instalando e configurando o OpenClaw:
 
-## Agente de Notícias
+```bash
+npm install -g openclaw@latest
+openclaw onboard --install-daemon
+```
 
-O agente de notícias foi implementado com sucesso, utilizando a infraestrutura criada. As principais funcionalidades foram alcançadas:
+Configurações necessárias para o OpenClaw incluem fornecer as seguintes informações:
 
-- **Coleta de Notícias**: O sistema consegue consumir feeds RSS e APIs, coletando artigos relevantes.
-- **Classificação**: O LLM local (Hermes) foi capaz de classificar notícias em categorias e identificar tendências.
-- **Sumarização**: Hermes conseguiu gerar resumos precisos das notícias coletadas, consolidando as informações de múltiplas fontes.
+- **Provider**: Ollama
+- **Base URL**: `http://127.0.0.1:11434`
+- **Modo**: Local only
 
-### Hot News Detection
-- A detecção de notícias "quentes" foi implementada com sucesso. O sistema pode identificar novidades importantes e alertá-lo sobre elas.
+## Agente de Notícias de Tecnologia
+O agente de notícias será responsável por:
 
-## Resultados
+1. Coletar notícias automaticamente de diversas fontes.
+2. Classificar as notícias em categorias específicas (IA, DevOps, Cloud, etc.).
+3. Gerar resumos dos conteúdos coletados.
+4. Identificar e alertar sobre "hot news" que são eventos significativos.
 
-Ao final dos experimentos, podemos concluir que:
+### Estratégia recomendada
+A estratégia de desenvolvimento será dividida em três camadas:
 
-- **Hermes** é o modelo que ofereceu melhor desempenho em todas as tarefas, especialmente na sumarização e classificação.
-- O agente de notícias foi implementado com sucesso, demonstrando uma boa eficácia no coleta e processamento de dados de notícias.
-- O uso da GPU foi eficiente, indicando que a alocação de recursos foi bem-sucedida.
+1. **Camada 1 — Ingestão**: Responsável por consumir feeds RSS, coletar artigos e salvar links para evitar duplicidade.
+2. **Camada 2 — Classificação**: Utiliza o LLM local (Hermes) para classificar relevância, identificar categoria e detectar hype ou tendências.
+3. **Camada 3 — Sumarização**: Utiliza o LLM local para gerar resumos dos conteúdos coletados.
 
-## Recomendações
+### Teste obrigatório — Resumo Semanal
+O sistema deve ser capaz de gerar automaticamente um resumo semanal das principais notícias na área de tecnologia, consolidando informações de várias fontes e destacando tendências significativas.
 
-- **Futuras Melhorias**: Continuar a otimizar o sistema para lidar com uma maior variedade de fontes e conteúdo. Investigar integração com sistemas de notificação mais avançados, como Telegram ou Slack.
-- **Monitoreamento Avançado**: Implementar um sistema mais completo de monitoramento que inclua métricas históricas e alertas automatizados.
-- **Desenvolvimento Continuo**: Manter-se atualizado sobre as últimas melhorias e funcionalidades dos modelos de linguagem, como Qwen e Llama.
+## Benchmark Obrigatório (Notícias)
+A tabela abaixo apresenta o benchmark dos modelos para verificar o desempenho em termos de sumarização, classificação, tool calling, velocidade e uso da GPU:
 
-## Conclusão
+| Modelo   | Sumarização | Classificação | Tool calling | Velocidade | VRAM |
+| -------- | ----------- | ------------- | ------------ | ---------- | ---- |
+| Hermes   |             |               |              |            |      |
+| Qwen     |             |               |              |            |      |
+| Llama    |             |               |              |            |      |
+| DeepSeek |             |               |              |            |      |
 
-Este projeto foi uma excelente oportunidade para explorar a plataforma OpenClaw e seus principais modelos de linguagem. Os resultados foram satisfatórios em termos de eficácia e desempenho, indicando que o sistema está pronto para ser escalado e aplicado em ambientes corporativos.
+## Métricas Obrigatórias (Etapa 2)
+As métricas a serem monitoradas incluem:
+
+- Uso da GPU
+- Uso de RAM
+- Temperatura do sistema
+- Tokens/s processados
+- Estabilidade do sistema
+- Consumo de swap
+
+### Entregáveis Obrigatórios
+1. **Infraestrutura**: OpenClaw funcionando, Ollama instalado e modelos locais configurados.
+2. **Benchmark**: Comparativo técnico entre diferentes modelos para avaliação de desempenho.
+3. **Agente de Notícias**: Código do agente, arquitetura, scheduler, pipeline de ingestão, pipeline de sumarização e sistema de hot news.
+4. **Evidências**: Screenshots, logs, consumo de GPU, resumo semanal gerado e alertas detectados.
+
+## Critérios de Aceite (Etapa 2)
+- [ ] OpenClaw rodando localmente
+- [ ] Hermes integrado
+- [ ] Agente de notícias funcionando
+- [ ] Resumo semanal gerado automaticamente
+- [ ] Hot news detectadas
+- [ ] GPU local utilizada
+- [ ] Comparativo técnico entregue
+- [ ] Melhor modelo definido para agentes de notícias
+
+## Resultado Esperado (Etapa 2)
+Ao final desta tarefa, o time espera obter uma infraestrutura baseada em IA funcional e escalável, capaz de monitorar notícias de forma autônoma e gerar resumos úteis. O sistema deve fornecer alertas significativos sobre eventos importantes para a comunidade de tecnologia.
 

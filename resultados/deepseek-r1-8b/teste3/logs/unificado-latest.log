@@ -1,73 +1,73 @@
-[2026-05-25T11:11:58-03:00] INÍCIO benchmark | pasta=deepseek-r1-8b | ollama=deepseek-r1:8b | teste=3 | canal=openclaw
+[2026-05-25T12:54:50-03:00] INÍCIO benchmark | pasta=deepseek-r1-8b | ollama=deepseek-r1:8b | teste=3 | canal=openclaw
 
-======== 2026-05-25T11:11:58-03:00 — PROMPT ENVIADO ========
+======== 2026-05-25T12:54:50-03:00 — PROMPT ENVIADO ========
 Leia os arquivos do workspace e identifique possíveis melhorias arquiteturais.
 
-======== 2026-05-25T11:11:59-03:00 — MODELO (openclaw models set) ========
+======== 2026-05-25T12:54:51-03:00 — MODELO (openclaw models set) ========
 Updated config: ~/.openclaw/openclaw.json
   Backup: ~/.openclaw/openclaw.json.bak
 Default model: ollama/deepseek-r1:8b
 
-======== 2026-05-25T11:12:22-03:00 — EXECUÇÃO (openclaw) ========
-[2026-05-25T11:12:22-03:00] Comando: openclaw agent --agent main --message "<prompt>" --json
-[2026-05-25T11:12:22-03:00] Aviso: OpenClaw pode responder com tool-call em JSON; para texto direto use canal ollama.
+======== 2026-05-25T12:55:14-03:00 — EXECUÇÃO (openclaw) ========
+[2026-05-25T12:55:14-03:00] Comando: openclaw agent --agent main --message "<prompt>" --json
+[2026-05-25T12:55:14-03:00] Aviso: OpenClaw pode responder com tool-call em JSON; para texto direto use canal ollama.
 GatewayClientRequestError: FailoverError: LLM request failed: provider rejected the request schema or tool payload.
-[2026-05-25T11:12:29-03:00] Duração: 7 segundos
+[2026-05-25T12:55:21-03:00] Duração: 7 segundos
 
-======== 2026-05-25T11:12:29-03:00 — RESPOSTA DO MODELO (texto legível) ========
+======== 2026-05-25T12:55:21-03:00 — RESPOSTA DO MODELO (texto legível) ========
 (vazio — ver JSON abaixo)
 
-======== 2026-05-25T11:12:29-03:00 — RESPOSTA BRUTA JSON (se houver) ========
+======== 2026-05-25T12:55:21-03:00 — RESPOSTA BRUTA JSON (se houver) ========
 
-======== 2026-05-25T11:12:29-03:00 — MEMÓRIA (free -h) ========
+======== 2026-05-25T12:55:21-03:00 — MEMÓRIA (free -h) ========
                total        used        free      shared  buff/cache   available
-Mem:            46Gi        13Gi       2,7Gi       438Mi        31Gi        33Gi
-Swap:          8,0Gi       312Mi       7,7Gi
+Mem:            46Gi        10Gi       1,6Gi       137Mi        35Gi        36Gi
+Swap:          8,0Gi       1,7Gi       6,3Gi
 
-======== 2026-05-25T11:12:29-03:00 — GPU (últimas 40 linhas de rocm-latest.log) ========
+======== 2026-05-25T12:55:21-03:00 — GPU (últimas 40 linhas de rocm-latest.log) ========
 
-===== 2026-05-25T11:12:26-03:00 =====
+===== 2026-05-25T12:55:17-03:00 =====
+
+
+========================= ROCm System Management Interface =========================
+=================================== Concise Info ===================================
+GPU  Temp (DieEdge)  AvgPwr  SCLK    MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
+0    50.0c           29.0W   824Mhz  1124Mhz  32.94%  auto  145.0W   79%   1%    
+====================================================================================
+=============================== End of ROCm SMI Log ================================
+
+===== 2026-05-25T12:55:18-03:00 =====
 
 
 ========================= ROCm System Management Interface =========================
 =================================== Concise Info ===================================
 GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
-0    47.0c           29.0W   1239Mhz  1124Mhz  32.94%  auto  145.0W   82%   6%    
+0    50.0c           29.0W   1387Mhz  1124Mhz  32.94%  auto  145.0W   79%   4%    
 ====================================================================================
 =============================== End of ROCm SMI Log ================================
 
-===== 2026-05-25T11:12:27-03:00 =====
+===== 2026-05-25T12:55:19-03:00 =====
+
+
+========================= ROCm System Management Interface =========================
+=================================== Concise Info ===================================
+GPU  Temp (DieEdge)  AvgPwr  SCLK    MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
+0    50.0c           29.0W   824Mhz  1124Mhz  32.94%  auto  145.0W   79%   0%    
+====================================================================================
+=============================== End of ROCm SMI Log ================================
+
+===== 2026-05-25T12:55:21-03:00 =====
 
 
 ========================= ROCm System Management Interface =========================
 =================================== Concise Info ===================================
 GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
-0    46.0c           29.0W   1212Mhz  1124Mhz  32.94%  auto  145.0W   82%   2%    
+0    50.0c           29.0W   1157Mhz  1124Mhz  32.94%  auto  145.0W   79%   3%    
 ====================================================================================
 =============================== End of ROCm SMI Log ================================
 
-===== 2026-05-25T11:12:28-03:00 =====
-
-
-========================= ROCm System Management Interface =========================
-=================================== Concise Info ===================================
-GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
-0    46.0c           29.0W   1175Mhz  1124Mhz  32.94%  auto  145.0W   81%   3%    
-====================================================================================
-=============================== End of ROCm SMI Log ================================
-
-===== 2026-05-25T11:12:29-03:00 =====
-
-
-========================= ROCm System Management Interface =========================
-=================================== Concise Info ===================================
-GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
-0    46.0c           29.0W   1205Mhz  1124Mhz  32.94%  auto  145.0W   81%   4%    
-====================================================================================
-=============================== End of ROCm SMI Log ================================
-
-======== 2026-05-25T11:12:29-03:00 — FIM ========
-[2026-05-25T11:12:29-03:00] Arquivos:
-[2026-05-25T11:12:29-03:00]   LOG UNIFICADO: /home/user/Desktop/projeto-llms/resultados/deepseek-r1-8b/teste3/logs/unificado-20260525-111158.log
-[2026-05-25T11:12:29-03:00]   RESPOSTA:      /home/user/Desktop/projeto-llms/resultados/deepseek-r1-8b/teste3/respostas/resposta-20260525-111158.txt
-[2026-05-25T11:12:29-03:00]   JSON:          /home/user/Desktop/projeto-llms/resultados/deepseek-r1-8b/teste3/respostas/resposta-20260525-111158.json
+======== 2026-05-25T12:55:22-03:00 — FIM ========
+[2026-05-25T12:55:22-03:00] Arquivos:
+[2026-05-25T12:55:22-03:00]   LOG UNIFICADO: /home/user/Desktop/projeto-llms/resultados/deepseek-r1-8b/teste3/logs/unificado-20260525-125450.log
+[2026-05-25T12:55:22-03:00]   RESPOSTA:      /home/user/Desktop/projeto-llms/resultados/deepseek-r1-8b/teste3/respostas/resposta-20260525-125450.txt
+[2026-05-25T12:55:22-03:00]   JSON:          /home/user/Desktop/projeto-llms/resultados/deepseek-r1-8b/teste3/respostas/resposta-20260525-125450.json

@@ -1,0 +1,37 @@
+## Antecedentes
+
+O objetivo dessa pesquisa é investigar a possibilidade de criar um ambiente funcional e autônomo para IA usando apenas recursos de computação local, sem depender de serviços de nube. Esse ambiente será composto por uma infraestrutura Open Source que permita rodar modelos de Inteligência Artificial em seu próprio computador, com o objetivo de diminuir custos e garantir a privacidade dos dados.
+
+## Motivação
+
+Apesar da grande disponibilidade de serviços de Inteligência Artificial na nube, que oferecem uma grande facilidade de uso, existem limitações consideráveis em termos de:
+
+- **Custo:** muitas vezes os serviços cobram por recurso utilizado, o que pode gerar um custo elevado com o aumento do tráfego. Além disso, a maioria desses serviços exige contratos longo prazo e elevados investimentos iniciais.
+- **Privacidade:** ao utilizar serviços de nube, os dados são armazenados em uma terceira parte e podem ser acessados por outras empresas ou governos. Isso pode gerar preocupações sobre a segurança dos dados e sua privacidade.
+- **Dependência:** ao depender de um serviço externo, é possível que o sistema sofra interrupções em suas operações caso o fornecedor enfrente problemas na infraestrutura.
+
+Com essa pesquisa, procuramos demonstrar como é possível construir uma infraestrutura de IA completa e autônomo no computador local. Isso permitirá aos usuários dispor de um ambiente de IA mais controlado e seguro, sem depender de serviços de nube, com menor custo e garantia da privacidade dos seus dados.
+
+## Objetivos
+
+- Investigar as possibilidades de criar um ambiente funcional e autônomo para IA usando apenas recursos de computação local;
+- Construir uma infraestrutura Open Source que permita rodar modelos de Inteligência Artificial em seu próprio computador;
+- Fornecer alternativas aos serviços de nube, com uma solução mais controlada e segura, com menor custo e garantia da privacidade dos seus dados.
+
+## Escopo
+
+Nesta pesquisa, serão investigadas as seguintes áreas:
+
+- Análise de infraestruturas de IA disponíveis no mercado;
+- Criação de um ambiente autônomo para IA usando recursos locais;
+- Implementação e teste de diferentes modelos de IA em ambiente local;
+- Comparativo dos resultados obtidos com serviços de nube;
+- Fornecimento de alternativas aos serviços de nube, com uma solução mais controlada e segura, com menor custo e garantia da privacidade dos seus dados.
+
+## Metodologia
+
+Para atingir os objetivos propostos, será adotada a seguinte metodologia:
+
+1. Análise de Infraestruturas de IA disponíveis no mercado;
+2. Seleção das infraestruturas que satisfazem os requisitos
+

@@ -1,0 +1,41 @@
+Aqui está um exemplo de como criar uma API REST em Node.js com a rota `/health` utilizando o framework Express:
+
+```javascript
+const express = require('express');
+const app = express();
+
+// Configuração da API para lidar com JSON
+app.use(express.json());
+
+// Rota /health
+app.get('/health', (req, res) => {
+    // Resposta que indica a saúde da aplicação
+    const response = {
+        status: 'UP',
+        message: 'Servidor está funcionando normalmente'
+    };
+
+    // Envio da resposta
+    res.status(200).json(response);
+});
+
+// Definição da porta de escuta da API
+const port = 3000;
+
+// Execução da API
+app.listen(port, () => {
+    console.log(`API está funcionando em http://localhost:${port}`);
+});
+```
+
+Nesse exemplo:
+
+1. Primeiramente, importamos o módulo `express` e criamos um objeto `app`, que é a nossa aplicação Express.
+2. Configuramos o nosso servidor para lidar com requisições de corpo JSON, utilizando o método `use()` do express com a função `express.json()`.
+3. Definimos uma rota GET `/health`, cujo handler simplesmente envia um objeto JSON indicando que a aplicação está funcionando corretamente (`UP`).
+4. Finalmente, definimos qual porta nossa API estará escutando, e iniciamos nosso servidor utilizando o método `listen()` do objeto `app`.
+
+Para rodar essa aplicação, você precisará ter instalado o Node.js em seu sistema e, usando a linha de comando, navegar até a pasta onde está armazenada a sua aplicação e executá-la com o comando `node [nome-do-arquivo-da-aplicação].js`. Substitua `[nome-do-arquivo-da-aplicação]` pelo nome real do arquivo contendo sua aplicação.
+
+Assim que ela estiver rodando, você pode acessar a rota `/health` através de seu navegador ou usando ferramentas como `curl` para verificar se o servidor está funcionando corretamente.
+

@@ -1,0 +1,32 @@
+Para criar uma API REST com a rota /health em Node.js usando o framework Express, siga as etapas abaixo:
+```bash
+1. Instale os pacotes necessários:
+
+```bash
+npm init -y
+npm install express
+```
+2. Crie um arquivo chamado `app.js` e adicione o seguinte código:
+```javascript
+const express = require('express');
+const app = express();
+
+// Defina a rota /health
+app.get('/health', (req, res) => {
+  res.status(200).send({ message: 'API está funcionando!' });
+});
+
+// Defina a porta de execução da aplicação
+const PORT = process.env.PORT || 3000;
+
+// Inicie o servidor
+app.listen(PORT, () => {
+  console.log(`Servidor rodando na porta ${PORT}`);
+});
+```
+3. Inicie a aplicação executando o seguinte comando no terminal:
+```bash
+node app.js
+```
+Agora você pode acessar a rota /health da sua API REST criada em Node.js usando Express através do endereço `http://localhost:3000/health`. Quando você acessar essa rota, verá uma resposta HTTP com o status 200 e um objeto JSON contendo a mensagem "API está funcionando!".
+
