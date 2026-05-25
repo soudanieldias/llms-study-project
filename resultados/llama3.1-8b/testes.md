@@ -1,329 +1,245 @@
 # Testes de benchmark — `llama3.1:8b`
 
-|                    |                                                                                                                               |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| **Pasta**          | `resultados/llama3.1-8b/`                                                                                                     |
-| **Modelo Ollama**  | `llama3.1:8b`                                                                                                                 |
-| **Guia geral**     | [02-IMPLEMENTACAO.md — §4 Benchmark](../../02-IMPLEMENTACAO.md#-4-benchmark-obrigatório-mesmos-prompts-para-todos-os-modelos) |
-| **Hardware**       | [§1 Ambiente](../../02-IMPLEMENTACAO.md#-1-especificações-do-ambiente-de-testes-hardware-atual)                               |
-| **Data da rodada** | _preencher_                                                                                                                   |
+| | |
+|---|---|
+| **Pasta** | `resultados/llama3.1-8b/` |
+| **Modelo Ollama** | `llama3.1:8b` |
+| **Guia** | [02-IMPLEMENTACAO.md §4](../02-IMPLEMENTACAO.md#-4-benchmark-obrigatório-mesmos-prompts-para-todos-os-modelos) |
 
-Use este arquivo para **executar** os cinco testes neste modelo e **colar** métricas, logs e respostas. Depois copie os picos para [00-TABELA-CONSOLIDADA.md](../00-TABELA-CONSOLIDADA.md).
-
----
-
-## Antes de começar (uma vez por modelo)
-
-1. Confirmar Ollama ativo: `curl -s http://127.0.0.1:11434/api/tags | jq -r '.models[].name' | grep -F 'llama3.1:8b'` (ou listar tudo).
-2. **Terminal A — GPU:** `watch -n 1 rocm-smi` (ou log automático: `resultados/scripts/log-rocm.sh llama3.1-8b <1-5>` → salva em `resultados/llama3.1-8b/logs/`).
-3. **Terminal B — RAM:** `htop` e, no pico, `free -h`.
-4. Escolher **como** vai rodar o prompt (marque o que usou):
-   - [ ] OpenClaw (chat/agente com este modelo selecionado)
-   - [ ] CLI: `ollama run llama3.1:8b`
-5. Anotar hora de início/fim de cada teste (para tempo de geração).
-
-### Ativar este modelo no OpenClaw (se usar gateway)
+## Rodar todos os testes deste modelo
 
 ```bash
-openclaw models set ollama/llama3.1:8b
-openclaw models status
+cd /home/user/Desktop/projeto-llms
+./sandbox/rodar-modelo.sh llama3.1-8b
 ```
 
-### Smoke test rápido (opcional)
+Estrutura: `resultados/llama3.1-8b/teste1..5/{logs,respostas}/`. Ver [../_ESTRUTURA-PASTAS.md](../_ESTRUTURA-PASTAS.md).
 
-```bash
-ollama run llama3.1:8b "Responda apenas: OK"
-```
+**Data da rodada:** _preencher_
 
 ---
 
 ## Teste 1 — Conversação básica
 
-**Referência no guia:** [Teste 1](../../02-IMPLEMENTACAO.md#teste-1--conversação-básica)
+**Referência:** [Teste 1](../02-IMPLEMENTACAO.md#teste-1--conversação-básica)
 
-### O que este teste mede
-
-Tempo de resposta, fluidez, coerência, alucinações leves e carga de GPU/VRAM em prompt curto.
-
-### Passo a passo de execução
-
-1. Garantir que **só** este modelo está carregado (se necessário: `ollama stop <outro>` ou reiniciar serviço após trocar modelo).
-2. Iniciar monitoramento (`rocm-smi` / log) **antes** de enviar o prompt.
-3. Copiar o prompt abaixo **sem alterar** (mesmo texto para todos os modelos).
-4. Enviar no OpenClaw ou no `ollama run`.
-5. Cronometrar do Enter até o fim da geração.
-6. Anotar pico de **GPU%**, **VRAM%** (ou GB estimado), **temperatura**, **RAM** e se houve uso de **iGPU**.
-7. Colar log bruto e resposta completa nas seções abaixo.
-
-### Prompt (copiar e colar)
+**Prompt:**
 
 ```text
 Explique o que é um agente de IA em até 5 linhas.
 ```
 
-### Métricas — Teste 1 (preencher)
+### Executar
 
-| Campo              | Valor     |
-| ------------------ | --------- |
-| Início (hora)      |           |
-| Fim (hora)         |           |
-| Tempo total        |           |
-| GPU % (pico)       |           |
-| VRAM (pico)        |           |
-| RAM sistema (pico) |           |
-| Temperatura (pico) |           |
-| Swap usado?        | sim / não |
-| iGPU / fallback    |           |
-| Qualidade (1–5)    |           |
-
-### Log bruto — Teste 1
-
-```text
-(colar rocm-smi / free -h)
+```bash
+cd /home/user/Desktop/projeto-llms
+./sandbox/rodar-teste.sh llama3.1-8b 1
 ```
 
-### Resposta do modelo — Teste 1
+Teste 3 usa OpenClaw (tools); demais usam Ollama direto. Forçar OpenClaw: `./sandbox/rodar-teste.sh llama3.1-8b 1 openclaw`
 
-```text
+### Arquivos gerados (nova estrutura)
 
-```
+| Tipo | Caminho |
+|------|---------|
+| Log unificado | `resultados/llama3.1-8b/teste1/logs/unificado-latest.log` |
+| GPU | `resultados/llama3.1-8b/teste1/logs/rocm-latest.log` |
+| Resposta | `resultados/llama3.1-8b/teste1/respostas/resposta-latest.txt` |
+
+### Métricas — Teste 1
+
+| Campo | Valor |
+|-------|--------|
+| Início (hora) | |
+| Fim (hora) | |
+| Tempo total | |
+| GPU % (pico) | |
+| VRAM (pico) | |
+| RAM sistema (pico) | |
+| Temperatura (pico) | |
+| Swap usado? | sim / não |
+| iGPU / fallback | |
+| Qualidade (1–5) | |
 
 ### Observações — Teste 1
 
-\_
-
----
+_
 
 ## Teste 2 — Coding
 
-**Referência:** [Teste 2](../../02-IMPLEMENTACAO.md#teste-2--coding)
+**Referência:** [Teste 2](../02-IMPLEMENTACAO.md#teste-2--coding)
 
-### O que este teste mede
-
-Qualidade do código Express, organização, aderência ao pedido, velocidade e tamanho da saída.
-
-### Passo a passo de execução
-
-1. **Novo chat/sessão** (recomendado) ou `/clear` no `ollama run` para não misturar com o Teste 1.
-2. Monitoramento GPU/RAM ligado de novo.
-3. Enviar o prompt abaixo.
-4. Verificar se o código inclui: `express`, rota `GET /health`, resposta JSON ou texto claro.
-5. Registrar métricas e colar código gerado.
-
-### Prompt
+**Prompt:**
 
 ```text
 Crie uma API REST em Node.js com rota /health usando Express.
 ```
 
+### Executar
+
+```bash
+cd /home/user/Desktop/projeto-llms
+./sandbox/rodar-teste.sh llama3.1-8b 2
+```
+
+Teste 3 usa OpenClaw (tools); demais usam Ollama direto. Forçar OpenClaw: `./sandbox/rodar-teste.sh llama3.1-8b 2 openclaw`
+
+### Arquivos gerados (nova estrutura)
+
+| Tipo | Caminho |
+|------|---------|
+| Log unificado | `resultados/llama3.1-8b/teste2/logs/unificado-latest.log` |
+| GPU | `resultados/llama3.1-8b/teste2/logs/rocm-latest.log` |
+| Resposta | `resultados/llama3.1-8b/teste2/respostas/resposta-latest.txt` |
+
 ### Métricas — Teste 2
 
-| Campo                         | Valor               |
-| ----------------------------- | ------------------- |
-| Tempo total                   |                     |
-| GPU % (pico)                  |                     |
-| VRAM (pico)                   |                     |
-| Temperatura (pico)            |                     |
+| Campo | Valor |
+|-------|--------|
+| Tempo total | |
+| GPU % (pico) | |
+| VRAM (pico) | |
+| Temperatura (pico) | |
 | Código executável sem edição? | sim / parcial / não |
-| Qualidade (1–5)               |                     |
-
-### Log bruto — Teste 2
-
-```text
-
-```
-
-### Resposta / código — Teste 2
-
-```text
-
-```
+| Qualidade (1–5) | |
 
 ### Observações — Teste 2
 
-\_
-
----
+_
 
 ## Teste 3 — Tool calling
 
-**Referência:** [Teste 3](../../02-IMPLEMENTACAO.md#teste-3--tool-calling)
+**Referência:** [Teste 3](../02-IMPLEMENTACAO.md#teste-3--tool-calling)
 
-### O que este teste mede
-
-Capacidade de invocar ferramentas (ler arquivos), estabilidade, contexto do workspace e autonomia.
-
-### Passo a passo de execução
-
-1. Executar preferencialmente via **OpenClaw** (tool calling é o foco do gateway).
-2. Abrir o agente no **mesmo workspace** deste repositório (`projeto-llms`).
-3. Confirmar modelo: `ollama/llama3.1:8b` em `openclaw models status`.
-4. Ligar monitoramento de recursos.
-5. Enviar o prompt abaixo e **não** interromper até terminar ou falhar.
-6. Anotar: quantas ferramentas foram chamadas, quais nomes, erros, loops.
-7. Salvar trecho do log do OpenClaw (terminal ou arquivo de log do daemon).
-
-### Prompt
+**Prompt:**
 
 ```text
 Leia os arquivos do workspace e identifique possíveis melhorias arquiteturais.
 ```
 
+### Executar
+
+```bash
+cd /home/user/Desktop/projeto-llms
+./sandbox/rodar-teste.sh llama3.1-8b 3
+```
+
+Teste 3 usa OpenClaw (tools); demais usam Ollama direto. Forçar OpenClaw: `./sandbox/rodar-teste.sh llama3.1-8b 3 openclaw`
+
+### Arquivos gerados (nova estrutura)
+
+| Tipo | Caminho |
+|------|---------|
+| Log unificado | `resultados/llama3.1-8b/teste3/logs/unificado-latest.log` |
+| GPU | `resultados/llama3.1-8b/teste3/logs/rocm-latest.log` |
+| Resposta | `resultados/llama3.1-8b/teste3/respostas/resposta-latest.txt` |
+
 ### Métricas — Teste 3
 
-| Campo                         | Valor     |
-| ----------------------------- | --------- |
-| Tempo total                   |           |
-| GPU % (pico)                  |           |
-| VRAM (pico)                   |           |
-| Ferramentas invocadas (lista) |           |
-| Concluiu sem travar?          | sim / não |
-| Qualidade (1–5)               |           |
-
-### Log OpenClaw / ferramentas — Teste 3
-
-```text
-
-```
-
-### Log bruto GPU — Teste 3
-
-```text
-
-```
-
-### Resposta final — Teste 3
-
-```text
-
-```
+| Campo | Valor |
+|-------|--------|
+| Tempo total | |
+| GPU % (pico) | |
+| Ferramentas invocadas | |
+| Concluiu sem travar? | sim / não |
+| Qualidade (1–5) | |
 
 ### Observações — Teste 3
 
-\_
-
----
+_
 
 ## Teste 4 — Workflow agentic
 
-**Referência:** [Teste 4](../../02-IMPLEMENTACAO.md#teste-4--workflow-agentic)
+**Referência:** [Teste 4](../02-IMPLEMENTACAO.md#teste-4--workflow-agentic)
 
-### O que este teste mede
-
-Raciocínio, planejamento, estrutura da resposta e comportamento “agente” em tarefa aberta.
-
-### Passo a passo de execução
-
-1. Nova sessão recomendada.
-2. Monitoramento ligado.
-3. Enviar prompt (pode ser longa a geração).
-4. Avaliar se a resposta tem: fases, serviços nomeados, escalabilidade, segurança/compliance (financeiro).
-5. Preencher métricas e colar resumo ou resposta completa.
-
-### Prompt
+**Prompt:**
 
 ```text
 Planeje uma arquitetura de microsserviços para um sistema financeiro escalável.
 ```
 
+### Executar
+
+```bash
+cd /home/user/Desktop/projeto-llms
+./sandbox/rodar-teste.sh llama3.1-8b 4
+```
+
+Teste 3 usa OpenClaw (tools); demais usam Ollama direto. Forçar OpenClaw: `./sandbox/rodar-teste.sh llama3.1-8b 4 openclaw`
+
+### Arquivos gerados (nova estrutura)
+
+| Tipo | Caminho |
+|------|---------|
+| Log unificado | `resultados/llama3.1-8b/teste4/logs/unificado-latest.log` |
+| GPU | `resultados/llama3.1-8b/teste4/logs/rocm-latest.log` |
+| Resposta | `resultados/llama3.1-8b/teste4/respostas/resposta-latest.txt` |
+
 ### Métricas — Teste 4
 
-| Campo                         | Valor |
-| ----------------------------- | ----- |
-| Tempo total                   |       |
-| GPU % (pico)                  |       |
-| VRAM (pico)                   |       |
-| Organização da resposta (1–5) |       |
-| Qualidade geral (1–5)         |       |
-
-### Log bruto — Teste 4
-
-```text
-
-```
-
-### Resposta — Teste 4
-
-```text
-
-```
+| Campo | Valor |
+|-------|--------|
+| Tempo total | |
+| GPU % (pico) | |
+| VRAM (pico) | |
+| Organização (1–5) | |
+| Qualidade (1–5) | |
 
 ### Observações — Teste 4
 
-\_
-
----
+_
 
 ## Teste 5 — Long context
 
-**Referência:** [Teste 5](../../02-IMPLEMENTACAO.md#teste-5--long-context)
+**Referência:** [Teste 5](../02-IMPLEMENTACAO.md#teste-5--long-context)
 
-### O que este teste mede
-
-Degradação com muito texto, RAM, truncamento e velocidade.
-
-### Passo a passo de execução
-
-1. Preparar um bloco grande de texto (ex.: colar [01-EXERCICIO-PROPOSTO.md](../01-EXERCICIO-PROPOSTO.md) ou trecho ≥ 8–15k tokens se possível).
-2. Anotar **tamanho aproximado** (linhas / KB / palavras).
-3. Montar prompt no formato:
+**Prompt:**
 
 ```text
-Com base APENAS no documento abaixo, liste em 10 bullet points os temas principais e cite um risco de segurança mencionado ou inferido.
-
---- DOCUMENTO ---
-<colar texto aqui>
---- FIM ---
+(long context — ver comando em sandbox/rodar-teste.sh)
 ```
 
-4. Monitorar RAM com atenção (`free -h` durante e após).
-5. Verificar se o modelo “esqueceu” o início (truncamento) ou inventou fatos.
+### Executar
 
-### Contexto enviado — Teste 5
+```bash
+cd /home/user/Desktop/projeto-llms
+./sandbox/rodar-teste.sh llama3.1-8b 5
+```
 
-| Campo                  | Valor |
-| ---------------------- | ----- |
-| Fonte do texto         |       |
-| Tamanho (~KB / linhas) |       |
+Teste 3 usa OpenClaw (tools); demais usam Ollama direto. Forçar OpenClaw: `./sandbox/rodar-teste.sh llama3.1-8b 5 openclaw`
+
+### Arquivos gerados (nova estrutura)
+
+| Tipo | Caminho |
+|------|---------|
+| Log unificado | `resultados/llama3.1-8b/teste5/logs/unificado-latest.log` |
+| GPU | `resultados/llama3.1-8b/teste5/logs/rocm-latest.log` |
+| Resposta | `resultados/llama3.1-8b/teste5/respostas/resposta-latest.txt` |
 
 ### Métricas — Teste 5
 
-| Campo                  | Valor     |
-| ---------------------- | --------- |
-| Tempo total            |           |
-| GPU % (pico)           |           |
-| VRAM / RAM (pico)      |           |
-| Truncamento percebido? | sim / não |
-| Qualidade (1–5)        |           |
-
-### Log bruto — Teste 5
-
-```text
-
-```
-
-### Resposta — Teste 5
-
-```text
-
-```
+| Campo | Valor |
+|-------|--------|
+| Tamanho contexto (~KB) | |
+| Truncamento? | sim / não |
+| Tempo total | |
+| GPU / RAM (pico) | |
+| Qualidade (1–5) | |
 
 ### Observações — Teste 5
 
-\_
+_
 
 ---
 
-## Resumo deste modelo (preencher após os 5 testes)
+## Resumo deste modelo
 
-| Teste | GPU pico | VRAM pico | Temp pico | Tempo | Nota 1–5 |
-| ----- | -------- | --------- | --------- | ----- | -------- |
-| 1     |          |           |           |       |          |
-| 2     |          |           |           |       |          |
-| 3     |          |           |           |       |          |
-| 4     |          |           |           |       |          |
-| 5     |          |           |           |       |          |
+| Teste | GPU pico | VRAM pico | Tempo | Nota 1–5 |
+|-------|----------|-----------|-------|----------|
+| 1 | | | | |
+| 2 | | | | |
+| 3 | | | | |
+| 4 | | | | |
+| 5 | | | | |
 
-**Veredito rápido para RX 7600 XT 8GB:** \_
-
-**Recomendaria para agentes / coding / notícias?** \_
+**Veredito (RX 7600 XT 8GB):** _

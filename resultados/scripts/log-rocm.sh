@@ -10,7 +10,8 @@
 #   ./log-rocm.sh hermes3-8b 3
 #
 # Saída:
-#   resultados/<modelo>/logs/rocm-teste<N>-YYYYMMDD-HHMMSS.log
+#   resultados/<modelo>/teste<N>/logs/rocm-YYYYMMDD-HHMMSS.log
+#   resultados/<modelo>/teste<N>/logs/rocm-latest.log
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -84,7 +85,7 @@ EOF
     ./resultados/scripts/log-rocm.sh deepseek-r1-8b 2
 
   Arquivo gerado:
-    resultados/<pasta>/logs/rocm-teste<N>-<timestamp>.log
+    resultados/<pasta>/teste<N>/logs/rocm-<timestamp>.log
 EOF
 }
 
@@ -129,14 +130,14 @@ FOLDER="$(resolve_folder "$MODEL_ARG")" || {
 }
 
 MODEL_DIR="$RESULTADOS_DIR/$FOLDER"
-LOG_DIR="$MODEL_DIR/logs"
+LOG_DIR="$MODEL_DIR/teste${TESTE_ARG}/logs"
 mkdir -p "$LOG_DIR"
 
 STAMP="$(date +%Y%m%d-%H%M%S)"
-OUT="$LOG_DIR/rocm-teste${TESTE_ARG}-${STAMP}.log"
+OUT="$LOG_DIR/rocm-${STAMP}.log"
 
 # Atalho “último log deste teste” (sobrescreve a cada execução)
-LATEST="$LOG_DIR/rocm-teste${TESTE_ARG}-latest.log"
+LATEST="$LOG_DIR/rocm-latest.log"
 
 echo "Modelo (pasta): $FOLDER"
 echo "Teste:          $TESTE_ARG"
