@@ -6,13 +6,13 @@ Gerado por `scripts/atualizar-tabela-consolidada.py` a partir dos [testes.md](./
 
 | Modelo                    | testes.md                                        | VRAM máx. | Pico temp. | Tempo (Σ5) | Coding    | Tool calling            | Agentes   | Qualidade | Infra                                                                         |
 | :------------------------ | :----------------------------------------------- | :-------- | :--------- | :--------- | :-------- | :---------------------- | :-------- | :-------- | :---------------------------------------------------------------------------- |
-| `qwen2.5-coder:7b`        | [testes.md](./qwen2.5-coder-7b/testes.md)        | 75%       | 58°C       | 75s (Σ5)   | muito bom | falhou                  | muito bom | médio     | VRAM ~75%                                                                     |
-| `mistral:7b`              | [testes.md](./mistral-7b/testes.md)              | 75%       | 58°C       | 176s (Σ5)  | muito bom | falhou (fora do escopo) | muito bom | médio     | VRAM ~75%                                                                     |
-| `llama3.1:8b`             | [testes.md](./llama3.1-8b/testes.md)             | 80%       | 57°C       | 127s (Σ5)  | muito bom | parcial                 | muito bom | médio     | VRAM ~80%; swap em algum teste                                                |
-| `deepseek-r1:8b`          | [testes.md](./deepseek-r1-8b/testes.md)          | 82%       | 63°C       | 312s (Σ5)  | muito bom | falhou                  | muito bom | médio     | VRAM ~82%; swap em algum teste                                                |
-| `nous-hermes2:10.7b`      | [testes.md](./nous-hermes2-10.7b/testes.md)      | 93%       | 56°C       | 140s (Σ5)  | muito bom | falhou (contexto)       | muito bom | médio     | VRAM 93% (apertado 8GB); swap em algum teste                                  |
-| `hermes3:8b`              | [testes.md](./hermes3-8b/testes.md)              | 82%       | 58°C       | 89s (Σ5)   | muito bom | parcial                 | muito bom | médio     | VRAM ~82%; swap em algum teste                                                |
-| `nous-hermes2-mistral:7b` | [testes.md](./nous-hermes2-mistral-7b/testes.md) | 77%       | 51°C       | 10s (Σ5)   | falhou    | falhou                  | falhou    | fraco     | VRAM ~77%; swap em algum teste; GPU quase idle — conferir se o modelo inferiu |
+| `qwen2.5-coder:7b`        | [testes.md](./qwen2.5-coder-7b/testes.md)        | 81%       | 64°C       | 99s (Σ5)   | muito bom | falhou                  | muito bom | médio     | VRAM ~81%                                                                     |
+| `mistral:7b`              | [testes.md](./mistral-7b/testes.md)              | 70%       | 63°C       | 85s (Σ5)   | muito bom | falhou (fora do escopo) | muito bom | médio     | VRAM ~70%                                                                     |
+| `llama3.1:8b`             | [testes.md](./llama3.1-8b/testes.md)             | 79%       | 65°C       | 96s (Σ5)   | muito bom | parcial                 | muito bom | médio     | VRAM ~79%; swap em algum teste                                                |
+| `deepseek-r1:8b`          | [testes.md](./deepseek-r1-8b/testes.md)          | 83%       | 67°C       | 285s (Σ5)  | muito bom | falhou                  | muito bom | médio     | VRAM ~83%; swap em algum teste                                                |
+| `nous-hermes2:10.7b`      | [testes.md](./nous-hermes2-10.7b/testes.md)      | 95%       | 61°C       | 126s (Σ5)  | muito bom | falhou (contexto)       | muito bom | médio     | VRAM 95% (apertado 8GB); swap em algum teste                                  |
+| `hermes3:8b`              | [testes.md](./hermes3-8b/testes.md)              | 78%       | 64°C       | 79s (Σ5)   | muito bom | parcial                 | muito bom | médio     | VRAM ~78%; swap em algum teste                                                |
+| `nous-hermes2-mistral:7b` | [testes.md](./nous-hermes2-mistral-7b/testes.md) | 78%       | 54°C       | 11s (Σ5)   | falhou    | falhou                  | falhou    | fraco     | VRAM ~78%; swap em algum teste; GPU quase idle — conferir se o modelo inferiu |
 
 **Legenda rápida:** _Coding_ = teste 2; _Tool calling_ = teste 3 (OpenClaw); _Agentes_ = teste 4; _Tempo_ = soma dos 5 testes (Ollama/OpenClaw conforme log).
 
@@ -20,17 +20,17 @@ Gerado por `scripts/atualizar-tabela-consolidada.py` a partir dos [testes.md](./
 
 | Modelo                    | T1 conv. | T2 code | T3 tools | T4 agentic | T5 long | VRAM máx | Temp máx |
 | :------------------------ | :------- | :------ | :------- | :--------- | :------ | :------- | :------- |
-| `qwen2.5-coder:7b`        | 8s       | 9s      | 12s      | 16s        | 30s     | 75%      | 58°C     |
-| `mistral:7b`              | 95s      | 10s     | 26s      | 19s        | 26s     | 75%      | 58°C     |
-| `llama3.1:8b`             | 58s      | 7s      | 24s      | 20s        | 18s     | 80%      | 57°C     |
-| `deepseek-r1:8b`          | 21s      | 23s     | 7s       | 117s       | 144s    | 82%      | 63°C     |
-| `nous-hermes2:10.7b`      | 26s      | 22s     | 31s      | 33s        | 28s     | 93%      | 56°C     |
-| `hermes3:8b`              | 8s       | 7s      | 43s      | 19s        | 12s     | 82%      | 58°C     |
-| `nous-hermes2-mistral:7b` | 1s       | 0s      | 8s       | 1s         | 0s      | 77%      | 51°C     |
+| `qwen2.5-coder:7b`        | 11s      | 8s      | 23s      | 19s        | 38s     | 81%      | 64°C     |
+| `mistral:7b`              | 10s      | 11s     | 26s      | 23s        | 15s     | 70%      | 63°C     |
+| `llama3.1:8b`             | 11s      | 10s     | 16s      | 32s        | 27s     | 79%      | 65°C     |
+| `deepseek-r1:8b`          | 25s      | 19s     | 7s       | 94s        | 140s    | 83%      | 67°C     |
+| `nous-hermes2:10.7b`      | 12s      | 12s     | 31s      | 35s        | 36s     | 95%      | 61°C     |
+| `hermes3:8b`              | 11s      | 8s      | 22s      | 23s        | 15s     | 78%      | 64°C     |
+| `nous-hermes2-mistral:7b` | 1s       | 1s      | 8s       | 0s         | 1s      | 78%      | 54°C     |
 
 ## Recomendação 8GB
 
-**Uso geral (custo/benefício nesta rodada):** `qwen2.5-coder:7b` — melhor equilíbrio entre qualidade percebida, tempo total e pressão de VRAM.
+**Uso geral (custo/benefício nesta rodada):** `hermes3:8b` — melhor equilíbrio entre qualidade percebida, tempo total e pressão de VRAM.
 
 | Perfil                          | Modelo sugerido           | Motivo                                                       |
 | :------------------------------ | :------------------------ | :----------------------------------------------------------- |

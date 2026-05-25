@@ -107,7 +107,7 @@ def fill_test_section(content: str, test_num: int, data: dict, resp: str) -> str
     block = metrics_block(test_num, data, resp).rstrip() + "\n\n"
     inner_pat = (
         rf"### Métricas — Teste {test_num}\n\n"
-        rf"\| Campo \| Valor \|.*?"
+        rf"\| Campo\s*\| Valor\s*\|.*?"
         rf"(?=\n### Observações — Teste {test_num})"
     )
 
