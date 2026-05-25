@@ -1,0 +1,38 @@
+Aqui está um exemplo de como criar uma API REST em Node.js utilizando Express e a rota `/health` para verificar o estado da aplicação.
+
+```javascript
+const express = require('express');
+const app = express();
+const port = 3000;
+
+app.use(express.json()); // Utilizar corpo da requisição json
+
+// Rota de verificação do status da aplicação
+app.get('/health', (req, res) => {
+    res.status(200).json({
+        status: 'online',
+        message: 'A aplicação está funcionando'
+    });
+});
+
+app.listen(port, () => {
+    console.log(`API escutando na porta ${port}`);
+});
+```
+
+Neste exemplo, o arquivo `server.js` cria um novo servidor com Express no endereço `localhost:3000`. A rota `/health` é utilizada para enviar uma requisição GET e verificar se a aplicação está funcionando.
+
+Para testar essa API, você pode utilizar ferramentas como Postman ou cURL. Por exemplo:
+
+```bash
+# Utilizando o comando cURL
+curl -X GET http://localhost:3000/health
+
+# Utilizando Postman
+GET http://localhost:3000/health
+```
+
+A resposta esperada é um JSON com status 200 e mensagem de que a aplicação está funcionando.
+
+Você pode adicionar mais rotas e recursos conforme necessário para sua API.
+

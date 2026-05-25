@@ -1,0 +1,2 @@
+Um agente de inteligência artificial é um programa computacional projetado para realizar tarefas específicas com autonomia e eficiência, usando algoritmos de aprendizado automático e processamento de linguagem natural. Ele pode interagir com o ambiente, entender solicitações, tomar decisões e executar ações baseadas em padrões ou regras pré-definidos. Agentes de IA são fundamentais para uma variedade de aplicações, desde assistentes virtuais até sistemas de recomendação personalizados.
+

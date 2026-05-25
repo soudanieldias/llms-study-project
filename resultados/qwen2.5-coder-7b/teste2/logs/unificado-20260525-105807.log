@@ -1,0 +1,126 @@
+[2026-05-25T10:58:07-03:00] INÍCIO benchmark | pasta=qwen2.5-coder-7b | ollama=qwen2.5-coder:7b | teste=2 | canal=ollama
+
+======== 2026-05-25T10:58:07-03:00 — PROMPT ENVIADO ========
+Crie uma API REST em Node.js com rota /health usando Express.
+
+======== 2026-05-25T10:58:08-03:00 — MODELO (openclaw models set) ========
+Updated config: ~/.openclaw/openclaw.json
+  Backup: ~/.openclaw/openclaw.json.bak
+Default model: ollama/qwen2.5-coder:7b
+
+======== 2026-05-25T10:58:30-03:00 — EXECUÇÃO (ollama) ========
+[2026-05-25T10:58:30-03:00] Comando: ollama run qwen2.5-coder:7b "<prompt>"
+[?2026h[?25l[1G⠙ [K[?25h[?2026l[?25l[?2026h[?25l[1G[K[?25h[?2026l[2K[1G[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[2026-05-25T10:58:39-03:00] Duração: 9 segundos
+
+======== 2026-05-25T10:58:39-03:00 — RESPOSTA DO MODELO (texto legível) ========
+Para criar uma API REST em Node.js com uma rota `/health` usando o framework Express, siga as etapas abaixo:
+
+1. **Instale os pacotes necessários**:
+   Certifique-se de ter o Node.js e npm instalados no seu sistema. Em seguida, crie um novo diretório para o seu projeto e inicie um novo projeto Node.js.
+
+   ```bash
+   mkdir my-api
+   cd my-api
+   npm init -y
+   ```
+
+2. **Instale o Express**:
+   Instale o pacote Express no seu projeto.
+
+   ```bash
+   npm install express
+   ```
+
+3. **Crie um arquivo de configuração para a API**:
+   Crie um arquivo chamado `app.js` e adicione o seguinte código:
+
+   ```javascript
+   const express = require('express');
+   const app = express();
+   const port = 3000;
+
+   // Rota /health
+   app.get('/health', (req, res) => {
+       res.status(200).json({ message: 'API is healthy!' });
+   });
+
+   // Inicie o servidor
+   app.listen(port, () => {
+       console.log(`Server running at http://localhost:${port}`);
+   });
+   ```
+
+4. **Execute a API**:
+   Execute o arquivo `app.js` para iniciar o servidor.
+
+   ```bash
+   node app.js
+   ```
+
+5. **Teste a rota `/health`**:
+   Abra um navegador ou use uma ferramenta como cURL ou Postman e navegue até `http://localhost:3000/health`. Você deve ver a seguinte resposta:
+
+   ```json
+   {
+       "message": "API is healthy!"
+   }
+   ```
+
+Seu servidor Node.js com a rota `/health` está agora configurado e rodando. Esta rota simplesmente retorna uma mensagem JSON indicando que a API está saudável, o que pode ser útil para monitoramento de saúde em ambientes de produção.
+
+
+======== 2026-05-25T10:58:39-03:00 — RESPOSTA BRUTA JSON (se houver) ========
+{"source":"ollama-cli"}
+
+======== 2026-05-25T10:58:39-03:00 — MEMÓRIA (free -h) ========
+               total        used        free      shared  buff/cache   available
+Mem:            46Gi        13Gi       1,9Gi       439Mi        32Gi        33Gi
+Swap:          8,0Gi       876Ki       8,0Gi
+
+======== 2026-05-25T10:58:40-03:00 — GPU (últimas 40 linhas de rocm-latest.log) ========
+
+===== 2026-05-25T10:58:35-03:00 =====
+
+
+========================= ROCm System Management Interface =========================
+=================================== Concise Info ===================================
+GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
+0    55.0c           144.0W  2510Mhz  1124Mhz  32.94%  auto  145.0W   75%   94%   
+====================================================================================
+=============================== End of ROCm SMI Log ================================
+
+===== 2026-05-25T10:58:36-03:00 =====
+
+
+========================= ROCm System Management Interface =========================
+=================================== Concise Info ===================================
+GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
+0    56.0c           144.0W  2514Mhz  1124Mhz  32.94%  auto  145.0W   74%   100%  
+====================================================================================
+=============================== End of ROCm SMI Log ================================
+
+===== 2026-05-25T10:58:37-03:00 =====
+
+
+========================= ROCm System Management Interface =========================
+=================================== Concise Info ===================================
+GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
+0    56.0c           144.0W  2514Mhz  1124Mhz  32.94%  auto  145.0W   74%   94%   
+====================================================================================
+=============================== End of ROCm SMI Log ================================
+
+===== 2026-05-25T10:58:38-03:00 =====
+
+
+========================= ROCm System Management Interface =========================
+=================================== Concise Info ===================================
+GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
+0    56.0c           145.0W  2517Mhz  1124Mhz  32.94%  auto  145.0W   74%   94%   
+====================================================================================
+=============================== End of ROCm SMI Log ================================
+
+======== 2026-05-25T10:58:40-03:00 — FIM ========
+[2026-05-25T10:58:40-03:00] Arquivos:
+[2026-05-25T10:58:40-03:00]   LOG UNIFICADO: /home/user/Desktop/projeto-llms/resultados/qwen2.5-coder-7b/teste2/logs/unificado-20260525-105807.log
+[2026-05-25T10:58:40-03:00]   RESPOSTA:      /home/user/Desktop/projeto-llms/resultados/qwen2.5-coder-7b/teste2/respostas/resposta-20260525-105807.txt
+[2026-05-25T10:58:40-03:00]   JSON:          /home/user/Desktop/projeto-llms/resultados/qwen2.5-coder-7b/teste2/respostas/resposta-20260525-105807.json

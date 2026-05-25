@@ -1,0 +1,73 @@
+[2026-05-25T10:50:17-03:00] INÍCIO benchmark | pasta=qwen2.5-coder-7b | ollama=qwen2.5-coder:7b | teste=1 | canal=ollama
+
+======== 2026-05-25T10:50:17-03:00 — PROMPT ENVIADO ========
+Explique o que é um agente de IA em até 5 linhas.
+
+======== 2026-05-25T10:50:18-03:00 — MODELO (openclaw models set) ========
+Updated config: ~/.openclaw/openclaw.json
+  Backup: ~/.openclaw/openclaw.json.bak
+Default model: ollama/qwen2.5-coder:7b
+
+======== 2026-05-25T10:50:40-03:00 — EXECUÇÃO (ollama) ========
+[2026-05-25T10:50:40-03:00] Comando: ollama run qwen2.5-coder:7b "<prompt>"
+[?2026h[?25l[1G⠋ [K[?25h[?2026l[?25l[?2026h[?25l[1G[K[?25h[?2026l[2K[1G[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[?25l[?25h[2026-05-25T10:50:42-03:00] Duração: 2 segundos
+
+======== 2026-05-25T10:50:42-03:00 — RESPOSTA DO MODELO (texto legível) ========
+Um agente de IA é uma inteligência artificial projetada para realizar tarefas específicas ou interagir com ambientes humanos. Ele pode aprender, processar informações e tomar decisões autonomamente, ajudando a automatizar processos repetitivos ou complexos. Agentes de IA podem ser encontrados em diversos setores, como saúde, finanças, assistência virtual e automação industrial.
+
+
+======== 2026-05-25T10:50:42-03:00 — RESPOSTA BRUTA JSON (se houver) ========
+{"source":"ollama-cli"}
+
+======== 2026-05-25T10:50:42-03:00 — MEMÓRIA (free -h) ========
+               total        used        free      shared  buff/cache   available
+Mem:            46Gi        13Gi       2,1Gi       405Mi        32Gi        33Gi
+Swap:          8,0Gi       876Ki       8,0Gi
+
+======== 2026-05-25T10:50:42-03:00 — GPU (últimas 40 linhas de rocm-latest.log) ========
+
+===== 2026-05-25T10:50:38-03:00 =====
+
+
+========================= ROCm System Management Interface =========================
+=================================== Concise Info ===================================
+GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan  Perf  PwrCap  VRAM%  GPU%  
+0    41.0c           26.0W   1429Mhz  1124Mhz  0%   auto  145.0W   74%   5%    
+====================================================================================
+=============================== End of ROCm SMI Log ================================
+
+===== 2026-05-25T10:50:39-03:00 =====
+
+
+========================= ROCm System Management Interface =========================
+=================================== Concise Info ===================================
+GPU  Temp (DieEdge)  AvgPwr  SCLK    MCLK     Fan  Perf  PwrCap  VRAM%  GPU%  
+0    41.0c           29.0W   930Mhz  1124Mhz  0%   auto  145.0W   74%   3%    
+====================================================================================
+=============================== End of ROCm SMI Log ================================
+
+===== 2026-05-25T10:50:40-03:00 =====
+
+
+========================= ROCm System Management Interface =========================
+=================================== Concise Info ===================================
+GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan  Perf  PwrCap  VRAM%  GPU%  
+0    41.0c           29.0W   1849Mhz  1124Mhz  0%   auto  145.0W   74%   47%   
+====================================================================================
+=============================== End of ROCm SMI Log ================================
+
+===== 2026-05-25T10:50:41-03:00 =====
+
+
+========================= ROCm System Management Interface =========================
+=================================== Concise Info ===================================
+GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
+0    47.0c           127.0W  2560Mhz  1124Mhz  32.94%  auto  145.0W   74%   94%   
+====================================================================================
+=============================== End of ROCm SMI Log ================================
+
+======== 2026-05-25T10:50:42-03:00 — FIM ========
+[2026-05-25T10:50:42-03:00] Arquivos:
+[2026-05-25T10:50:42-03:00]   LOG UNIFICADO: /home/user/Desktop/projeto-llms/resultados/qwen2.5-coder-7b/teste1/logs/unificado-20260525-105017.log
+[2026-05-25T10:50:42-03:00]   RESPOSTA:      /home/user/Desktop/projeto-llms/resultados/qwen2.5-coder-7b/teste1/respostas/resposta-20260525-105017.txt
+[2026-05-25T10:50:42-03:00]   JSON:          /home/user/Desktop/projeto-llms/resultados/qwen2.5-coder-7b/teste1/respostas/resposta-20260525-105017.json

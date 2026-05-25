@@ -1,0 +1,55 @@
+Para criar uma API REST em Node.js com uma rota `/health` usando o framework Express, siga as etapas abaixo:
+
+1. **Instale os pacotes necessários**:
+   Certifique-se de ter o Node.js e npm instalados no seu sistema. Em seguida, crie um novo diretório para o seu projeto e inicie um novo projeto Node.js.
+
+   ```bash
+   mkdir my-api
+   cd my-api
+   npm init -y
+   ```
+
+2. **Instale o Express**:
+   Instale o pacote Express no seu projeto.
+
+   ```bash
+   npm install express
+   ```
+
+3. **Crie um arquivo de configuração para a API**:
+   Crie um arquivo chamado `app.js` e adicione o seguinte código:
+
+   ```javascript
+   const express = require('express');
+   const app = express();
+   const port = 3000;
+
+   // Rota /health
+   app.get('/health', (req, res) => {
+       res.status(200).json({ message: 'API is healthy!' });
+   });
+
+   // Inicie o servidor
+   app.listen(port, () => {
+       console.log(`Server running at http://localhost:${port}`);
+   });
+   ```
+
+4. **Execute a API**:
+   Execute o arquivo `app.js` para iniciar o servidor.
+
+   ```bash
+   node app.js
+   ```
+
+5. **Teste a rota `/health`**:
+   Abra um navegador ou use uma ferramenta como cURL ou Postman e navegue até `http://localhost:3000/health`. Você deve ver a seguinte resposta:
+
+   ```json
+   {
+       "message": "API is healthy!"
+   }
+   ```
+
+Seu servidor Node.js com a rota `/health` está agora configurado e rodando. Esta rota simplesmente retorna uma mensagem JSON indicando que a API está saudável, o que pode ser útil para monitoramento de saúde em ambientes de produção.
+

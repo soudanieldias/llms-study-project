@@ -1,0 +1,12 @@
+{
+  "name": "read",
+  "arguments": {
+    "path": "/workspace"
+  }
+}
+{
+  "name": "read",
+  "arguments": {
+    "path": "/workspace"
+  }
+}

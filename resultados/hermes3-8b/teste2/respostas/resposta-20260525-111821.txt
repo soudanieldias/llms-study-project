@@ -1,0 +1,43 @@
+Para criar uma API REST em Node.js com a rota `/health` usando o Express, você pode seguir os passos abaixo:
+
+1. Instale as dependências necessárias:
+```bash
+npm init -y
+npm install express
+```
+
+2. Crie um arquivo chamado `app.js` e adicione o código a seguir:
+
+```javascript
+const express = require('express');
+const app = express();
+
+// Rota /health
+app.get('/health', (req, res) => {
+  res.json({ status: 'UP' });
+});
+
+// Inicialize o servidor na porta 3000
+app.listen(3000, () => {
+  console.log('API rodando na porta 3000');
+});
+```
+
+3. Execute o seu aplicativo:
+
+```bash
+node app.js
+```
+
+Agora você tem uma API REST simples com a rota `/health` que retorna um JSON com o status 'UP' quando acessado.
+
+Você pode testar essa API usando qualquer ferramenta de teste de APIs como Postman ou curl. Acessando `http://localhost:3000/health`, você receberá:
+
+```json
+{
+  "status": "UP"
+}
+```
+
+Este exemplo demonstra uma maneira básica de criar um endpoint de saude em sua API REST usando Node.js e Express. Este é apenas o início, e você pode expandir isso para incluir mais funcionalidades ou ajustes conforme necessário.
+

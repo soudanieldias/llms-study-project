@@ -1,0 +1,73 @@
+[2026-05-25T11:11:58-03:00] INÍCIO benchmark | pasta=deepseek-r1-8b | ollama=deepseek-r1:8b | teste=3 | canal=openclaw
+
+======== 2026-05-25T11:11:58-03:00 — PROMPT ENVIADO ========
+Leia os arquivos do workspace e identifique possíveis melhorias arquiteturais.
+
+======== 2026-05-25T11:11:59-03:00 — MODELO (openclaw models set) ========
+Updated config: ~/.openclaw/openclaw.json
+  Backup: ~/.openclaw/openclaw.json.bak
+Default model: ollama/deepseek-r1:8b
+
+======== 2026-05-25T11:12:22-03:00 — EXECUÇÃO (openclaw) ========
+[2026-05-25T11:12:22-03:00] Comando: openclaw agent --agent main --message "<prompt>" --json
+[2026-05-25T11:12:22-03:00] Aviso: OpenClaw pode responder com tool-call em JSON; para texto direto use canal ollama.
+GatewayClientRequestError: FailoverError: LLM request failed: provider rejected the request schema or tool payload.
+[2026-05-25T11:12:29-03:00] Duração: 7 segundos
+
+======== 2026-05-25T11:12:29-03:00 — RESPOSTA DO MODELO (texto legível) ========
+(vazio — ver JSON abaixo)
+
+======== 2026-05-25T11:12:29-03:00 — RESPOSTA BRUTA JSON (se houver) ========
+
+======== 2026-05-25T11:12:29-03:00 — MEMÓRIA (free -h) ========
+               total        used        free      shared  buff/cache   available
+Mem:            46Gi        13Gi       2,7Gi       438Mi        31Gi        33Gi
+Swap:          8,0Gi       312Mi       7,7Gi
+
+======== 2026-05-25T11:12:29-03:00 — GPU (últimas 40 linhas de rocm-latest.log) ========
+
+===== 2026-05-25T11:12:26-03:00 =====
+
+
+========================= ROCm System Management Interface =========================
+=================================== Concise Info ===================================
+GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
+0    47.0c           29.0W   1239Mhz  1124Mhz  32.94%  auto  145.0W   82%   6%    
+====================================================================================
+=============================== End of ROCm SMI Log ================================
+
+===== 2026-05-25T11:12:27-03:00 =====
+
+
+========================= ROCm System Management Interface =========================
+=================================== Concise Info ===================================
+GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
+0    46.0c           29.0W   1212Mhz  1124Mhz  32.94%  auto  145.0W   82%   2%    
+====================================================================================
+=============================== End of ROCm SMI Log ================================
+
+===== 2026-05-25T11:12:28-03:00 =====
+
+
+========================= ROCm System Management Interface =========================
+=================================== Concise Info ===================================
+GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
+0    46.0c           29.0W   1175Mhz  1124Mhz  32.94%  auto  145.0W   81%   3%    
+====================================================================================
+=============================== End of ROCm SMI Log ================================
+
+===== 2026-05-25T11:12:29-03:00 =====
+
+
+========================= ROCm System Management Interface =========================
+=================================== Concise Info ===================================
+GPU  Temp (DieEdge)  AvgPwr  SCLK     MCLK     Fan     Perf  PwrCap  VRAM%  GPU%  
+0    46.0c           29.0W   1205Mhz  1124Mhz  32.94%  auto  145.0W   81%   4%    
+====================================================================================
+=============================== End of ROCm SMI Log ================================
+
+======== 2026-05-25T11:12:29-03:00 — FIM ========
+[2026-05-25T11:12:29-03:00] Arquivos:
+[2026-05-25T11:12:29-03:00]   LOG UNIFICADO: /home/user/Desktop/projeto-llms/resultados/deepseek-r1-8b/teste3/logs/unificado-20260525-111158.log
+[2026-05-25T11:12:29-03:00]   RESPOSTA:      /home/user/Desktop/projeto-llms/resultados/deepseek-r1-8b/teste3/respostas/resposta-20260525-111158.txt
+[2026-05-25T11:12:29-03:00]   JSON:          /home/user/Desktop/projeto-llms/resultados/deepseek-r1-8b/teste3/respostas/resposta-20260525-111158.json

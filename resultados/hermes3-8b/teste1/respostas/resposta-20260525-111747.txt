@@ -1,0 +1,2 @@
+Um agente de IA (Inteligência Artificial) é um sistema ou programa que pode aprender e tomar decisões autônomas baseadas em dados e algoritmos. Ele é treinado para resolver problemas específicos, como reconhecimento facial, análise de sentimentos ou jogar games. Os agentes de IA podem se adaptar e melhorar suas habilidades com o tempo através do aprendizado de máquina, permitindo que eles se tornem cada vez mais eficientes em tarefas autônomas.
+
