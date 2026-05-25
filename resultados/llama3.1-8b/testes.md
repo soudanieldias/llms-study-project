@@ -1,10 +1,10 @@
 # Testes de benchmark — `llama3.1:8b`
 
-| | |
-|---|---|
-| **Pasta** | `resultados/llama3.1-8b/` |
-| **Modelo Ollama** | `llama3.1:8b` |
-| **Guia** | [02-IMPLEMENTACAO.md §4](../02-IMPLEMENTACAO.md#-4-benchmark-obrigatório-mesmos-prompts-para-todos-os-modelos) |
+|                   |                                                                                                                   |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------- |
+| **Pasta**         | `resultados/llama3.1-8b/`                                                                                         |
+| **Modelo Ollama** | `llama3.1:8b`                                                                                                     |
+| **Guia**          | [02-IMPLEMENTACAO.md §4](../../02-IMPLEMENTACAO.md#-4-benchmark-obrigatório-mesmos-prompts-para-todos-os-modelos) |
 
 ## Rodar todos os testes deste modelo
 
@@ -13,7 +13,7 @@ cd /home/user/Desktop/projeto-llms
 ./scripts/rodar-modelo.sh llama3.1-8b
 ```
 
-Estrutura: `resultados/llama3.1-8b/teste1..5/{logs,respostas}/`. Ver [../_ESTRUTURA-PASTAS.md](../_ESTRUTURA-PASTAS.md).
+Estrutura: `resultados/llama3.1-8b/teste1..5/{logs,respostas}/`. Ver [../\_ESTRUTURA-PASTAS.md](../_ESTRUTURA-PASTAS.md).
 
 **Data da rodada:** 2026-05-25 (importado por popular-testes-md.py)
 
@@ -21,7 +21,7 @@ Estrutura: `resultados/llama3.1-8b/teste1..5/{logs,respostas}/`. Ver [../_ESTRUT
 
 ## Teste 1 — Conversação básica
 
-**Referência:** [Teste 1](../02-IMPLEMENTACAO.md#teste-1--conversação-básica)
+**Referência:** [Teste 1](../../02-IMPLEMENTACAO.md#teste-1--conversação-básica)
 
 **Prompt:**
 
@@ -40,25 +40,25 @@ Teste 3 usa OpenClaw (tools); demais usam Ollama direto. Forçar OpenClaw: `./sc
 
 ### Arquivos gerados (nova estrutura)
 
-| Tipo | Caminho |
-|------|---------|
-| Log unificado | `resultados/llama3.1-8b/teste1/logs/unificado-latest.log` |
-| GPU | `resultados/llama3.1-8b/teste1/logs/rocm-latest.log` |
-| Resposta | `resultados/llama3.1-8b/teste1/respostas/resposta-latest.txt` |
+| Tipo          | Caminho                                                       |
+| ------------- | ------------------------------------------------------------- |
+| Log unificado | `resultados/llama3.1-8b/teste1/logs/unificado-latest.log`     |
+| GPU           | `resultados/llama3.1-8b/teste1/logs/rocm-latest.log`          |
+| Resposta      | `resultados/llama3.1-8b/teste1/respostas/resposta-latest.txt` |
 
 ### Métricas — Teste 1
 
-| Campo | Valor |
-|-------|--------|
-| Canal | ollama |
-| Início | 2026-05-25T11:06:04-03:00 |
-| Tempo total | 58 s |
-| GPU % (pico) | 100 |
-| VRAM % (pico) | 80 |
-| RAM (used) | 13Gi |
-| Temperatura (pico) | 54.0 °C |
-| Swap | sim |
-| Qualidade (1–5) | _(preencher)_ |
+| Campo              | Valor                     |
+| ------------------ | ------------------------- |
+| Canal              | ollama                    |
+| Início             | 2026-05-25T11:06:04-03:00 |
+| Tempo total        | 58 s                      |
+| GPU % (pico)       | 100                       |
+| VRAM % (pico)      | 80                        |
+| RAM (used)         | 13Gi                      |
+| Temperatura (pico) | 54.0 °C                   |
+| Swap               | sim                       |
+| Qualidade (1–5)    | _(preencher)_             |
 
 ### Resposta registrada — Teste 1
 
@@ -70,16 +70,15 @@ _(Arquivos brutos em `teste1/` — não versionados; ver `.gitignore`.)_
 
 ### Observações — Teste 1
 
-_
-
+\_
 
 ### Observações — Teste 1
 
-_
+\_
 
 ## Teste 2 — Coding
 
-**Referência:** [Teste 2](../02-IMPLEMENTACAO.md#teste-2--coding)
+**Referência:** [Teste 2](../../02-IMPLEMENTACAO.md#teste-2--coding)
 
 **Prompt:**
 
@@ -98,29 +97,29 @@ Teste 3 usa OpenClaw (tools); demais usam Ollama direto. Forçar OpenClaw: `./sc
 
 ### Arquivos gerados (nova estrutura)
 
-| Tipo | Caminho |
-|------|---------|
-| Log unificado | `resultados/llama3.1-8b/teste2/logs/unificado-latest.log` |
-| GPU | `resultados/llama3.1-8b/teste2/logs/rocm-latest.log` |
-| Resposta | `resultados/llama3.1-8b/teste2/respostas/resposta-latest.txt` |
+| Tipo          | Caminho                                                       |
+| ------------- | ------------------------------------------------------------- |
+| Log unificado | `resultados/llama3.1-8b/teste2/logs/unificado-latest.log`     |
+| GPU           | `resultados/llama3.1-8b/teste2/logs/rocm-latest.log`          |
+| Resposta      | `resultados/llama3.1-8b/teste2/respostas/resposta-latest.txt` |
 
 ### Métricas — Teste 2
 
-| Campo | Valor |
-|-------|--------|
-| Canal | ollama |
-| Início | 2026-05-25T11:07:29-03:00 |
-| Tempo total | 7 s |
-| GPU % (pico) | 100 |
-| VRAM % (pico) | 80 |
-| RAM (used) | 13Gi |
-| Temperatura (pico) | 54.0 °C |
-| Swap | sim |
-| Qualidade (1–5) | _(preencher)_ |
+| Campo              | Valor                     |
+| ------------------ | ------------------------- |
+| Canal              | ollama                    |
+| Início             | 2026-05-25T11:07:29-03:00 |
+| Tempo total        | 7 s                       |
+| GPU % (pico)       | 100                       |
+| VRAM % (pico)      | 80                        |
+| RAM (used)         | 13Gi                      |
+| Temperatura (pico) | 54.0 °C                   |
+| Swap               | sim                       |
+| Qualidade (1–5)    | _(preencher)_             |
 
 ### Resposta registrada — Teste 2
 
-```text
+````text
 Aqui está um exemplo de como criar uma API REST em Node.js utilizando Express e a rota `/health` para verificar o estado da aplicação.
 
 ```javascript
@@ -141,7 +140,7 @@ app.get('/health', (req, res) => {
 app.listen(port, () => {
     console.log(`API escutando na porta ${port}`);
 });
-```
+````
 
 Neste exemplo, o arquivo `server.js` cria um novo servidor com Express no endereço `localhost:3000`. A rota `/health` é utilizada para enviar uma requisição GET e verificar se a aplicação está funcionando.
 
@@ -158,7 +157,8 @@ GET http://localhost:3000/health
 A resposta esperada é um JSON com status 200 e mensagem de que a aplicação está funcionando.
 
 Você pode adicionar mais rotas e recursos conforme necessário para sua API.
-```
+
+````
 
 _(Arquivos brutos em `teste2/` — não versionados; ver `.gitignore`.)_
 
@@ -173,13 +173,13 @@ _
 
 ## Teste 3 — Tool calling
 
-**Referência:** [Teste 3](../02-IMPLEMENTACAO.md#teste-3--tool-calling)
+**Referência:** [Teste 3](../../02-IMPLEMENTACAO.md#teste-3--tool-calling)
 
 **Prompt:**
 
 ```text
 Leia os arquivos do workspace e identifique possíveis melhorias arquiteturais.
-```
+````
 
 ### Executar
 
@@ -192,25 +192,25 @@ Teste 3 usa OpenClaw (tools); demais usam Ollama direto. Forçar OpenClaw: `./sc
 
 ### Arquivos gerados (nova estrutura)
 
-| Tipo | Caminho |
-|------|---------|
-| Log unificado | `resultados/llama3.1-8b/teste3/logs/unificado-latest.log` |
-| GPU | `resultados/llama3.1-8b/teste3/logs/rocm-latest.log` |
-| Resposta | `resultados/llama3.1-8b/teste3/respostas/resposta-latest.txt` |
+| Tipo          | Caminho                                                       |
+| ------------- | ------------------------------------------------------------- |
+| Log unificado | `resultados/llama3.1-8b/teste3/logs/unificado-latest.log`     |
+| GPU           | `resultados/llama3.1-8b/teste3/logs/rocm-latest.log`          |
+| Resposta      | `resultados/llama3.1-8b/teste3/respostas/resposta-latest.txt` |
 
 ### Métricas — Teste 3
 
-| Campo | Valor |
-|-------|--------|
-| Canal | openclaw |
-| Início | 2026-05-25T11:08:01-03:00 |
-| Tempo total | 24 s |
-| GPU % (pico) | 100 |
-| VRAM % (pico) | 80 |
-| RAM (used) | 13Gi |
-| Temperatura (pico) | 56.0 °C |
-| Swap | sim |
-| Qualidade (1–5) | _(preencher)_ |
+| Campo              | Valor                     |
+| ------------------ | ------------------------- |
+| Canal              | openclaw                  |
+| Início             | 2026-05-25T11:08:01-03:00 |
+| Tempo total        | 24 s                      |
+| GPU % (pico)       | 100                       |
+| VRAM % (pico)      | 80                        |
+| RAM (used)         | 13Gi                      |
+| Temperatura (pico) | 56.0 °C                   |
+| Swap               | sim                       |
+| Qualidade (1–5)    | _(preencher)_             |
 
 ### Resposta registrada — Teste 3
 
@@ -235,16 +235,15 @@ _(Arquivos brutos em `teste3/` — não versionados; ver `.gitignore`.)_
 
 ### Observações — Teste 3
 
-_
-
+\_
 
 ### Observações — Teste 3
 
-_
+\_
 
 ## Teste 4 — Workflow agentic
 
-**Referência:** [Teste 4](../02-IMPLEMENTACAO.md#teste-4--workflow-agentic)
+**Referência:** [Teste 4](../../02-IMPLEMENTACAO.md#teste-4--workflow-agentic)
 
 **Prompt:**
 
@@ -263,25 +262,25 @@ Teste 3 usa OpenClaw (tools); demais usam Ollama direto. Forçar OpenClaw: `./sc
 
 ### Arquivos gerados (nova estrutura)
 
-| Tipo | Caminho |
-|------|---------|
-| Log unificado | `resultados/llama3.1-8b/teste4/logs/unificado-latest.log` |
-| GPU | `resultados/llama3.1-8b/teste4/logs/rocm-latest.log` |
-| Resposta | `resultados/llama3.1-8b/teste4/respostas/resposta-latest.txt` |
+| Tipo          | Caminho                                                       |
+| ------------- | ------------------------------------------------------------- |
+| Log unificado | `resultados/llama3.1-8b/teste4/logs/unificado-latest.log`     |
+| GPU           | `resultados/llama3.1-8b/teste4/logs/rocm-latest.log`          |
+| Resposta      | `resultados/llama3.1-8b/teste4/respostas/resposta-latest.txt` |
 
 ### Métricas — Teste 4
 
-| Campo | Valor |
-|-------|--------|
-| Canal | ollama |
-| Início | 2026-05-25T11:08:51-03:00 |
-| Tempo total | 20 s |
-| GPU % (pico) | 100 |
-| VRAM % (pico) | 80 |
-| RAM (used) | 13Gi |
-| Temperatura (pico) | 57.0 °C |
-| Swap | sim |
-| Qualidade (1–5) | _(preencher)_ |
+| Campo              | Valor                     |
+| ------------------ | ------------------------- |
+| Canal              | ollama                    |
+| Início             | 2026-05-25T11:08:51-03:00 |
+| Tempo total        | 20 s                      |
+| GPU % (pico)       | 100                       |
+| VRAM % (pico)      | 80                        |
+| RAM (used)         | 13Gi                      |
+| Temperatura (pico) | 57.0 °C                   |
+| Swap               | sim                       |
+| Qualidade (1–5)    | _(preencher)_             |
 
 ### Resposta registrada — Teste 4
 
@@ -301,19 +300,19 @@ Um sistema financeiro pode ser dividido em várias funcionalidades que podem ser
 ### 2. Escolha da Arquitetura
 
 - **Mensagem Baseada em Eventos (Event Sourcing)**: Permitir que os microsserviços sejam notificados sobre eventos significativos no sistema, facilitando a integração e o tratamento de transações.
-  
+
 - **Distributed Transactions**: Utilizar mecanismos de gerenciamento de transação distribuída para garantir que operações complexas (por exemplo, transferências entre contas) sejam completadas ou revertidas em caso de falha.
 
 ### 3. Serviços de Comunicação
 
 - **API Gateway**: Um ponto de entrada centralizado para lidar com requisições de clientes, desacoplar os microsserviços e implementar autenticação.
-  
+
 - **Serviço de Notificação (Event Bus)**: Fornecer uma camada de comunicação entre os microsserviços.
 
 ### 4. Armazenamento
 
 - **Banco de Dados Relacional**: Para armazenar dados estruturados como contas, transações e históricos financeiros.
-  
+
 - **Ar
 
 … _(truncado)_
@@ -323,16 +322,15 @@ _(Arquivos brutos em `teste4/` — não versionados; ver `.gitignore`.)_
 
 ### Observações — Teste 4
 
-_
-
+\_
 
 ### Observações — Teste 4
 
-_
+\_
 
 ## Teste 5 — Long context
 
-**Referência:** [Teste 5](../02-IMPLEMENTACAO.md#teste-5--long-context)
+**Referência:** [Teste 5](../../02-IMPLEMENTACAO.md#teste-5--long-context)
 
 **Prompt:**
 
@@ -351,25 +349,25 @@ Teste 3 usa OpenClaw (tools); demais usam Ollama direto. Forçar OpenClaw: `./sc
 
 ### Arquivos gerados (nova estrutura)
 
-| Tipo | Caminho |
-|------|---------|
-| Log unificado | `resultados/llama3.1-8b/teste5/logs/unificado-latest.log` |
-| GPU | `resultados/llama3.1-8b/teste5/logs/rocm-latest.log` |
-| Resposta | `resultados/llama3.1-8b/teste5/respostas/resposta-latest.txt` |
+| Tipo          | Caminho                                                       |
+| ------------- | ------------------------------------------------------------- |
+| Log unificado | `resultados/llama3.1-8b/teste5/logs/unificado-latest.log`     |
+| GPU           | `resultados/llama3.1-8b/teste5/logs/rocm-latest.log`          |
+| Resposta      | `resultados/llama3.1-8b/teste5/respostas/resposta-latest.txt` |
 
 ### Métricas — Teste 5
 
-| Campo | Valor |
-|-------|--------|
-| Canal | ollama |
-| Início | 2026-05-25T11:09:36-03:00 |
-| Tempo total | 18 s |
-| GPU % (pico) | 100 |
-| VRAM % (pico) | 80 |
-| RAM (used) | 13Gi |
-| Temperatura (pico) | 57.0 °C |
-| Swap | sim |
-| Qualidade (1–5) | _(preencher)_ |
+| Campo              | Valor                     |
+| ------------------ | ------------------------- |
+| Canal              | ollama                    |
+| Início             | 2026-05-25T11:09:36-03:00 |
+| Tempo total        | 18 s                      |
+| GPU % (pico)       | 100                       |
+| VRAM % (pico)      | 80                        |
+| RAM (used)         | 13Gi                      |
+| Temperatura (pico) | 57.0 °C                   |
+| Swap               | sim                       |
+| Qualidade (1–5)    | _(preencher)_             |
 
 ### Resposta registrada — Teste 5
 
@@ -379,7 +377,7 @@ A partir da descrição detalhada das etapas e objetivos, podemos compilar os se
 1. **Etapas:**
 
    - Etapa 1: Instalar OpenClaw e Ollama, comparar modelos (Qwen, Llama, DeepSeek, Mistral) e determinar o melhor candidato para agente de notícias.
-   
+
    - Etapa 2: Implementar um agente que colete notícias automaticamente, classifique relevância, identifique hype, gera resumo semanal e alertas.
 
 2. **Arquitetura:**
@@ -387,7 +385,7 @@ A partir da descrição detalhada das etapas e objetivos, podemos compilar os se
    - Camada 1: Ingestão de notícias (RSS/API, scraping);
    - Camada 2: Classificação e identificação de hype;
    - Camada 3: Sumarização e geração de resumo semanal.
-   
+
    - O LLM local será responsável por realizar essas tarefas.
 
 3. **Tecnologias:**
@@ -425,24 +423,22 @@ _(Arquivos brutos em `teste5/` — não versionados; ver `.gitignore`.)_
 
 ### Observações — Teste 5
 
-_
-
+\_
 
 ### Observações — Teste 5
 
-_
+\_
 
 ---
 
 ## Resumo deste modelo
 
-| Teste | GPU pico | VRAM pico | Temp pico | Tempo | Canal |
-|-------|----------|-----------|-----------|-------|-------|
-| 1 | 100 | 80 | 54.0 | 58s | ollama |
-| 2 | 100 | 80 | 54.0 | 7s | ollama |
-| 3 | 100 | 80 | 56.0 | 24s | openclaw |
-| 4 | 100 | 80 | 57.0 | 20s | ollama |
-| 5 | 100 | 80 | 57.0 | 18s | ollama |
+| Teste | GPU pico | VRAM pico | Temp pico | Tempo | Canal    |
+| ----- | -------- | --------- | --------- | ----- | -------- |
+| 1     | 100      | 80        | 54.0      | 58s   | ollama   |
+| 2     | 100      | 80        | 54.0      | 7s    | ollama   |
+| 3     | 100      | 80        | 56.0      | 24s   | openclaw |
+| 4     | 100      | 80        | 57.0      | 20s   | ollama   |
+| 5     | 100      | 80        | 57.0      | 18s   | ollama   |
 
-
-**Veredito (RX 7600 XT 8GB):** _
+**Veredito (RX 7600 XT 8GB):** \_

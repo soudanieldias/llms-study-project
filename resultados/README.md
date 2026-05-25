@@ -40,6 +40,6 @@ Atalho: [../scripts/script.txt](../scripts/script.txt)
 - [00-TABELA-CONSOLIDADA.md](./00-TABELA-CONSOLIDADA.md)
 - [CONSIDERACOES-FINAIS.md](./CONSIDERACOES-FINAIS.md)
 
-Guia: [02-IMPLEMENTACAO.md](../02-IMPLEMENTACAO.md) §4
+Guia: [02-IMPLEMENTACAO.md](../../02-IMPLEMENTACAO.md) §4
 
 Regenerar `testes.md`: `python3 scripts/_gerar-testes.py`

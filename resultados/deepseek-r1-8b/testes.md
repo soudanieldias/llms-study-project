@@ -1,10 +1,10 @@
 # Testes de benchmark — `deepseek-r1:8b`
 
-| | |
-|---|---|
-| **Pasta** | `resultados/deepseek-r1-8b/` |
-| **Modelo Ollama** | `deepseek-r1:8b` |
-| **Guia** | [02-IMPLEMENTACAO.md §4](../02-IMPLEMENTACAO.md#-4-benchmark-obrigatório-mesmos-prompts-para-todos-os-modelos) |
+|                   |                                                                                                                   |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------- |
+| **Pasta**         | `resultados/deepseek-r1-8b/`                                                                                      |
+| **Modelo Ollama** | `deepseek-r1:8b`                                                                                                  |
+| **Guia**          | [02-IMPLEMENTACAO.md §4](../../02-IMPLEMENTACAO.md#-4-benchmark-obrigatório-mesmos-prompts-para-todos-os-modelos) |
 
 ## Rodar todos os testes deste modelo
 
@@ -13,7 +13,7 @@ cd /home/user/Desktop/projeto-llms
 ./scripts/rodar-modelo.sh deepseek-r1-8b
 ```
 
-Estrutura: `resultados/deepseek-r1-8b/teste1..5/{logs,respostas}/`. Ver [../_ESTRUTURA-PASTAS.md](../_ESTRUTURA-PASTAS.md).
+Estrutura: `resultados/deepseek-r1-8b/teste1..5/{logs,respostas}/`. Ver [../\_ESTRUTURA-PASTAS.md](../_ESTRUTURA-PASTAS.md).
 
 **Data da rodada:** 2026-05-25 (importado por popular-testes-md.py)
 
@@ -21,7 +21,7 @@ Estrutura: `resultados/deepseek-r1-8b/teste1..5/{logs,respostas}/`. Ver [../_EST
 
 ## Teste 1 — Conversação básica
 
-**Referência:** [Teste 1](../02-IMPLEMENTACAO.md#teste-1--conversação-básica)
+**Referência:** [Teste 1](../../02-IMPLEMENTACAO.md#teste-1--conversação-básica)
 
 **Prompt:**
 
@@ -40,31 +40,31 @@ Teste 3 usa OpenClaw (tools); demais usam Ollama direto. Forçar OpenClaw: `./sc
 
 ### Arquivos gerados (nova estrutura)
 
-| Tipo | Caminho |
-|------|---------|
-| Log unificado | `resultados/deepseek-r1-8b/teste1/logs/unificado-latest.log` |
-| GPU | `resultados/deepseek-r1-8b/teste1/logs/rocm-latest.log` |
-| Resposta | `resultados/deepseek-r1-8b/teste1/respostas/resposta-latest.txt` |
+| Tipo          | Caminho                                                          |
+| ------------- | ---------------------------------------------------------------- |
+| Log unificado | `resultados/deepseek-r1-8b/teste1/logs/unificado-latest.log`     |
+| GPU           | `resultados/deepseek-r1-8b/teste1/logs/rocm-latest.log`          |
+| Resposta      | `resultados/deepseek-r1-8b/teste1/respostas/resposta-latest.txt` |
 
 ### Métricas — Teste 1
 
-| Campo | Valor |
-|-------|--------|
-| Canal | ollama |
-| Início | 2026-05-25T11:10:22-03:00 |
-| Tempo total | 21 s |
-| GPU % (pico) | 100 |
-| VRAM % (pico) | 82 |
-| RAM (used) | 13Gi |
-| Temperatura (pico) | 55.0 °C |
-| Swap | sim |
-| Qualidade (1–5) | _(preencher)_ |
+| Campo              | Valor                     |
+| ------------------ | ------------------------- |
+| Canal              | ollama                    |
+| Início             | 2026-05-25T11:10:22-03:00 |
+| Tempo total        | 21 s                      |
+| GPU % (pico)       | 100                       |
+| VRAM % (pico)      | 82                        |
+| RAM (used)         | 13Gi                      |
+| Temperatura (pico) | 55.0 °C                   |
+| Swap               | sim                       |
+| Qualidade (1–5)    | _(preencher)_             |
 
 ### Resposta registrada — Teste 1
 
 ```text
 Thinking...
-Hmm, o usuário está pedindo uma explicação bem concisa sobre o conceito de agente de IA, limitando a resposta a no máximo 5 linhas. 
+Hmm, o usuário está pedindo uma explicação bem concisa sobre o conceito de agente de IA, limitando a resposta a no máximo 5 linhas.
 
 Parece que ele quer uma definição rápida e objetiva, talvez para ter uma noção básica ou para contextualizar algum projeto. A pergunta é direta, então provavelmente ele já tem um conhecimento intermediário de IA mas precisa de um resumo conciso.
 
@@ -80,16 +80,15 @@ _(Arquivos brutos em `teste1/` — não versionados; ver `.gitignore`.)_
 
 ### Observações — Teste 1
 
-_
-
+\_
 
 ### Observações — Teste 1
 
-_
+\_
 
 ## Teste 2 — Coding
 
-**Referência:** [Teste 2](../02-IMPLEMENTACAO.md#teste-2--coding)
+**Referência:** [Teste 2](../../02-IMPLEMENTACAO.md#teste-2--coding)
 
 **Prompt:**
 
@@ -108,29 +107,29 @@ Teste 3 usa OpenClaw (tools); demais usam Ollama direto. Forçar OpenClaw: `./sc
 
 ### Arquivos gerados (nova estrutura)
 
-| Tipo | Caminho |
-|------|---------|
-| Log unificado | `resultados/deepseek-r1-8b/teste2/logs/unificado-latest.log` |
-| GPU | `resultados/deepseek-r1-8b/teste2/logs/rocm-latest.log` |
-| Resposta | `resultados/deepseek-r1-8b/teste2/respostas/resposta-latest.txt` |
+| Tipo          | Caminho                                                          |
+| ------------- | ---------------------------------------------------------------- |
+| Log unificado | `resultados/deepseek-r1-8b/teste2/logs/unificado-latest.log`     |
+| GPU           | `resultados/deepseek-r1-8b/teste2/logs/rocm-latest.log`          |
+| Resposta      | `resultados/deepseek-r1-8b/teste2/respostas/resposta-latest.txt` |
 
 ### Métricas — Teste 2
 
-| Campo | Valor |
-|-------|--------|
-| Canal | ollama |
-| Início | 2026-05-25T11:11:09-03:00 |
-| Tempo total | 23 s |
-| GPU % (pico) | 100 |
-| VRAM % (pico) | 82 |
-| RAM (used) | 13Gi |
-| Temperatura (pico) | 57.0 °C |
-| Swap | sim |
-| Qualidade (1–5) | _(preencher)_ |
+| Campo              | Valor                     |
+| ------------------ | ------------------------- |
+| Canal              | ollama                    |
+| Início             | 2026-05-25T11:11:09-03:00 |
+| Tempo total        | 23 s                      |
+| GPU % (pico)       | 100                       |
+| VRAM % (pico)      | 82                        |
+| RAM (used)         | 13Gi                      |
+| Temperatura (pico) | 57.0 °C                   |
+| Swap               | sim                       |
+| Qualidade (1–5)    | _(preencher)_             |
 
 ### Resposta registrada — Teste 2
 
-```text
+````text
 Thinking...
 Vamos criar uma API REST simples em Node.js usando Express. A rota será /health e deve responder com um status 200 OK e um JSON indicando que o serviço está saudável.
 
@@ -151,7 +150,7 @@ Inicialize um projeto Node.js:
 
 ```bash
 npm init -y
-```
+````
 
 Instale o Express:
 
@@ -162,13 +161,13 @@ npm install express
 Agora, crie um arquivo `index.js` e adicione o código:
 
 ```javascript
-const express = require('express');
+const express = require("express");
 const app = express();
 const PORT = process.env.PORT || 3000;
 
 // Rota para /health
-app.get('/health', (req, res) => {
-  res.status(200).json({ status: 'ok' });
+app.get("/health", (req, res) => {
+  res.status(200).json({ status: "ok" });
 });
 
 // Iniciar o servidor
@@ -201,6 +200,7 @@ Vamos criar uma API REST simples em Node.js usando Express com uma rota `/health
 ### Passo a passo:
 
 1. **Inicializar o projeto e instalar o Express:**
+
    ```bash
    npm init -y
    npm install express
@@ -223,16 +223,15 @@ _(Arquivos brutos em `teste2/` — não versionados; ver `.gitignore`.)_
 
 ### Observações — Teste 2
 
-_
-
+\_
 
 ### Observações — Teste 2
 
-_
+\_
 
 ## Teste 3 — Tool calling
 
-**Referência:** [Teste 3](../02-IMPLEMENTACAO.md#teste-3--tool-calling)
+**Referência:** [Teste 3](../../02-IMPLEMENTACAO.md#teste-3--tool-calling)
 
 **Prompt:**
 
@@ -251,25 +250,25 @@ Teste 3 usa OpenClaw (tools); demais usam Ollama direto. Forçar OpenClaw: `./sc
 
 ### Arquivos gerados (nova estrutura)
 
-| Tipo | Caminho |
-|------|---------|
-| Log unificado | `resultados/deepseek-r1-8b/teste3/logs/unificado-latest.log` |
-| GPU | `resultados/deepseek-r1-8b/teste3/logs/rocm-latest.log` |
-| Resposta | `resultados/deepseek-r1-8b/teste3/respostas/resposta-latest.txt` |
+| Tipo          | Caminho                                                          |
+| ------------- | ---------------------------------------------------------------- |
+| Log unificado | `resultados/deepseek-r1-8b/teste3/logs/unificado-latest.log`     |
+| GPU           | `resultados/deepseek-r1-8b/teste3/logs/rocm-latest.log`          |
+| Resposta      | `resultados/deepseek-r1-8b/teste3/respostas/resposta-latest.txt` |
 
 ### Métricas — Teste 3
 
-| Campo | Valor |
-|-------|--------|
-| Canal | openclaw |
-| Início | 2026-05-25T11:11:58-03:00 |
-| Tempo total | 7 s |
-| GPU % (pico) | 7 |
-| VRAM % (pico) | 82 |
-| RAM (used) | 13Gi |
-| Temperatura (pico) | 53.0 °C |
-| Swap | sim |
-| Qualidade (1–5) | _(preencher)_ |
+| Campo              | Valor                     |
+| ------------------ | ------------------------- |
+| Canal              | openclaw                  |
+| Início             | 2026-05-25T11:11:58-03:00 |
+| Tempo total        | 7 s                       |
+| GPU % (pico)       | 7                         |
+| VRAM % (pico)      | 82                        |
+| RAM (used)         | 13Gi                      |
+| Temperatura (pico) | 53.0 °C                   |
+| Swap               | sim                       |
+| Qualidade (1–5)    | _(preencher)_             |
 
 ### Resposta registrada — Teste 3
 
@@ -281,16 +280,15 @@ _(Arquivos brutos em `teste3/` — não versionados; ver `.gitignore`.)_
 
 ### Observações — Teste 3
 
-_
-
+\_
 
 ### Observações — Teste 3
 
-_
+\_
 
 ## Teste 4 — Workflow agentic
 
-**Referência:** [Teste 4](../02-IMPLEMENTACAO.md#teste-4--workflow-agentic)
+**Referência:** [Teste 4](../../02-IMPLEMENTACAO.md#teste-4--workflow-agentic)
 
 **Prompt:**
 
@@ -309,25 +307,25 @@ Teste 3 usa OpenClaw (tools); demais usam Ollama direto. Forçar OpenClaw: `./sc
 
 ### Arquivos gerados (nova estrutura)
 
-| Tipo | Caminho |
-|------|---------|
-| Log unificado | `resultados/deepseek-r1-8b/teste4/logs/unificado-latest.log` |
-| GPU | `resultados/deepseek-r1-8b/teste4/logs/rocm-latest.log` |
-| Resposta | `resultados/deepseek-r1-8b/teste4/respostas/resposta-latest.txt` |
+| Tipo          | Caminho                                                          |
+| ------------- | ---------------------------------------------------------------- |
+| Log unificado | `resultados/deepseek-r1-8b/teste4/logs/unificado-latest.log`     |
+| GPU           | `resultados/deepseek-r1-8b/teste4/logs/rocm-latest.log`          |
+| Resposta      | `resultados/deepseek-r1-8b/teste4/respostas/resposta-latest.txt` |
 
 ### Métricas — Teste 4
 
-| Campo | Valor |
-|-------|--------|
-| Canal | ollama |
-| Início | 2026-05-25T11:12:31-03:00 |
-| Tempo total | 117 s |
-| GPU % (pico) | 100 |
-| VRAM % (pico) | 82 |
-| RAM (used) | 13Gi |
-| Temperatura (pico) | 62.0 °C |
-| Swap | sim |
-| Qualidade (1–5) | _(preencher)_ |
+| Campo              | Valor                     |
+| ------------------ | ------------------------- |
+| Canal              | ollama                    |
+| Início             | 2026-05-25T11:12:31-03:00 |
+| Tempo total        | 117 s                     |
+| GPU % (pico)       | 100                       |
+| VRAM % (pico)      | 82                        |
+| RAM (used)         | 13Gi                      |
+| Temperatura (pico) | 62.0 °C                   |
+| Swap               | sim                       |
+| Qualidade (1–5)    | _(preencher)_             |
 
 ### Resposta registrada — Teste 4
 
@@ -367,16 +365,15 @@ _(Arquivos brutos em `teste4/` — não versionados; ver `.gitignore`.)_
 
 ### Observações — Teste 4
 
-_
-
+\_
 
 ### Observações — Teste 4
 
-_
+\_
 
 ## Teste 5 — Long context
 
-**Referência:** [Teste 5](../02-IMPLEMENTACAO.md#teste-5--long-context)
+**Referência:** [Teste 5](../../02-IMPLEMENTACAO.md#teste-5--long-context)
 
 **Prompt:**
 
@@ -395,25 +392,25 @@ Teste 3 usa OpenClaw (tools); demais usam Ollama direto. Forçar OpenClaw: `./sc
 
 ### Arquivos gerados (nova estrutura)
 
-| Tipo | Caminho |
-|------|---------|
-| Log unificado | `resultados/deepseek-r1-8b/teste5/logs/unificado-latest.log` |
-| GPU | `resultados/deepseek-r1-8b/teste5/logs/rocm-latest.log` |
-| Resposta | `resultados/deepseek-r1-8b/teste5/respostas/resposta-latest.txt` |
+| Tipo          | Caminho                                                          |
+| ------------- | ---------------------------------------------------------------- |
+| Log unificado | `resultados/deepseek-r1-8b/teste5/logs/unificado-latest.log`     |
+| GPU           | `resultados/deepseek-r1-8b/teste5/logs/rocm-latest.log`          |
+| Resposta      | `resultados/deepseek-r1-8b/teste5/respostas/resposta-latest.txt` |
 
 ### Métricas — Teste 5
 
-| Campo | Valor |
-|-------|--------|
-| Canal | ollama |
-| Início | 2026-05-25T11:14:54-03:00 |
-| Tempo total | 144 s |
-| GPU % (pico) | 100 |
-| VRAM % (pico) | 82 |
-| RAM (used) | 13Gi |
-| Temperatura (pico) | 63.0 °C |
-| Swap | sim |
-| Qualidade (1–5) | _(preencher)_ |
+| Campo              | Valor                     |
+| ------------------ | ------------------------- |
+| Canal              | ollama                    |
+| Início             | 2026-05-25T11:14:54-03:00 |
+| Tempo total        | 144 s                     |
+| GPU % (pico)       | 100                       |
+| VRAM % (pico)      | 82                        |
+| RAM (used)         | 13Gi                      |
+| Temperatura (pico) | 63.0 °C                   |
+| Swap               | sim                       |
+| Qualidade (1–5)    | _(preencher)_             |
 
 ### Resposta registrada — Teste 5
 
@@ -480,24 +477,22 @@ _(Arquivos brutos em `teste5/` — não versionados; ver `.gitignore`.)_
 
 ### Observações — Teste 5
 
-_
-
+\_
 
 ### Observações — Teste 5
 
-_
+\_
 
 ---
 
 ## Resumo deste modelo
 
-| Teste | GPU pico | VRAM pico | Temp pico | Tempo | Canal |
-|-------|----------|-----------|-----------|-------|-------|
-| 1 | 100 | 82 | 55.0 | 21s | ollama |
-| 2 | 100 | 82 | 57.0 | 23s | ollama |
-| 3 | 7 | 82 | 53.0 | 7s | openclaw |
-| 4 | 100 | 82 | 62.0 | 117s | ollama |
-| 5 | 100 | 82 | 63.0 | 144s | ollama |
+| Teste | GPU pico | VRAM pico | Temp pico | Tempo | Canal    |
+| ----- | -------- | --------- | --------- | ----- | -------- |
+| 1     | 100      | 82        | 55.0      | 21s   | ollama   |
+| 2     | 100      | 82        | 57.0      | 23s   | ollama   |
+| 3     | 7        | 82        | 53.0      | 7s    | openclaw |
+| 4     | 100      | 82        | 62.0      | 117s  | ollama   |
+| 5     | 100      | 82        | 63.0      | 144s  | ollama   |
 
-
-**Veredito (RX 7600 XT 8GB):** _
+**Veredito (RX 7600 XT 8GB):** \_

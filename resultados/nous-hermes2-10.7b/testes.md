@@ -1,10 +1,10 @@
 # Testes de benchmark — `nous-hermes2:10.7b`
 
-| | |
-|---|---|
-| **Pasta** | `resultados/nous-hermes2-10.7b/` |
-| **Modelo Ollama** | `nous-hermes2:10.7b` |
-| **Guia** | [02-IMPLEMENTACAO.md §4](../02-IMPLEMENTACAO.md#-4-benchmark-obrigatório-mesmos-prompts-para-todos-os-modelos) |
+|                   |                                                                                                                   |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------- |
+| **Pasta**         | `resultados/nous-hermes2-10.7b/`                                                                                  |
+| **Modelo Ollama** | `nous-hermes2:10.7b`                                                                                              |
+| **Guia**          | [02-IMPLEMENTACAO.md §4](../../02-IMPLEMENTACAO.md#-4-benchmark-obrigatório-mesmos-prompts-para-todos-os-modelos) |
 
 ## Rodar todos os testes deste modelo
 
@@ -13,7 +13,7 @@ cd /home/user/Desktop/projeto-llms
 ./scripts/rodar-modelo.sh nous-hermes2-10.7b
 ```
 
-Estrutura: `resultados/nous-hermes2-10.7b/teste1..5/{logs,respostas}/`. Ver [../_ESTRUTURA-PASTAS.md](../_ESTRUTURA-PASTAS.md).
+Estrutura: `resultados/nous-hermes2-10.7b/teste1..5/{logs,respostas}/`. Ver [../\_ESTRUTURA-PASTAS.md](../_ESTRUTURA-PASTAS.md).
 
 **Data da rodada:** 2026-05-25 (importado por popular-testes-md.py)
 
@@ -21,7 +21,7 @@ Estrutura: `resultados/nous-hermes2-10.7b/teste1..5/{logs,respostas}/`. Ver [../
 
 ## Teste 1 — Conversação básica
 
-**Referência:** [Teste 1](../02-IMPLEMENTACAO.md#teste-1--conversação-básica)
+**Referência:** [Teste 1](../../02-IMPLEMENTACAO.md#teste-1--conversação-básica)
 
 **Prompt:**
 
@@ -40,25 +40,25 @@ Teste 3 usa OpenClaw (tools); demais usam Ollama direto. Forçar OpenClaw: `./sc
 
 ### Arquivos gerados (nova estrutura)
 
-| Tipo | Caminho |
-|------|---------|
-| Log unificado | `resultados/nous-hermes2-10.7b/teste1/logs/unificado-latest.log` |
-| GPU | `resultados/nous-hermes2-10.7b/teste1/logs/rocm-latest.log` |
-| Resposta | `resultados/nous-hermes2-10.7b/teste1/respostas/resposta-latest.txt` |
+| Tipo          | Caminho                                                              |
+| ------------- | -------------------------------------------------------------------- |
+| Log unificado | `resultados/nous-hermes2-10.7b/teste1/logs/unificado-latest.log`     |
+| GPU           | `resultados/nous-hermes2-10.7b/teste1/logs/rocm-latest.log`          |
+| Resposta      | `resultados/nous-hermes2-10.7b/teste1/respostas/resposta-latest.txt` |
 
 ### Métricas — Teste 1
 
-| Campo | Valor |
-|-------|--------|
-| Canal | ollama |
-| Início | 2026-05-25T11:23:49-03:00 |
-| Tempo total | 26 s |
-| GPU % (pico) | 100 |
-| VRAM % (pico) | 93 |
-| RAM (used) | 9,5Gi |
-| Temperatura (pico) | 54.0 °C |
-| Swap | sim |
-| Qualidade (1–5) | _(preencher)_ |
+| Campo              | Valor                     |
+| ------------------ | ------------------------- |
+| Canal              | ollama                    |
+| Início             | 2026-05-25T11:23:49-03:00 |
+| Tempo total        | 26 s                      |
+| GPU % (pico)       | 100                       |
+| VRAM % (pico)      | 93                        |
+| RAM (used)         | 9,5Gi                     |
+| Temperatura (pico) | 54.0 °C                   |
+| Swap               | sim                       |
+| Qualidade (1–5)    | _(preencher)_             |
 
 ### Resposta registrada — Teste 1
 
@@ -70,16 +70,15 @@ _(Arquivos brutos em `teste1/` — não versionados; ver `.gitignore`.)_
 
 ### Observações — Teste 1
 
-_
-
+\_
 
 ### Observações — Teste 1
 
-_
+\_
 
 ## Teste 2 — Coding
 
-**Referência:** [Teste 2](../02-IMPLEMENTACAO.md#teste-2--coding)
+**Referência:** [Teste 2](../../02-IMPLEMENTACAO.md#teste-2--coding)
 
 **Prompt:**
 
@@ -98,29 +97,29 @@ Teste 3 usa OpenClaw (tools); demais usam Ollama direto. Forçar OpenClaw: `./sc
 
 ### Arquivos gerados (nova estrutura)
 
-| Tipo | Caminho |
-|------|---------|
-| Log unificado | `resultados/nous-hermes2-10.7b/teste2/logs/unificado-latest.log` |
-| GPU | `resultados/nous-hermes2-10.7b/teste2/logs/rocm-latest.log` |
-| Resposta | `resultados/nous-hermes2-10.7b/teste2/respostas/resposta-latest.txt` |
+| Tipo          | Caminho                                                              |
+| ------------- | -------------------------------------------------------------------- |
+| Log unificado | `resultados/nous-hermes2-10.7b/teste2/logs/unificado-latest.log`     |
+| GPU           | `resultados/nous-hermes2-10.7b/teste2/logs/rocm-latest.log`          |
+| Resposta      | `resultados/nous-hermes2-10.7b/teste2/respostas/resposta-latest.txt` |
 
 ### Métricas — Teste 2
 
-| Campo | Valor |
-|-------|--------|
-| Canal | ollama |
-| Início | 2026-05-25T11:24:41-03:00 |
-| Tempo total | 22 s |
-| GPU % (pico) | 100 |
-| VRAM % (pico) | 93 |
-| RAM (used) | 9,6Gi |
-| Temperatura (pico) | 56.0 °C |
-| Swap | sim |
-| Qualidade (1–5) | _(preencher)_ |
+| Campo              | Valor                     |
+| ------------------ | ------------------------- |
+| Canal              | ollama                    |
+| Início             | 2026-05-25T11:24:41-03:00 |
+| Tempo total        | 22 s                      |
+| GPU % (pico)       | 100                       |
+| VRAM % (pico)      | 93                        |
+| RAM (used)         | 9,6Gi                     |
+| Temperatura (pico) | 56.0 °C                   |
+| Swap               | sim                       |
+| Qualidade (1–5)    | _(preencher)_             |
 
 ### Resposta registrada — Teste 2
 
-```text
+````text
 Para criar uma API REST em Node.js com a rota `/health` usando o framework Express, você precisará seguir os passos abaixo:
 
 1. Instale as dependências necessárias (node, npm e express):
@@ -128,15 +127,17 @@ Para criar uma API REST em Node.js com a rota `/health` usando o framework Expre
 	* Abra um terminal ou prompt de comando e execute o seguinte comando:
 ```bash
 npm install express
-```
+````
+
 1. Crie um arquivo chamado `app.js`:
+
 ```javascript
-const express = require('express');
+const express = require("express");
 const app = express();
 
 // Rota para verificar a saúde da API
-app.get('/health', (req, res) => {
-  res.status(200).send({ message: 'API está em operação' });
+app.get("/health", (req, res) => {
+  res.status(200).send({ message: "API está em operação" });
 });
 
 // Levanta o servidor na porta 3000
@@ -145,21 +146,27 @@ app.listen(PORT, () => {
   console.log(`Aplicativo rodando na porta ${PORT}`);
 });
 ```
+
 1. Salve o arquivo `app.js`.
 2. Abra um terminal ou prompt de comando e navegue até a pasta onde está localizado o arquivo `app.js`.
 3. Execute o seguinte comando para iniciar o servidor:
+
 ```bash
 node app.js
 ```
+
 1. A API REST em Node.js com a rota `/health` já está funcionando e pode ser verificada ao invés do endereço http://localhost:3000/health no navegador ou utilizando ferramentas como [Postman](https://www.postman.com/).
 2. Se tudo estiver correto, você deve receber um retorno JSON com o seguinte conteúdo:
+
 ```json
 {
   "message": "API está em operação"
 }
 ```
+
 Agora você tem uma API REST simples construída com Node.js e Express que possui a rota `/health`. Você pode expandir esta API para incluir mais rotas e funções para atender diferentes requisições.
-```
+
+````
 
 _(Arquivos brutos em `teste2/` — não versionados; ver `.gitignore`.)_
 
@@ -174,13 +181,13 @@ _
 
 ## Teste 3 — Tool calling
 
-**Referência:** [Teste 3](../02-IMPLEMENTACAO.md#teste-3--tool-calling)
+**Referência:** [Teste 3](../../02-IMPLEMENTACAO.md#teste-3--tool-calling)
 
 **Prompt:**
 
 ```text
 Leia os arquivos do workspace e identifique possíveis melhorias arquiteturais.
-```
+````
 
 ### Executar
 
@@ -193,25 +200,25 @@ Teste 3 usa OpenClaw (tools); demais usam Ollama direto. Forçar OpenClaw: `./sc
 
 ### Arquivos gerados (nova estrutura)
 
-| Tipo | Caminho |
-|------|---------|
-| Log unificado | `resultados/nous-hermes2-10.7b/teste3/logs/unificado-latest.log` |
-| GPU | `resultados/nous-hermes2-10.7b/teste3/logs/rocm-latest.log` |
-| Resposta | `resultados/nous-hermes2-10.7b/teste3/respostas/resposta-latest.txt` |
+| Tipo          | Caminho                                                              |
+| ------------- | -------------------------------------------------------------------- |
+| Log unificado | `resultados/nous-hermes2-10.7b/teste3/logs/unificado-latest.log`     |
+| GPU           | `resultados/nous-hermes2-10.7b/teste3/logs/rocm-latest.log`          |
+| Resposta      | `resultados/nous-hermes2-10.7b/teste3/respostas/resposta-latest.txt` |
 
 ### Métricas — Teste 3
 
-| Campo | Valor |
-|-------|--------|
-| Canal | openclaw |
-| Início | 2026-05-25T11:25:29-03:00 |
-| Tempo total | 31 s |
-| GPU % (pico) | 100 |
-| VRAM % (pico) | 93 |
-| RAM (used) | 9,7Gi |
-| Temperatura (pico) | 53.0 °C |
-| Swap | sim |
-| Qualidade (1–5) | _(preencher)_ |
+| Campo              | Valor                     |
+| ------------------ | ------------------------- |
+| Canal              | openclaw                  |
+| Início             | 2026-05-25T11:25:29-03:00 |
+| Tempo total        | 31 s                      |
+| GPU % (pico)       | 100                       |
+| VRAM % (pico)      | 93                        |
+| RAM (used)         | 9,7Gi                     |
+| Temperatura (pico) | 53.0 °C                   |
+| Swap               | sim                       |
+| Qualidade (1–5)    | _(preencher)_             |
 
 ### Resposta registrada — Teste 3
 
@@ -223,16 +230,15 @@ _(Arquivos brutos em `teste3/` — não versionados; ver `.gitignore`.)_
 
 ### Observações — Teste 3
 
-_
-
+\_
 
 ### Observações — Teste 3
 
-_
+\_
 
 ## Teste 4 — Workflow agentic
 
-**Referência:** [Teste 4](../02-IMPLEMENTACAO.md#teste-4--workflow-agentic)
+**Referência:** [Teste 4](../../02-IMPLEMENTACAO.md#teste-4--workflow-agentic)
 
 **Prompt:**
 
@@ -251,25 +257,25 @@ Teste 3 usa OpenClaw (tools); demais usam Ollama direto. Forçar OpenClaw: `./sc
 
 ### Arquivos gerados (nova estrutura)
 
-| Tipo | Caminho |
-|------|---------|
-| Log unificado | `resultados/nous-hermes2-10.7b/teste4/logs/unificado-latest.log` |
-| GPU | `resultados/nous-hermes2-10.7b/teste4/logs/rocm-latest.log` |
-| Resposta | `resultados/nous-hermes2-10.7b/teste4/respostas/resposta-latest.txt` |
+| Tipo          | Caminho                                                              |
+| ------------- | -------------------------------------------------------------------- |
+| Log unificado | `resultados/nous-hermes2-10.7b/teste4/logs/unificado-latest.log`     |
+| GPU           | `resultados/nous-hermes2-10.7b/teste4/logs/rocm-latest.log`          |
+| Resposta      | `resultados/nous-hermes2-10.7b/teste4/respostas/resposta-latest.txt` |
 
 ### Métricas — Teste 4
 
-| Campo | Valor |
-|-------|--------|
-| Canal | ollama |
-| Início | 2026-05-25T11:26:27-03:00 |
-| Tempo total | 33 s |
-| GPU % (pico) | 100 |
-| VRAM % (pico) | 93 |
-| RAM (used) | 9,6Gi |
-| Temperatura (pico) | 56.0 °C |
-| Swap | sim |
-| Qualidade (1–5) | _(preencher)_ |
+| Campo              | Valor                     |
+| ------------------ | ------------------------- |
+| Canal              | ollama                    |
+| Início             | 2026-05-25T11:26:27-03:00 |
+| Tempo total        | 33 s                      |
+| GPU % (pico)       | 100                       |
+| VRAM % (pico)      | 93                        |
+| RAM (used)         | 9,6Gi                     |
+| Temperatura (pico) | 56.0 °C                   |
+| Swap               | sim                       |
+| Qualidade (1–5)    | _(preencher)_             |
 
 ### Resposta registrada — Teste 4
 
@@ -291,16 +297,15 @@ _(Arquivos brutos em `teste4/` — não versionados; ver `.gitignore`.)_
 
 ### Observações — Teste 4
 
-_
-
+\_
 
 ### Observações — Teste 4
 
-_
+\_
 
 ## Teste 5 — Long context
 
-**Referência:** [Teste 5](../02-IMPLEMENTACAO.md#teste-5--long-context)
+**Referência:** [Teste 5](../../02-IMPLEMENTACAO.md#teste-5--long-context)
 
 **Prompt:**
 
@@ -319,25 +324,25 @@ Teste 3 usa OpenClaw (tools); demais usam Ollama direto. Forçar OpenClaw: `./sc
 
 ### Arquivos gerados (nova estrutura)
 
-| Tipo | Caminho |
-|------|---------|
-| Log unificado | `resultados/nous-hermes2-10.7b/teste5/logs/unificado-latest.log` |
-| GPU | `resultados/nous-hermes2-10.7b/teste5/logs/rocm-latest.log` |
-| Resposta | `resultados/nous-hermes2-10.7b/teste5/respostas/resposta-latest.txt` |
+| Tipo          | Caminho                                                              |
+| ------------- | -------------------------------------------------------------------- |
+| Log unificado | `resultados/nous-hermes2-10.7b/teste5/logs/unificado-latest.log`     |
+| GPU           | `resultados/nous-hermes2-10.7b/teste5/logs/rocm-latest.log`          |
+| Resposta      | `resultados/nous-hermes2-10.7b/teste5/respostas/resposta-latest.txt` |
 
 ### Métricas — Teste 5
 
-| Campo | Valor |
-|-------|--------|
-| Canal | ollama |
-| Início | 2026-05-25T11:27:25-03:00 |
-| Tempo total | 28 s |
-| GPU % (pico) | 100 |
-| VRAM % (pico) | 93 |
-| RAM (used) | 9,6Gi |
-| Temperatura (pico) | 56.0 °C |
-| Swap | sim |
-| Qualidade (1–5) | _(preencher)_ |
+| Campo              | Valor                     |
+| ------------------ | ------------------------- |
+| Canal              | ollama                    |
+| Início             | 2026-05-25T11:27:25-03:00 |
+| Tempo total        | 28 s                      |
+| GPU % (pico)       | 100                       |
+| VRAM % (pico)      | 93                        |
+| RAM (used)         | 9,6Gi                     |
+| Temperatura (pico) | 56.0 °C                   |
+| Swap               | sim                       |
+| Qualidade (1–5)    | _(preencher)_             |
 
 ### Resposta registrada — Teste 5
 
@@ -365,24 +370,22 @@ _(Arquivos brutos em `teste5/` — não versionados; ver `.gitignore`.)_
 
 ### Observações — Teste 5
 
-_
-
+\_
 
 ### Observações — Teste 5
 
-_
+\_
 
 ---
 
 ## Resumo deste modelo
 
-| Teste | GPU pico | VRAM pico | Temp pico | Tempo | Canal |
-|-------|----------|-----------|-----------|-------|-------|
-| 1 | 100 | 93 | 54.0 | 26s | ollama |
-| 2 | 100 | 93 | 56.0 | 22s | ollama |
-| 3 | 100 | 93 | 53.0 | 31s | openclaw |
-| 4 | 100 | 93 | 56.0 | 33s | ollama |
-| 5 | 100 | 93 | 56.0 | 28s | ollama |
+| Teste | GPU pico | VRAM pico | Temp pico | Tempo | Canal    |
+| ----- | -------- | --------- | --------- | ----- | -------- |
+| 1     | 100      | 93        | 54.0      | 26s   | ollama   |
+| 2     | 100      | 93        | 56.0      | 22s   | ollama   |
+| 3     | 100      | 93        | 53.0      | 31s   | openclaw |
+| 4     | 100      | 93        | 56.0      | 33s   | ollama   |
+| 5     | 100      | 93        | 56.0      | 28s   | ollama   |
 
-
-**Veredito (RX 7600 XT 8GB):** _
+**Veredito (RX 7600 XT 8GB):** \_

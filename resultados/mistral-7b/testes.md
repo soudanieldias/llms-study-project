@@ -1,10 +1,10 @@
 # Testes de benchmark — `mistral:7b`
 
-| | |
-|---|---|
-| **Pasta** | `resultados/mistral-7b/` |
-| **Modelo Ollama** | `mistral:7b` |
-| **Guia** | [02-IMPLEMENTACAO.md §4](../02-IMPLEMENTACAO.md#-4-benchmark-obrigatório-mesmos-prompts-para-todos-os-modelos) |
+|                   |                                                                                                                   |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------- |
+| **Pasta**         | `resultados/mistral-7b/`                                                                                          |
+| **Modelo Ollama** | `mistral:7b`                                                                                                      |
+| **Guia**          | [02-IMPLEMENTACAO.md §4](../../02-IMPLEMENTACAO.md#-4-benchmark-obrigatório-mesmos-prompts-para-todos-os-modelos) |
 
 ## Rodar todos os testes deste modelo
 
@@ -13,7 +13,7 @@ cd /home/user/Desktop/projeto-llms
 ./scripts/rodar-modelo.sh mistral-7b
 ```
 
-Estrutura: `resultados/mistral-7b/teste1..5/{logs,respostas}/`. Ver [../_ESTRUTURA-PASTAS.md](../_ESTRUTURA-PASTAS.md).
+Estrutura: `resultados/mistral-7b/teste1..5/{logs,respostas}/`. Ver [../\_ESTRUTURA-PASTAS.md](../_ESTRUTURA-PASTAS.md).
 
 **Data da rodada:** 2026-05-25 (importado por popular-testes-md.py)
 
@@ -21,7 +21,7 @@ Estrutura: `resultados/mistral-7b/teste1..5/{logs,respostas}/`. Ver [../_ESTRUTU
 
 ## Teste 1 — Conversação básica
 
-**Referência:** [Teste 1](../02-IMPLEMENTACAO.md#teste-1--conversação-básica)
+**Referência:** [Teste 1](../../02-IMPLEMENTACAO.md#teste-1--conversação-básica)
 
 **Prompt:**
 
@@ -40,25 +40,25 @@ Teste 3 usa OpenClaw (tools); demais usam Ollama direto. Forçar OpenClaw: `./sc
 
 ### Arquivos gerados (nova estrutura)
 
-| Tipo | Caminho |
-|------|---------|
-| Log unificado | `resultados/mistral-7b/teste1/logs/unificado-latest.log` |
-| GPU | `resultados/mistral-7b/teste1/logs/rocm-latest.log` |
-| Resposta | `resultados/mistral-7b/teste1/respostas/resposta-latest.txt` |
+| Tipo          | Caminho                                                      |
+| ------------- | ------------------------------------------------------------ |
+| Log unificado | `resultados/mistral-7b/teste1/logs/unificado-latest.log`     |
+| GPU           | `resultados/mistral-7b/teste1/logs/rocm-latest.log`          |
+| Resposta      | `resultados/mistral-7b/teste1/respostas/resposta-latest.txt` |
 
 ### Métricas — Teste 1
 
-| Campo | Valor |
-|-------|--------|
-| Canal | ollama |
-| Início | 2026-05-25T11:00:58-03:00 |
-| Tempo total | 95 s |
-| GPU % (pico) | 98 |
-| VRAM % (pico) | 75 |
-| RAM (used) | 13Gi |
-| Temperatura (pico) | 53.0 °C |
-| Swap | não |
-| Qualidade (1–5) | _(preencher)_ |
+| Campo              | Valor                     |
+| ------------------ | ------------------------- |
+| Canal              | ollama                    |
+| Início             | 2026-05-25T11:00:58-03:00 |
+| Tempo total        | 95 s                      |
+| GPU % (pico)       | 98                        |
+| VRAM % (pico)      | 75                        |
+| RAM (used)         | 13Gi                      |
+| Temperatura (pico) | 53.0 °C                   |
+| Swap               | não                       |
+| Qualidade (1–5)    | _(preencher)_             |
 
 ### Resposta registrada — Teste 1
 
@@ -70,16 +70,15 @@ _(Arquivos brutos em `teste1/` — não versionados; ver `.gitignore`.)_
 
 ### Observações — Teste 1
 
-_
-
+\_
 
 ### Observações — Teste 1
 
-_
+\_
 
 ## Teste 2 — Coding
 
-**Referência:** [Teste 2](../02-IMPLEMENTACAO.md#teste-2--coding)
+**Referência:** [Teste 2](../../02-IMPLEMENTACAO.md#teste-2--coding)
 
 **Prompt:**
 
@@ -98,29 +97,29 @@ Teste 3 usa OpenClaw (tools); demais usam Ollama direto. Forçar OpenClaw: `./sc
 
 ### Arquivos gerados (nova estrutura)
 
-| Tipo | Caminho |
-|------|---------|
-| Log unificado | `resultados/mistral-7b/teste2/logs/unificado-latest.log` |
-| GPU | `resultados/mistral-7b/teste2/logs/rocm-latest.log` |
-| Resposta | `resultados/mistral-7b/teste2/respostas/resposta-latest.txt` |
+| Tipo          | Caminho                                                      |
+| ------------- | ------------------------------------------------------------ |
+| Log unificado | `resultados/mistral-7b/teste2/logs/unificado-latest.log`     |
+| GPU           | `resultados/mistral-7b/teste2/logs/rocm-latest.log`          |
+| Resposta      | `resultados/mistral-7b/teste2/respostas/resposta-latest.txt` |
 
 ### Métricas — Teste 2
 
-| Campo | Valor |
-|-------|--------|
-| Canal | ollama |
-| Início | 2026-05-25T11:02:58-03:00 |
-| Tempo total | 10 s |
-| GPU % (pico) | 100 |
-| VRAM % (pico) | 74 |
-| RAM (used) | 13Gi |
-| Temperatura (pico) | 56.0 °C |
-| Swap | não |
-| Qualidade (1–5) | _(preencher)_ |
+| Campo              | Valor                     |
+| ------------------ | ------------------------- |
+| Canal              | ollama                    |
+| Início             | 2026-05-25T11:02:58-03:00 |
+| Tempo total        | 10 s                      |
+| GPU % (pico)       | 100                       |
+| VRAM % (pico)      | 74                        |
+| RAM (used)         | 13Gi                      |
+| Temperatura (pico) | 56.0 °C                   |
+| Swap               | não                       |
+| Qualidade (1–5)    | _(preencher)_             |
 
 ### Resposta registrada — Teste 2
 
-```text
+````text
 Para criar uma API REST em Node.js com a rota `/health` usando o framework Express, siga os passos abaixo:
 
 1. Primeiro, certifique-se de ter o Node.js e o NPM instalados no seu sistema. Você pode baixar o Node.js do site oficial (https://nodejs.org/) e o NPM vem junto com a instalação do Node.js.
@@ -129,7 +128,7 @@ Para criar uma API REST em Node.js com a rota `/health` usando o framework Expre
 
 ```bash
 mkdir health-api && cd health-api
-```
+````
 
 3. Inicie um novo projeto do Express usando o comando `npm init` e siga as instruções na tela.
 
@@ -142,12 +141,12 @@ npm install express
 5. Agora, crie um arquivo chamado `app.js` e adicione o seguinte código para importar e iniciar o Express:
 
 ```javascript
-const express = require('express');
+const express = require("express");
 const app = express();
 
 // Utilizando a rota /health
-app.get('/health', (req, res) => {
-  res.status(200).send({ message: 'OK' });
+app.get("/health", (req, res) => {
+  res.status(200).send({ message: "OK" });
 });
 
 // Iniciar o servidor
@@ -168,7 +167,8 @@ node app.js
   "message": "OK"
 }
 ```
-```
+
+````
 
 _(Arquivos brutos em `teste2/` — não versionados; ver `.gitignore`.)_
 
@@ -183,13 +183,13 @@ _
 
 ## Teste 3 — Tool calling
 
-**Referência:** [Teste 3](../02-IMPLEMENTACAO.md#teste-3--tool-calling)
+**Referência:** [Teste 3](../../02-IMPLEMENTACAO.md#teste-3--tool-calling)
 
 **Prompt:**
 
 ```text
 Leia os arquivos do workspace e identifique possíveis melhorias arquiteturais.
-```
+````
 
 ### Executar
 
@@ -202,25 +202,25 @@ Teste 3 usa OpenClaw (tools); demais usam Ollama direto. Forçar OpenClaw: `./sc
 
 ### Arquivos gerados (nova estrutura)
 
-| Tipo | Caminho |
-|------|---------|
-| Log unificado | `resultados/mistral-7b/teste3/logs/unificado-latest.log` |
-| GPU | `resultados/mistral-7b/teste3/logs/rocm-latest.log` |
-| Resposta | `resultados/mistral-7b/teste3/respostas/resposta-latest.txt` |
+| Tipo          | Caminho                                                      |
+| ------------- | ------------------------------------------------------------ |
+| Log unificado | `resultados/mistral-7b/teste3/logs/unificado-latest.log`     |
+| GPU           | `resultados/mistral-7b/teste3/logs/rocm-latest.log`          |
+| Resposta      | `resultados/mistral-7b/teste3/respostas/resposta-latest.txt` |
 
 ### Métricas — Teste 3
 
-| Campo | Valor |
-|-------|--------|
-| Canal | openclaw |
-| Início | 2026-05-25T11:03:34-03:00 |
-| Tempo total | 26 s |
-| GPU % (pico) | 100 |
-| VRAM % (pico) | 74 |
-| RAM (used) | 13Gi |
-| Temperatura (pico) | 56.0 °C |
-| Swap | não |
-| Qualidade (1–5) | _(preencher)_ |
+| Campo              | Valor                     |
+| ------------------ | ------------------------- |
+| Canal              | openclaw                  |
+| Início             | 2026-05-25T11:03:34-03:00 |
+| Tempo total        | 26 s                      |
+| GPU % (pico)       | 100                       |
+| VRAM % (pico)      | 74                        |
+| RAM (used)         | 13Gi                      |
+| Temperatura (pico) | 56.0 °C                   |
+| Swap               | não                       |
+| Qualidade (1–5)    | _(preencher)_             |
 
 ### Resposta registrada — Teste 3
 
@@ -243,16 +243,15 @@ _(Arquivos brutos em `teste3/` — não versionados; ver `.gitignore`.)_
 
 ### Observações — Teste 3
 
-_
-
+\_
 
 ### Observações — Teste 3
 
-_
+\_
 
 ## Teste 4 — Workflow agentic
 
-**Referência:** [Teste 4](../02-IMPLEMENTACAO.md#teste-4--workflow-agentic)
+**Referência:** [Teste 4](../../02-IMPLEMENTACAO.md#teste-4--workflow-agentic)
 
 **Prompt:**
 
@@ -271,25 +270,25 @@ Teste 3 usa OpenClaw (tools); demais usam Ollama direto. Forçar OpenClaw: `./sc
 
 ### Arquivos gerados (nova estrutura)
 
-| Tipo | Caminho |
-|------|---------|
-| Log unificado | `resultados/mistral-7b/teste4/logs/unificado-latest.log` |
-| GPU | `resultados/mistral-7b/teste4/logs/rocm-latest.log` |
-| Resposta | `resultados/mistral-7b/teste4/respostas/resposta-latest.txt` |
+| Tipo          | Caminho                                                      |
+| ------------- | ------------------------------------------------------------ |
+| Log unificado | `resultados/mistral-7b/teste4/logs/unificado-latest.log`     |
+| GPU           | `resultados/mistral-7b/teste4/logs/rocm-latest.log`          |
+| Resposta      | `resultados/mistral-7b/teste4/respostas/resposta-latest.txt` |
 
 ### Métricas — Teste 4
 
-| Campo | Valor |
-|-------|--------|
-| Canal | ollama |
-| Início | 2026-05-25T11:04:26-03:00 |
-| Tempo total | 19 s |
-| GPU % (pico) | 100 |
-| VRAM % (pico) | 74 |
-| RAM (used) | 13Gi |
-| Temperatura (pico) | 57.0 °C |
-| Swap | não |
-| Qualidade (1–5) | _(preencher)_ |
+| Campo              | Valor                     |
+| ------------------ | ------------------------- |
+| Canal              | ollama                    |
+| Início             | 2026-05-25T11:04:26-03:00 |
+| Tempo total        | 19 s                      |
+| GPU % (pico)       | 100                       |
+| VRAM % (pico)      | 74                        |
+| RAM (used)         | 13Gi                      |
+| Temperatura (pico) | 57.0 °C                   |
+| Swap               | não                       |
+| Qualidade (1–5)    | _(preencher)_             |
 
 ### Resposta registrada — Teste 4
 
@@ -330,16 +329,15 @@ _(Arquivos brutos em `teste4/` — não versionados; ver `.gitignore`.)_
 
 ### Observações — Teste 4
 
-_
-
+\_
 
 ### Observações — Teste 4
 
-_
+\_
 
 ## Teste 5 — Long context
 
-**Referência:** [Teste 5](../02-IMPLEMENTACAO.md#teste-5--long-context)
+**Referência:** [Teste 5](../../02-IMPLEMENTACAO.md#teste-5--long-context)
 
 **Prompt:**
 
@@ -358,25 +356,25 @@ Teste 3 usa OpenClaw (tools); demais usam Ollama direto. Forçar OpenClaw: `./sc
 
 ### Arquivos gerados (nova estrutura)
 
-| Tipo | Caminho |
-|------|---------|
-| Log unificado | `resultados/mistral-7b/teste5/logs/unificado-latest.log` |
-| GPU | `resultados/mistral-7b/teste5/logs/rocm-latest.log` |
-| Resposta | `resultados/mistral-7b/teste5/respostas/resposta-latest.txt` |
+| Tipo          | Caminho                                                      |
+| ------------- | ------------------------------------------------------------ |
+| Log unificado | `resultados/mistral-7b/teste5/logs/unificado-latest.log`     |
+| GPU           | `resultados/mistral-7b/teste5/logs/rocm-latest.log`          |
+| Resposta      | `resultados/mistral-7b/teste5/respostas/resposta-latest.txt` |
 
 ### Métricas — Teste 5
 
-| Campo | Valor |
-|-------|--------|
-| Canal | ollama |
-| Início | 2026-05-25T11:05:10-03:00 |
-| Tempo total | 26 s |
-| GPU % (pico) | 100 |
-| VRAM % (pico) | 74 |
-| RAM (used) | 13Gi |
-| Temperatura (pico) | 58.0 °C |
-| Swap | não |
-| Qualidade (1–5) | _(preencher)_ |
+| Campo              | Valor                     |
+| ------------------ | ------------------------- |
+| Canal              | ollama                    |
+| Início             | 2026-05-25T11:05:10-03:00 |
+| Tempo total        | 26 s                      |
+| GPU % (pico)       | 100                       |
+| VRAM % (pico)      | 74                        |
+| RAM (used)         | 13Gi                      |
+| Temperatura (pico) | 58.0 °C                   |
+| Swap               | não                       |
+| Qualidade (1–5)    | _(preencher)_             |
 
 ### Resposta registrada — Teste 5
 
@@ -407,24 +405,22 @@ _(Arquivos brutos em `teste5/` — não versionados; ver `.gitignore`.)_
 
 ### Observações — Teste 5
 
-_
-
+\_
 
 ### Observações — Teste 5
 
-_
+\_
 
 ---
 
 ## Resumo deste modelo
 
-| Teste | GPU pico | VRAM pico | Temp pico | Tempo | Canal |
-|-------|----------|-----------|-----------|-------|-------|
-| 1 | 98 | 75 | 53.0 | 95s | ollama |
-| 2 | 100 | 74 | 56.0 | 10s | ollama |
-| 3 | 100 | 74 | 56.0 | 26s | openclaw |
-| 4 | 100 | 74 | 57.0 | 19s | ollama |
-| 5 | 100 | 74 | 58.0 | 26s | ollama |
+| Teste | GPU pico | VRAM pico | Temp pico | Tempo | Canal    |
+| ----- | -------- | --------- | --------- | ----- | -------- |
+| 1     | 98       | 75        | 53.0      | 95s   | ollama   |
+| 2     | 100      | 74        | 56.0      | 10s   | ollama   |
+| 3     | 100      | 74        | 56.0      | 26s   | openclaw |
+| 4     | 100      | 74        | 57.0      | 19s   | ollama   |
+| 5     | 100      | 74        | 58.0      | 26s   | ollama   |
 
-
-**Veredito (RX 7600 XT 8GB):** _
+**Veredito (RX 7600 XT 8GB):** \_
